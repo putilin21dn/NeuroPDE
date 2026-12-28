@@ -1,0 +1,41 @@
+{
+  "tag": "A1",
+  "temperature_jump_max": 0.0016039609909057617,
+  "temperature_jump_rmse": 0.00014930935697791135,
+  "flux_mismatch_max": 0.001996740698814392,
+  "flux_mismatch_rmse": 0.00029901148491409235,
+  "published_temperature_jump_max": 0.0016039609909057617,
+  "published_flux_mismatch_rmse": 0.00029901148491409235,
+  "windows": {
+    "[0, 0.001)": {
+      "count": 80,
+      "temperature_rmse": 0.0012992980608382144,
+      "temperature_max": 0.0016039609909057617,
+      "flux_rmse": 0.0012449990206902933,
+      "flux_max": 0.001996740698814392
+    },
+    "[0.001, 0.01)": {
+      "count": 720,
+      "temperature_rmse": 0.00022887599932702585,
+      "temperature_max": 0.000943303108215332,
+      "flux_rmse": 0.0006088861283365208,
+      "flux_max": 0.001969456672668457
+    },
+    "[0.01, 0.1]": {
+      "count": 7201,
+      "temperature_rmse": 2.7881475022591597e-05,
+      "temperature_max": 6.699562072753906e-05,
+      "flux_rmse": 0.00021225346085945122,
+      "flux_max": 0.0006268024444580078
+    },
+    "[0, 0.1]": {
+      "count": 8001,
+      "temperature_rmse": 0.00014930935697791135,
+      "temperature_max": 0.0016039609909057617,
+      "flux_rmse": 0.00029901148491409235,
+      "flux_max": 0.001996740698814392
+    }
+  },
+  "temperature_jump_max_abs_diff": 0.0,
+  "flux_mismatch_rmse_abs_diff": 0.0
+}

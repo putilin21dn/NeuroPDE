@@ -1,0 +1,65 @@
+{
+  "case": "E5.5_c5_b1",
+  "seed": 0,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 368.0310192001052,
+    "best_stage": "lbfgs",
+    "best_loss": 3.803963011250744e-07,
+    "final_losses": {
+      "physics_1": 1.990579221455846e-05,
+      "physics_2": 2.6348893698013853e-06,
+      "boundary": 6.56516817798547e-07,
+      "interface_temperature": 5.437231109794993e-09,
+      "interface_flux": 2.5691019800433423e-07
+    },
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 0.2019605607413274,
+      "interface_temperature": 2.2408097530666655,
+      "interface_flux": 0.039761821013257224
+    },
+    "opening_losses": {
+      "physics_1": 917.2078247070312,
+      "physics_2": 25387.14453125,
+      "boundary": 4.9514617919921875,
+      "interface_temperature": 0.4462672472000122,
+      "interface_flux": 25.14975357055664
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0008805411203994001,
+    "rmse": 0.0002592765898610469,
+    "max_abs": 0.0018778069993670155,
+    "relative_l2_layer_1": 0.0011044906812227287,
+    "relative_l2_layer_2": 0.0015233312294848755,
+    "temperature_jump_max": 0.0002438873052597046,
+    "flux_jump_max_over_scale": 0.0005648957449011505,
+    "interface_flux_rmse_over_scale": 0.0006084942309627663,
+    "interface_temperature_rmse": 6.956778889480008e-05,
+    "residual_rmse_1": 0.004761667225985456,
+    "residual_rmse_2": 0.0016683376210217607,
+    "residual_rmse_mean": 0.0032150024235036083,
+    "residual_max": 0.04443921148777008,
+    "residual_over_storage": 0.0013674307200452571,
+    "corner_residual_rmse": 0.0035430740360490646
+  },
+  "info": {
+    "contrast": 5.0,
+    "beta": 1.0,
+    "ramp": 0.15
+  }
+}

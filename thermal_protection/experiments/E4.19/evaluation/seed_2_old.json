@@ -1,0 +1,23 @@
+{
+  "seed": 2,
+  "level": "old",
+  "lambda_local": 2.0567476913410404e-08,
+  "fingerprint": "54060e4a2a5d747ac52a70c15e9c59a94e0b5ee55c90cbdab898fb5880fd67e6:52012ec8ac9118e10b3f0332304c16e97acf16bbac7a44aa5b96fd1bbc894087",
+  "opening_local": 71.59309387207031,
+  "best_local": 167.43138122558594,
+  "best_physics_1": 0.0019008512608706951,
+  "best_physics_2": 0.010392417199909687,
+  "best_temperature": 1.8848448917196947e-06,
+  "best_total": 0.00019527535187080503,
+  "best_local_weighted": 3.443641067937655e-06,
+  "best_index": 1509,
+  "best_stage": "lbfgs",
+  "target_rmse": 5.913694991532757,
+  "early_rmse": 29.326564078558544,
+  "target_count": 640,
+  "early_count": 144,
+  "layer_1_rmse": 0.3218414897218471,
+  "layer_2_rmse": 0.08081258892927201,
+  "strong_form_rmse": 0.20132703932555956,
+  "relative_l2": 0.0010004279775916738
+}

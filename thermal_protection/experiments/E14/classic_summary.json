@@ -1,0 +1,8 @@
+{
+  "ran": true,
+  "kinds": [
+    "flux_common",
+    "flux_layers"
+  ],
+  "zero_noise_ok": true
+}

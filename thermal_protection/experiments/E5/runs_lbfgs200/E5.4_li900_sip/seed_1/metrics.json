@@ -1,0 +1,98 @@
+{
+  "case": "E5.4_li900_sip",
+  "seed": 1,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 565.1140741000418,
+    "best_stage": "lbfgs",
+    "best_loss": 1.0789017323986627e-06,
+    "final_losses": {
+      "physics_1": 2.969939032482216e-07,
+      "physics_2": 5.002571015211288e-06,
+      "boundary": 7.695765020798717e-07,
+      "interface_temperature": 5.3460951221495634e-08,
+      "interface_flux": 6.205597401276464e-06
+    },
+    "weights": {
+      "physics_1": 1.827126660600645,
+      "physics_2": 0.01,
+      "boundary": 0.5129471551687818,
+      "interface_temperature": 0.5503544011022561,
+      "interface_flux": 0.01
+    },
+    "opening_losses": {
+      "physics_1": 0.5473074316978455,
+      "physics_2": 2561852.0,
+      "boundary": 1.9495185613632202,
+      "interface_temperature": 1.8170109987258911,
+      "interface_flux": 664.714111328125
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0010830780130214965,
+    "rmse": 0.0003653025217938012,
+    "max_abs": 0.0027233310410516715,
+    "relative_l2_layer_1": 0.001090124946851704,
+    "relative_l2_layer_2": 0.0091095653952896,
+    "temperature_jump_max": 0.0010278522968292236,
+    "flux_jump_max_over_scale": 0.01576158218085766,
+    "interface_flux_rmse_over_scale": 0.0013400477522413435,
+    "interface_temperature_rmse": 0.000658118024853798,
+    "residual_rmse_1": 0.000643989517874404,
+    "residual_rmse_2": 0.0023350769696680396,
+    "residual_rmse_mean": 0.0014895332437712219,
+    "residual_max": 0.015272527933120728,
+    "residual_over_storage": 0.0008029758175665952,
+    "corner_residual_rmse": 0.0035508555541715623
+  },
+  "info": {
+    "tile": "LI-900",
+    "pad": "SIP (Nomex felt)",
+    "source": "NASA Ames TPSX, id=1 and id=11, 1 atm",
+    "tile_mm": 50.8,
+    "pad_mm": 4.064,
+    "length_m": 0.054864,
+    "contact_resistance_unit": 0.22013150127570605,
+    "initial_kelvin": 300.0,
+    "temperature_scale_kelvin": 1000.0,
+    "duration_seconds": 2000.0,
+    "ramp_seconds": 600.0,
+    "back_side": "held at initial temperature",
+    "fit_max_relative_error": {
+      "tile_k": 0.01885280259058142,
+      "tile_c": 0.008478877324521905,
+      "pad_k": 0.0035680939798887756,
+      "pad_c": 0.007463666224496679
+    },
+    "fit_range_kelvin": {
+      "tile_k": [
+        255.556,
+        1644.44
+      ],
+      "tile_c": [
+        255.372,
+        1533.15
+      ],
+      "pad_k": [
+        255.556,
+        700.0
+      ],
+      "pad_c": [
+        255.556,
+        588.889
+      ]
+    }
+  }
+}

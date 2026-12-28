@@ -1,0 +1,66 @@
+{
+  "experiment": "E4.19",
+  "factor": "none_new",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    6
+  ],
+  "levels": {
+    "old": 2.0567476913410404e-08,
+    "new": 1.440700661333798e-07
+  },
+  "lambda_temperature": 8.646565504112276,
+  "lambda_flux": 0.0,
+  "weights": {
+    "physics_1": 0.01845607378543195,
+    "physics_2": 0.01,
+    "boundary": 45.61435404909862,
+    "interface_temperature": 100.0,
+    "interface_flux": 7.080910719082824
+  },
+  "adam_steps": 1500,
+  "lbfgs_steps": 10,
+  "adam_lr": 6.25e-05,
+  "clip_norm": 1.0,
+  "include_initial": false,
+  "protocol": "A",
+  "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+  "init_checkpoint": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt",
+  "points": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\experiments\\E4.15\\data\\local_points_extended.pt",
+  "rule": {
+    "question": "как часто на новых seed встречается режим seed 7",
+    "seeds": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "excluded_seeds": [
+      0,
+      5,
+      7
+    ],
+    "excluded_reason": "0, 5 и 7 задали определение режимов в E4.18; в знаменатель новой частоты они не входят",
+    "lambdas": {
+      "old": 2.0567476913410404e-08,
+      "new": 1.440700661333798e-07
+    },
+    "lambda_not_refit": true,
+    "saturated_then_worse": "при старом весе local MSE в лучшей точке ниже стартового и целевая RMSE при новом весе выше",
+    "sacrificed_then_better": "при старом весе local MSE в лучшей точке выше стартового и целевая RMSE при новом весе ниже",
+    "other": "любая другая комбинация двух предикатов",
+    "readouts": [
+      "local_mse_versus_opening",
+      "target_X1_W3",
+      "early_X1_W2",
+      "physics_2"
+    ],
+    "primary_count": "число saturated_then_worse среди пяти новых seed",
+    "locked_before_training": true
+  },
+  "tf32": false
+}

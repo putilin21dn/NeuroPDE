@@ -1,0 +1,29 @@
+{
+  "case": "E5.1_eigenmode",
+  "info": {
+    "k1": 1.0,
+    "k2": 5.0,
+    "mu": 23.705414883307235
+  },
+  "n_cells": 800,
+  "n_times": 4001,
+  "seconds": 0.7012054000515491,
+  "max_picard_iterations": 2,
+  "convergence": [
+    {
+      "n_cells": 200,
+      "n_times": 1001,
+      "relative_l2_vs_fine": 8.055425715864663e-05
+    },
+    {
+      "n_cells": 400,
+      "n_times": 2001,
+      "relative_l2_vs_fine": 1.612153524047731e-05
+    }
+  ],
+  "interface_temperature_max": 0.649693354460162,
+  "temperature_range": [
+    9.3233133829248e-05,
+    0.9999970198876971
+  ]
+}

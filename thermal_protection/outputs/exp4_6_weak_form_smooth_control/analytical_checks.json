@@ -1,0 +1,55 @@
+{
+  "pde": {
+    "max_abs": 1.7763568394002505e-15,
+    "rmse": 4.738513316375984e-16,
+    "time_derivative_gap": 0.0,
+    "curvature_gap": 1.7763568394002505e-15
+  },
+  "initial": {
+    "max_abs": 0.0,
+    "rmse": 0.0
+  },
+  "boundary": {
+    "max_abs": 1.2246467991473532e-16,
+    "rmse": 5.76309111378573e-17
+  },
+  "interface": {
+    "temperature_jump_max": 0.0,
+    "temperature_formula_gap": 0.0,
+    "flux_jump_max": 0.0,
+    "flux_abs_max": 1.9236706937217898e-16,
+    "temperature_at_zero": 1.0
+  },
+  "strong": {
+    "rmse": 4.738513316375984e-16,
+    "max_abs": 1.7763568394002505e-15,
+    "corner": 0.0
+  },
+  "weak": {
+    "rmse": 1.275504003518051e-13,
+    "max_abs": 6.708500942254052e-13,
+    "strong_inside_rmse": 6.246861113767015e-16
+  },
+  "energy": {
+    "storage": -0.3993465928370924,
+    "boundary_flow": -0.3993465928370925,
+    "global_raw_max": 1.1102230246251565e-16,
+    "storage_gap": 1.1102230246251565e-16,
+    "identity_gap": 2.7755575615628914e-17,
+    "closed_form_delta_0_0_1": -0.3993465928370925
+  },
+  "flux": {
+    "formula_gap": 2.465190328815662e-32,
+    "left_min": 1.1708962084772891,
+    "right_max": -1.1708962084772891,
+    "interface_abs_max": 1.9236706937217898e-16,
+    "left_positive": true,
+    "right_negative": true,
+    "interface_is_zero": true
+  },
+  "volumes_cross_interface": false,
+  "n_evaluation_volumes": 264,
+  "quadrature_order": 8,
+  "failures": [],
+  "passed": true
+}

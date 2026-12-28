@@ -1,0 +1,66 @@
+{
+  "experiment": "exp1_constant_k",
+  "summary": "Прямая задача T_t = a T_xx, a = 1/(4π²), точное решение exp(-t) sin(2πx). Коэффициент не обучается.",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "seed": 0,
+  "train_seconds": 128.5755949000013,
+  "weights": {
+    "physics": 0.963010244366874,
+    "boundary": 1.0,
+    "initial": 2.119546586909696
+  },
+  "final_unweighted_losses": {
+    "physics": 2.140325108257457e-07,
+    "boundary": 2.4651924945828796e-08,
+    "initial": 1.8135541957065016e-09
+  },
+  "metrics_vs_exact": {
+    "mae": 2.160294023179016e-05,
+    "rmse": 3.305101234608663e-05,
+    "max_abs": 0.00045918673276901245,
+    "relative_l2": 7.115326009143972e-05
+  },
+  "finite_difference_vs_exact": {
+    "mae": 1.3668009861794553e-05,
+    "rmse": 1.6385514915000432e-05,
+    "max_abs": 3.0065547568958184e-05,
+    "relative_l2": 3.5316637974047e-05
+  },
+  "metrics_vs_finite_difference": {
+    "mae": 2.544141662403602e-05,
+    "rmse": 3.561028650385164e-05,
+    "max_abs": 0.00045918673276901245,
+    "relative_l2": 7.675073845437716e-05
+  },
+  "boundary_and_initial": {
+    "left_rmse": 0.00012129242531955242,
+    "right_rmse": 9.900321310851723e-05,
+    "left_max_abs": 0.00045890361070632935,
+    "right_max_abs": 0.0004106089472770691,
+    "initial_rmse": 4.258630213336442e-05,
+    "initial_relative_l2": 6.030155018010951e-05,
+    "initial_max_abs": 0.000138014554977417
+  },
+  "holdout_residual_rmse": 0.0004680448619183153,
+  "acceptance": {
+    "relative_l2_below_1e-3": true,
+    "max_abs_below_1e-2": true,
+    "boundary_rmse_below_1e-4": false,
+    "initial_relative_l2_below_1e-4": true
+  },
+  "architecture": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4
+  },
+  "collocation": {
+    "interior": 4096,
+    "boundary_per_side": 1024,
+    "initial": 512
+  },
+  "optimizer": {
+    "adam_epochs": 10000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 80
+  }
+}

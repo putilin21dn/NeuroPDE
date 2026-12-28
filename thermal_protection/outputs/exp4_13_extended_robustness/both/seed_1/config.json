@@ -1,0 +1,9 @@
+{
+  "variant": "both",
+  "seed": 1,
+  "fraction": 0.1,
+  "lambda_temperature": 1.7293131008224554,
+  "lambda_flux": 0.3312099631757017,
+  "lambda_local": 2.0567476913410404e-08,
+  "adam_moments_loaded": false
+}

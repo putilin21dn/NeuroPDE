@@ -1,0 +1,76 @@
+{
+  "status": "pass",
+  "failed": [],
+  "checks": [
+    {
+      "name": "fd_800",
+      "passed": true,
+      "detail": "(4001, 800)"
+    },
+    {
+      "name": "seed_2_old_best",
+      "passed": true,
+      "detail": "54060e4a2a5d747a"
+    },
+    {
+      "name": "seed_2_old_target_count",
+      "passed": true,
+      "detail": "640 и 144"
+    },
+    {
+      "name": "seed_2_new_best",
+      "passed": true,
+      "detail": "cfe576d9da7b0d22"
+    },
+    {
+      "name": "seed_2_new_target_count",
+      "passed": true,
+      "detail": "640 и 144"
+    },
+    {
+      "name": "seed_3_old_best",
+      "passed": true,
+      "detail": "c5a31effbaf7cd82"
+    },
+    {
+      "name": "seed_3_old_target_count",
+      "passed": true,
+      "detail": "640 и 144"
+    },
+    {
+      "name": "seed_3_new_best",
+      "passed": true,
+      "detail": "c670c41f5aac446b"
+    },
+    {
+      "name": "seed_3_new_target_count",
+      "passed": true,
+      "detail": "640 и 144"
+    },
+    {
+      "name": "seed_4_old_best",
+      "passed": true,
+      "detail": "b50e6110003b2006"
+    },
+    {
+      "name": "seed_4_old_target_count",
+      "passed": true,
+      "detail": "640 и 144"
+    },
+    {
+      "name": "seed_4_new_best",
+      "passed": true,
+      "detail": "98b1a4fd2e81c858"
+    },
+    {
+      "name": "seed_4_new_target_count",
+      "passed": true,
+      "detail": "640 и 144"
+    },
+    {
+      "name": "seed7_arrays",
+      "passed": true,
+      "detail": "E4.18 residual npz"
+    }
+  ]
+}

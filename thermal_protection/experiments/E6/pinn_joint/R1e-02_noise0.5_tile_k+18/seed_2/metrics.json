@@ -1,0 +1,71 @@
+{
+  "scenario": "R1e-02_noise0.5_tile_k+18",
+  "seed": 2,
+  "truth": {
+    "resistance": 0.01,
+    "noise_kelvin": 0.5,
+    "log_scales": {
+      "tile_k": 0.16551443847757333
+    }
+  },
+  "torch": "2.15.0+cu132",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 530.1028996999376,
+    "best_stage": "lbfgs",
+    "best_loss": 3.3289225029875524e-06,
+    "final_losses": {
+      "physics_1": 1.0029657460108865e-06,
+      "physics_2": 3.93617847294081e-06,
+      "boundary": 1.4698171071358956e-06,
+      "interface_temperature": 2.6579700662665573e-09,
+      "interface_flux": 9.663277467097942e-08,
+      "sensors": 4.986668500350788e-07,
+      "prior": 1.9334077835083008
+    },
+    "weights": {
+      "physics_1": 0.6426207465657751,
+      "physics_2": 0.01,
+      "boundary": 0.5700734490613634,
+      "interface_temperature": 7.3804934797388775,
+      "interface_flux": 0.10019762872288195,
+      "sensors": 3.5479728841674834,
+      "prior": 4.434966105209354e-09
+    },
+    "opening_losses": {
+      "physics_1": 1.5561277866363525,
+      "physics_2": 281025.8125,
+      "boundary": 1.754159927368164,
+      "interface_temperature": 0.13549229502677917,
+      "interface_flux": 9.980276107788086,
+      "sensors": 0.2818510830402374,
+      "prior": 0.0
+    },
+    "resistance": 0.009991958352771392,
+    "log_scales": {
+      "tile_k": 0.18205997347831726,
+      "tile_c": 0.017974209040403366,
+      "pad_k": 0.01782871037721634,
+      "pad_c": -0.0919942781329155
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0012259581511042488,
+    "rmse": 0.00041332598473806586,
+    "max_abs": 0.003586509500411117,
+    "relative_l2_layer_1": 0.0012895401492487974,
+    "relative_l2_layer_2": 0.0020089162412244965,
+    "resistance_drift_last_20_steps": 0.0011308829998597503,
+    "relative_error": -0.0008041647228608229
+  }
+}

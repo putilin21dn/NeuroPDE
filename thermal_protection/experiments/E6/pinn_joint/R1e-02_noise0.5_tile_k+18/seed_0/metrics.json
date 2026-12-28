@@ -1,0 +1,71 @@
+{
+  "scenario": "R1e-02_noise0.5_tile_k+18",
+  "seed": 0,
+  "truth": {
+    "resistance": 0.01,
+    "noise_kelvin": 0.5,
+    "log_scales": {
+      "tile_k": 0.16551443847757333
+    }
+  },
+  "torch": "2.15.0+cu132",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 466.63331639999524,
+    "best_stage": "lbfgs",
+    "best_loss": 1.2730920389003586e-06,
+    "final_losses": {
+      "physics_1": 2.583172681625001e-05,
+      "physics_2": 2.239020886918297e-06,
+      "boundary": 9.642033091949997e-07,
+      "interface_temperature": 5.260018642871955e-09,
+      "interface_flux": 1.2077946642818915e-08,
+      "sensors": 4.824030384042999e-07,
+      "prior": 1.1146340370178223
+    },
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 0.1949554358783477,
+      "interface_temperature": 2.2366662969377917,
+      "interface_flux": 1.8245312280969623,
+      "sensors": 1.5928322427552557,
+      "prior": 1.9910403034440693e-09
+    },
+    "opening_losses": {
+      "physics_1": 367.71624755859375,
+      "physics_2": 866100.0,
+      "boundary": 5.129377365112305,
+      "interface_temperature": 0.4470939636230469,
+      "interface_flux": 0.5480859875679016,
+      "sensors": 0.6278125047683716,
+      "prior": 0.0
+    },
+    "resistance": 0.010574768366567223,
+    "log_scales": {
+      "tile_k": 0.12077723443508148,
+      "tile_c": -0.04358747601509094,
+      "pad_k": -0.045446984469890594,
+      "pad_c": 0.05175752192735672
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0009509459265015978,
+    "rmse": 0.0003206069156193428,
+    "max_abs": 0.004170540549964779,
+    "relative_l2_layer_1": 0.0009992193349823812,
+    "relative_l2_layer_2": 0.0018926691212244233,
+    "resistance_drift_last_20_steps": 0.0,
+    "relative_error": 0.05747683665672221
+  }
+}

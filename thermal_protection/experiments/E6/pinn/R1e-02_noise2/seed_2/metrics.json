@@ -1,0 +1,60 @@
+{
+  "scenario": "R1e-02_noise2",
+  "seed": 2,
+  "truth": {
+    "resistance": 0.01,
+    "noise_kelvin": 2.0,
+    "log_scales": {}
+  },
+  "torch": "2.15.0+cu132",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 409.21405320009217,
+    "best_stage": "lbfgs",
+    "best_loss": 2.9287688448675908e-05,
+    "final_losses": {
+      "physics_1": 1.2321826261540991e-06,
+      "physics_2": 6.83745565766003e-06,
+      "boundary": 2.7414821488491725e-06,
+      "interface_temperature": 6.884482317559559e-09,
+      "interface_flux": 4.668434030463686e-07,
+      "sensors": 7.967290002852678e-06
+    },
+    "weights": {
+      "physics_1": 0.6426207465657751,
+      "physics_2": 0.01,
+      "boundary": 0.5700734490613634,
+      "interface_temperature": 7.3804934797388775,
+      "interface_flux": 0.10019762872288195,
+      "sensors": 3.3596185339139484
+    },
+    "opening_losses": {
+      "physics_1": 1.5561277866363525,
+      "physics_2": 281025.8125,
+      "boundary": 1.754159927368164,
+      "interface_temperature": 0.13549229502677917,
+      "interface_flux": 9.980276107788086,
+      "sensors": 0.29765284061431885
+    },
+    "resistance": 0.010363609764709828
+  },
+  "metrics": {
+    "relative_l2": 0.0015303837879282612,
+    "rmse": 0.0005160473266504368,
+    "max_abs": 0.005055465903717048,
+    "relative_l2_layer_1": 0.001596178470715896,
+    "relative_l2_layer_2": 0.005615329845972531,
+    "resistance_drift_last_20_steps": 0.0,
+    "relative_error": 0.03636097647098269
+  }
+}

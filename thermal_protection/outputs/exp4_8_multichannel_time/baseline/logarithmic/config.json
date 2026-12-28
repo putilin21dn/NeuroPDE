@@ -1,0 +1,16 @@
+{
+  "name": "logarithmic",
+  "label": "C logarithmic",
+  "phase": "baseline",
+  "kind": "logarithmic",
+  "adam_epochs": 6000,
+  "lbfgs_steps": 40,
+  "reused_checkpoint": true,
+  "source": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_7_time_parameterization\\full\\logarithmic",
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "channels": null,
+  "hard_initial_factor": "physical_t"
+}

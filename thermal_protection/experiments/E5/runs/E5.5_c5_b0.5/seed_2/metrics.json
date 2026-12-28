@@ -1,0 +1,65 @@
+{
+  "case": "E5.5_c5_b0.5",
+  "seed": 2,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 40,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 238.9434621001128,
+    "best_stage": "lbfgs",
+    "best_loss": 1.6487691709698993e-06,
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 0.621920316340847,
+      "interface_temperature": 7.488427834257789,
+      "interface_flux": 0.022238947884931363
+    },
+    "opening_losses": {
+      "physics_1": 210.73765563964844,
+      "physics_2": 9340.2890625,
+      "boundary": 1.6079230308532715,
+      "interface_temperature": 0.1335393786430359,
+      "interface_flux": 44.966156005859375
+    },
+    "final_losses": {
+      "physics_1": 9.313492773799226e-05,
+      "physics_2": 1.546763269288931e-05,
+      "boundary": 8.294186386592628e-07,
+      "interface_temperature": 3.2764799762219354e-09,
+      "interface_flux": 1.0061520470117102e-06
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0009833195263370031,
+    "rmse": 0.0002825345112544887,
+    "max_abs": 0.0024580263860217114,
+    "relative_l2_layer_1": 0.0012222597471142438,
+    "relative_l2_layer_2": 0.001937292392192973,
+    "temperature_jump_max": 0.00012187659740447998,
+    "flux_jump_max_over_scale": 0.0012825403828173876,
+    "interface_flux_rmse_over_scale": 0.0006578574306432969,
+    "interface_temperature_rmse": 9.575918537428259e-05,
+    "residual_rmse_1": 0.010366048327284907,
+    "residual_rmse_2": 0.004106879592894497,
+    "residual_rmse_mean": 0.0072364639600897025,
+    "residual_max": 0.09509222209453583,
+    "residual_over_storage": 0.0032015868914618472,
+    "corner_residual_rmse": 0.008981652786636665
+  },
+  "info": {
+    "contrast": 5.0,
+    "beta": 0.5,
+    "ramp": 0.15
+  }
+}

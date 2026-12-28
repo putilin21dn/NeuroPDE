@@ -1,0 +1,24 @@
+{
+  "experiment": "E4.20",
+  "rule": {
+    "training": false,
+    "seeds_recomputed": [
+      2,
+      3,
+      4
+    ],
+    "seed7_source": "experiments/E4.18 arrays and tables, no new residual",
+    "leftover_cell": "ячейка слоя 1 с наибольшей SSE среди X1..X5 и W1..W5 на новом весе",
+    "redistribution_inside": "SSE ячейки X1×W3 снизилась, а сумма положительных ΔSSE остальных ячеек слоя 1 меньше 0.25 этой убыли",
+    "redistribution_moved_out": "сумма положительных ΔSSE остальных ячеек не меньше убыли X1×W3",
+    "redistribution_partial": "убыль X1×W3 есть, но положительный перенос в остальные ячейки между этими двумя порогами",
+    "move_fraction": 0.25,
+    "bulk_reduction": "доля узлов с упавшим |r| не меньше 0.5, отношение медиан меньше 0.95 и winsor RMSE тоже ниже",
+    "tail_only": "RMSE ячейки ниже, а медиана и winsor RMSE не ниже 0.95 от старого веса",
+    "field_payment": "вклад в ||T-T_fd||^2 на полной сетке 800×4001. Победитель раздела — область с наибольшей положительной ΔSSE. Разделы: слой; окна времени внутри слоя 1 и внутри слоя 2; полосы X1..X5 внутри слоя 1 и W3",
+    "headline_relative_l2": "не пересчитывается, берётся из E4.19. Разложение SSE — полная сетка, не прореженный headline",
+    "locked_before_evaluation": true
+  },
+  "move_fraction": 0.25,
+  "bulk_median": 0.95
+}

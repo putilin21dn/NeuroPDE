@@ -1,0 +1,10 @@
+{
+  "variant": "temperature",
+  "seed": 4,
+  "letter": "A",
+  "fraction": 0.5,
+  "lambda_temperature": 8.646565504112276,
+  "lambda_flux": 0.0,
+  "lambda_local": 2.0567476913410404e-08,
+  "adam_moments_loaded": false
+}

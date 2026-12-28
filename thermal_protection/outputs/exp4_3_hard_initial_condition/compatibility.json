@@ -1,0 +1,14 @@
+{
+  "interface": 0.5,
+  "initial_slope": 1.9236706937217898e-16,
+  "initial_curvature": -9.869604401089358,
+  "local_time_derivative_layer_1": -9.869604401089358,
+  "local_time_derivative_layer_2": -49.34802200544679,
+  "time_derivative_ratio": 5.0,
+  "fd_interface_flux_at_0": 0.0,
+  "fd_interface_temperature_at_0": 0.9999980723435097,
+  "fd_first_step_dt": 2.5e-05,
+  "fd_first_step_interface_temperature_rate": -37.15769043699968,
+  "fd_first_step_interface_flux_rate": -5415.962270038932,
+  "fd_interface_flux_at_first_step": -0.1353990567509733
+}

@@ -1,0 +1,29 @@
+{
+  "case": "E5.2_heating_const_k",
+  "info": {
+    "contrast": 5.0,
+    "beta": 0.0,
+    "ramp": 0.15
+  },
+  "n_cells": 800,
+  "n_times": 4001,
+  "seconds": 0.8065597000531852,
+  "max_picard_iterations": 2,
+  "convergence": [
+    {
+      "n_cells": 200,
+      "n_times": 1001,
+      "relative_l2_vs_fine": 3.222212479054828e-05
+    },
+    {
+      "n_cells": 400,
+      "n_times": 2001,
+      "relative_l2_vs_fine": 6.44625654789809e-06
+    }
+  ],
+  "interface_temperature_max": 0.1645785573236537,
+  "temperature_range": [
+    0.0,
+    0.9989485506068303
+  ]
+}

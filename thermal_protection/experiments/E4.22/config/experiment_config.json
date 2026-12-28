@@ -1,0 +1,47 @@
+{
+  "experiment": "E4.22",
+  "training": false,
+  "checkpoint_mutation": false,
+  "lambda_mutation": false,
+  "new_collocation": false,
+  "architecture_mutation": false,
+  "grid": "800x4001",
+  "quadrature_primary": "cell-midpoint on FD cell centers, dx = 1/800",
+  "quadrature_identity_audit": "Gauss-Legendre order 8 in space, same order as layer_balance_rows",
+  "flux_definition": "q = k T_x, sign not reversed at the interface",
+  "balance": "dE1/dt = q(xi-) - q(0+) + R1",
+  "fd_time_derivative": "backward Euler of the stored scheme, paired with face fluxes at the new time",
+  "fd_R": "scheme residual of that backward balance; not a high-order continuum derivative",
+  "seeds_primary": [2, 4],
+  "seeds_contrast": [3],
+  "seeds_separate": [7],
+  "classification_rule": {
+    "locked_before_evaluation": true,
+    "applies_to": [2, 4],
+    "primary_comparison": "new_minus_old",
+    "interval": "hump_growth from the first t >= 0.01 where layer-1 temperature RMSE ratio new/old reaches 1.05, through the argmax of that ratio on [0.01, 0.1]",
+    "fallback_interval_if_ratio_never_reaches_1_05": [0.01, 0.1],
+    "integrator": "trapezoid and right Riemann are both computed; the classification uses the one with the smaller |closure| / max(|delta_e|, 1e-15)",
+    "closure_fail_fraction": 0.25,
+    "mean_must_carry_rmse_fraction": 0.25,
+    "dominance_fraction_of_delta_e": 0.6,
+    "other_component_max_fraction_for_dominance": 0.3,
+    "mixed_min_fraction_of_delta_e": 0.3,
+    "delta_e_floor": 1e-8,
+    "labels": [
+      "volume_residual_dominated",
+      "interface_flux_dominated",
+      "boundary_flux_dominated",
+      "mixed_balance_contribution",
+      "not_explained_by_integral_balance",
+      "inconclusive"
+    ],
+    "component_to_label": {
+      "residual": "volume_residual_dominated",
+      "interface": "interface_flux_dominated",
+      "boundary": "boundary_flux_dominated"
+    },
+    "not_explained_if_spatial_mean_does_not_carry_rmse_hump": true,
+    "not_explained_if_closure_fraction_above_threshold": true
+  }
+}

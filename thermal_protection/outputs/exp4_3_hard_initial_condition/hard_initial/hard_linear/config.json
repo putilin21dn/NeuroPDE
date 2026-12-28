@@ -1,0 +1,20 @@
+{
+  "name": "hard_linear",
+  "label": "B",
+  "family": "hard_initial",
+  "gate": "linear",
+  "tau": null,
+  "t_scale": null,
+  "include_initial": false,
+  "adam_epochs": 6000,
+  "lbfgs_steps": 40,
+  "phase": "full",
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "n_interior": 4096,
+  "n_boundary": 512,
+  "n_initial": 512,
+  "n_interface": 512
+}

@@ -1,0 +1,20 @@
+{
+  "name": "exp_0_005",
+  "label": "D exp 0.005",
+  "family": "initial_layer",
+  "gate": "exponential",
+  "tau": 0.005,
+  "t_scale": null,
+  "include_initial": false,
+  "adam_epochs": 1200,
+  "lbfgs_steps": 6,
+  "phase": "screen",
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "n_interior": 4096,
+  "n_boundary": 512,
+  "n_initial": 512,
+  "n_interface": 512
+}

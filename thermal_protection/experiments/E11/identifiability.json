@@ -1,0 +1,146 @@
+{
+  "noise_kelvin": 0.5,
+  "rows": [
+    {
+      "resistance": 0.0,
+      "reports": {
+        "k_only": {
+          "condition_number": 105.64735461963615,
+          "max_leading_k_sigma": {
+            "tile": 0.003932530632944435,
+            "pad": 0.008065493038481539
+          },
+          "max_scale_relative_sigma": 0.0,
+          "k_relative_rmse_sigma": {
+            "tile": 0.0008846704247753527,
+            "pad": 0.0009909674118827316
+          }
+        },
+        "common_scale": {
+          "condition_number": 43746.661901079526,
+          "singular_values": [
+            22205.68202363889,
+            8457.265447032507,
+            5297.47999974912,
+            470.5987192176138,
+            226.81710607810675,
+            0.5075971756165223
+          ],
+          "max_leading_k_sigma": {
+            "tile": 1.5272887158376747,
+            "pad": 1.5223734974483336
+          },
+          "scale_relative_sigma": [
+            1.5253858699646297
+          ],
+          "max_scale_relative_sigma": 1.5253858699646297,
+          "k_relative_rmse_sigma": {
+            "tile": 1.5355933348583428,
+            "pad": 1.5309748965848684
+          }
+        },
+        "layer_scales": {
+          "condition_number": 59734.47362311876,
+          "singular_values": [
+            22195.767315155503,
+            8459.23837916957,
+            5300.308734970597,
+            469.3091331927431,
+            222.96667107834713,
+            26.049970634311876,
+            0.37157383281209955
+          ],
+          "max_leading_k_sigma": {
+            "tile": 1.6439381858823447,
+            "pad": 1.6399709762250112
+          },
+          "scale_relative_sigma": [
+            1.6415599458224708,
+            1.6575465319267244
+          ],
+          "max_scale_relative_sigma": 1.6575465319267244,
+          "k_relative_rmse_sigma": {
+            "tile": 1.6526889931987878,
+            "pad": 1.6473627783411804
+          }
+        }
+      },
+      "allowed": {
+        "k_only": true,
+        "common_scale": false,
+        "layer_scales": false
+      }
+    },
+    {
+      "resistance": 0.01,
+      "reports": {
+        "k_only": {
+          "condition_number": 109.68351379694182,
+          "max_leading_k_sigma": {
+            "tile": 0.003970971035861795,
+            "pad": 0.008315784472031103
+          },
+          "max_scale_relative_sigma": 0.0,
+          "k_relative_rmse_sigma": {
+            "tile": 0.0009039796071754772,
+            "pad": 0.001002578128565342
+          }
+        },
+        "common_scale": {
+          "condition_number": 192.28751686257328,
+          "singular_values": [
+            22414.50577171775,
+            8350.892516816097,
+            5166.05025668257,
+            479.03447342371504,
+            243.3816241708942,
+            116.56765939588924
+          ],
+          "max_leading_k_sigma": {
+            "tile": 0.008093488043796053,
+            "pad": 0.010970866715886441
+          },
+          "scale_relative_sigma": [
+            0.005842956887559064
+          ],
+          "max_scale_relative_sigma": 0.005842956887559064,
+          "k_relative_rmse_sigma": {
+            "tile": 0.006239642627302567,
+            "pad": 0.005902670631663307
+          }
+        },
+        "layer_scales": {
+          "condition_number": 1297.6773479351616,
+          "singular_values": [
+            22404.64460941296,
+            8353.261372609271,
+            5168.633939782398,
+            476.17029181104283,
+            239.93693865873502,
+            124.73693340640357,
+            17.265188950907394
+          ],
+          "max_leading_k_sigma": {
+            "tile": 0.009029753673498281,
+            "pad": 0.013636812779248695
+          },
+          "scale_relative_sigma": [
+            0.006195005396017716,
+            0.05757234564075395
+          ],
+          "max_scale_relative_sigma": 0.05757234564075395,
+          "k_relative_rmse_sigma": {
+            "tile": 0.006833802374427946,
+            "pad": 0.0060804932211651185
+          }
+        }
+      },
+      "allowed": {
+        "k_only": true,
+        "common_scale": true,
+        "layer_scales": true
+      }
+    }
+  ],
+  "any_scale_allowed": true
+}

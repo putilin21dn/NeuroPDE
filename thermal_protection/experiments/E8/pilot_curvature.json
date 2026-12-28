@@ -1,0 +1,44 @@
+{
+  "rule": "наибольшее λ, при котором k положительна и невязка не хуже λ=0 больше чем на 0.05 К",
+  "scenario": "R0e+00_noise0.5",
+  "seed": 0,
+  "rows": [
+    {
+      "curvature_weight": 0.0,
+      "misfit_rms_kelvin": 0.4954542448072508,
+      "positive": true,
+      "converged": true,
+      "seconds": 18.77976239984855
+    },
+    {
+      "curvature_weight": 0.0001,
+      "misfit_rms_kelvin": 0.4954542448081109,
+      "positive": true,
+      "converged": true,
+      "seconds": 17.021499800030142
+    },
+    {
+      "curvature_weight": 0.001,
+      "misfit_rms_kelvin": 0.49545424481598543,
+      "positive": true,
+      "converged": true,
+      "seconds": 17.029252599924803
+    },
+    {
+      "curvature_weight": 0.01,
+      "misfit_rms_kelvin": 0.4954542449401514,
+      "positive": true,
+      "converged": true,
+      "seconds": 16.93682609987445
+    },
+    {
+      "curvature_weight": 0.1,
+      "misfit_rms_kelvin": 0.49545425072155796,
+      "positive": true,
+      "converged": true,
+      "seconds": 17.07353980001062
+    }
+  ],
+  "chosen": 0.1,
+  "condition_number_choice": 466.31912060713154
+}

@@ -1,0 +1,124 @@
+{
+  "status": "partial_improvement",
+  "mechanism": "local_term_rose",
+  "seeds": [
+    {
+      "seed": 0,
+      "target": {
+        "800x4001": {
+          "e415": 3.48836224725999,
+          "e417": 2.4737946261977717,
+          "improved": true
+        },
+        "1600x8001": {
+          "e415": 3.5812923120839706,
+          "e417": 2.536334791254214,
+          "improved": true
+        },
+        "interface_refined": {
+          "e415": 3.5500161857849366,
+          "e417": 2.523933901268614,
+          "improved": true
+        }
+      },
+      "target_improved_primary": true,
+      "target_improved_all_grids": true,
+      "strong_ratios": [
+        0.870025771881296,
+        0.8700757195971922,
+        0.8644561889129783
+      ],
+      "relative_l2_e415": 0.0007577693408847683,
+      "relative_l2_e417": 0.0005872096384940215,
+      "relative_l2_ratio": 0.7749187078595685,
+      "guardrail_fail": false,
+      "opening_local": 71.59309387207031,
+      "best_local": 74.65182495117188,
+      "local_rose": true,
+      "best_local_share": 0.19333863261037917
+    },
+    {
+      "seed": 5,
+      "target": {
+        "800x4001": {
+          "e415": 11.910856427249264,
+          "e417": 4.9727974544919595,
+          "improved": true
+        },
+        "1600x8001": {
+          "e415": 11.902899551187645,
+          "e417": 4.951060513553064,
+          "improved": true
+        },
+        "interface_refined": {
+          "e415": 11.880506562222317,
+          "e417": 4.941746018897155,
+          "improved": true
+        }
+      },
+      "target_improved_primary": true,
+      "target_improved_all_grids": true,
+      "strong_ratios": [
+        0.7195441899833133,
+        0.7178888869007981,
+        0.6933896867460326
+      ],
+      "relative_l2_e415": 0.0012474478601625424,
+      "relative_l2_e417": 0.0008790624479780132,
+      "relative_l2_ratio": 0.7046887297265245,
+      "guardrail_fail": false,
+      "opening_local": 71.59309387207031,
+      "best_local": 63.74335479736328,
+      "local_rose": false,
+      "best_local_share": 0.16069230272948873
+    },
+    {
+      "seed": 7,
+      "target": {
+        "800x4001": {
+          "e415": 1.2666947762031109,
+          "e417": 1.7650128212849914,
+          "improved": false
+        },
+        "1600x8001": {
+          "e415": 1.2841347779666508,
+          "e417": 1.777426055536347,
+          "improved": false
+        },
+        "interface_refined": {
+          "e415": 1.2820781749851828,
+          "e417": 1.7753474640118303,
+          "improved": false
+        }
+      },
+      "target_improved_primary": false,
+      "target_improved_all_grids": false,
+      "strong_ratios": [
+        1.0251696956746439,
+        1.0251762661019541,
+        1.0359842342520797
+      ],
+      "relative_l2_e415": 0.0005139552684479128,
+      "relative_l2_e417": 0.0005073864109460206,
+      "relative_l2_ratio": 0.9872190093084764,
+      "guardrail_fail": false,
+      "opening_local": 71.59309387207031,
+      "best_local": 29.304733276367188,
+      "local_rose": false,
+      "best_local_share": 0.03401792514926842
+    }
+  ],
+  "rule": {
+    "primary_metric": "RMSE strong-form слоя 1 в |x-0.5|<0.005, t в [0.001, 0.005)",
+    "control": "сохранённый E4.15 того же seed",
+    "supported": "ячейка ниже E4.15 на всех трёх сетках у всех трёх seed; strong-form не выше 1.05; relative L2 не выше",
+    "rejected": "guardrail нарушен хотя бы у одного seed или ячейка 800x4001 ниже не больше чем у одного seed",
+    "partial": "ячейка улучшилась не у всех seed или не на всех сетках, guardrail соблюдён",
+    "strong_form_ratio_max": 1.05,
+    "relative_l2": "не выше E4.15 того же seed",
+    "mechanism_note": "если local в лучшей точке выше стартового, член всё ещё приносится в жертву; это чтение механизма и не меняет статус ячейки",
+    "n_seeds": 3,
+    "locked_before_training": true
+  },
+  "lambda_local": 1.440700661333798e-07
+}

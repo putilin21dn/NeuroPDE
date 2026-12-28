@@ -1,0 +1,372 @@
+{
+  "readings_every_seconds": 10.0,
+  "property_prior": {
+    "tile_k": 0.18,
+    "tile_c": 0.1,
+    "pad_k": 0.1,
+    "pad_c": 0.1
+  },
+  "sensitivity_grid_gap": 0.0004326578583496405,
+  "rows": [
+    {
+      "resistance": 0.001,
+      "layout": "1: плитка 3 мм до стыка",
+      "interface_jump_kelvin": 1.9742022716058614,
+      "tile_face_max_kelvin": 458.3918345023205,
+      "pad_face_max_kelvin": 456.4176322307146,
+      "max_response_kelvin_per_10_percent": 0.137944770523859,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.04844126836782863,
+          "with_properties": 2.9767059838423804
+        },
+        "2.0": {
+          "noise_only": 0.19376507347131453,
+          "with_properties": 7.085434417352193
+        }
+      }
+    },
+    {
+      "resistance": 0.001,
+      "layout": "2: плитка 3 мм + середина SIP",
+      "interface_jump_kelvin": 1.9742022716058614,
+      "tile_face_max_kelvin": 458.3918345023205,
+      "pad_face_max_kelvin": 456.4176322307146,
+      "max_response_kelvin_per_10_percent": 0.137944770523859,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.047795930347767364,
+          "with_properties": 0.0918977229590991
+        },
+        "2.0": {
+          "noise_only": 0.19118372139106946,
+          "with_properties": 0.2839571777425772
+        }
+      }
+    },
+    {
+      "resistance": 0.001,
+      "layout": "2: обе стороны стыка",
+      "interface_jump_kelvin": 1.9742022716058614,
+      "tile_face_max_kelvin": 458.3918345023205,
+      "pad_face_max_kelvin": 456.4176322307146,
+      "max_response_kelvin_per_10_percent": 0.17299257185214856,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.03655202006568501,
+          "with_properties": 0.0759212014479169
+        },
+        "2.0": {
+          "noise_only": 0.14620808026274004,
+          "with_properties": 0.1864843255755623
+        }
+      }
+    },
+    {
+      "resistance": 0.001,
+      "layout": "3: плитка 25.4 и 47.8 мм + середина SIP",
+      "interface_jump_kelvin": 1.9742022716058614,
+      "tile_face_max_kelvin": 458.3918345023205,
+      "pad_face_max_kelvin": 456.4176322307146,
+      "max_response_kelvin_per_10_percent": 0.137944770523859,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.04706281804518493,
+          "with_properties": 0.08645081924623896
+        },
+        "2.0": {
+          "noise_only": 0.18825127218073973,
+          "with_properties": 0.2725945645585777
+        }
+      }
+    },
+    {
+      "resistance": 0.001,
+      "layout": "4: плитка 25.4 и 47.8 мм + сторона SIP + середина SIP",
+      "interface_jump_kelvin": 1.9742022716058614,
+      "tile_face_max_kelvin": 458.3918345023205,
+      "pad_face_max_kelvin": 456.4176322307146,
+      "max_response_kelvin_per_10_percent": 0.137944770523859,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.04535110624861879,
+          "with_properties": 0.07297989613800776
+        },
+        "2.0": {
+          "noise_only": 0.18140442499447515,
+          "with_properties": 0.20035792192495572
+        }
+      }
+    },
+    {
+      "resistance": 0.003,
+      "layout": "1: плитка 3 мм до стыка",
+      "interface_jump_kelvin": 5.90049318707554,
+      "tile_face_max_kelvin": 461.8363127523294,
+      "pad_face_max_kelvin": 455.93581956525384,
+      "max_response_kelvin_per_10_percent": 0.4105813418155435,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.01631591031688282,
+          "with_properties": 1.0174856975856168
+        },
+        "2.0": {
+          "noise_only": 0.06526364126753129,
+          "with_properties": 2.403303002604752
+        }
+      }
+    },
+    {
+      "resistance": 0.003,
+      "layout": "2: плитка 3 мм + середина SIP",
+      "interface_jump_kelvin": 5.90049318707554,
+      "tile_face_max_kelvin": 461.8363127523294,
+      "pad_face_max_kelvin": 455.93581956525384,
+      "max_response_kelvin_per_10_percent": 0.4105813418155435,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.016096409133436348,
+          "with_properties": 0.059709593763229346
+        },
+        "2.0": {
+          "noise_only": 0.06438563653374539,
+          "with_properties": 0.10833910125899383
+        }
+      }
+    },
+    {
+      "resistance": 0.003,
+      "layout": "2: обе стороны стыка",
+      "interface_jump_kelvin": 5.90049318707554,
+      "tile_face_max_kelvin": 461.8363127523294,
+      "pad_face_max_kelvin": 455.93581956525384,
+      "max_response_kelvin_per_10_percent": 0.5144345719571675,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.012318389188281363,
+          "with_properties": 0.06363887325161757
+        },
+        "2.0": {
+          "noise_only": 0.049273556753125454,
+          "with_properties": 0.08731501691934052
+        }
+      }
+    },
+    {
+      "resistance": 0.003,
+      "layout": "3: плитка 25.4 и 47.8 мм + середина SIP",
+      "interface_jump_kelvin": 5.90049318707554,
+      "tile_face_max_kelvin": 461.8363127523294,
+      "pad_face_max_kelvin": 455.93581956525384,
+      "max_response_kelvin_per_10_percent": 0.4105813418155435,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.015848814298364714,
+          "with_properties": 0.059673068250405976
+        },
+        "2.0": {
+          "noise_only": 0.06339525719345886,
+          "with_properties": 0.10694573466967237
+        }
+      }
+    },
+    {
+      "resistance": 0.003,
+      "layout": "4: плитка 25.4 и 47.8 мм + сторона SIP + середина SIP",
+      "interface_jump_kelvin": 5.90049318707554,
+      "tile_face_max_kelvin": 461.8363127523294,
+      "pad_face_max_kelvin": 455.93581956525384,
+      "max_response_kelvin_per_10_percent": 0.4105813418155435,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.01526680887762519,
+          "with_properties": 0.05752967936999773
+        },
+        "2.0": {
+          "noise_only": 0.06106723551050076,
+          "with_properties": 0.0870054195296142
+        }
+      }
+    },
+    {
+      "resistance": 0.01,
+      "layout": "1: плитка 3 мм до стыка",
+      "interface_jump_kelvin": 19.410173152866548,
+      "tile_face_max_kelvin": 473.6543669551684,
+      "pad_face_max_kelvin": 454.2441938023019,
+      "max_response_kelvin_per_10_percent": 1.3305999865897888,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.005077224864538759,
+          "with_properties": 0.33623127979455064
+        },
+        "2.0": {
+          "noise_only": 0.020308899458155037,
+          "with_properties": 0.7668449166135471
+        }
+      }
+    },
+    {
+      "resistance": 0.01,
+      "layout": "2: плитка 3 мм + середина SIP",
+      "interface_jump_kelvin": 19.410173152866548,
+      "tile_face_max_kelvin": 473.6543669551684,
+      "pad_face_max_kelvin": 454.2441938023019,
+      "max_response_kelvin_per_10_percent": 1.3305999865897888,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.005006596396062428,
+          "with_properties": 0.057281078704641594
+        },
+        "2.0": {
+          "noise_only": 0.020026385584249712,
+          "with_properties": 0.06712841364045322
+        }
+      }
+    },
+    {
+      "resistance": 0.01,
+      "layout": "2: обе стороны стыка",
+      "interface_jump_kelvin": 19.410173152866548,
+      "tile_face_max_kelvin": 473.6543669551684,
+      "pad_face_max_kelvin": 454.2441938023019,
+      "max_response_kelvin_per_10_percent": 1.662104170240326,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.003840531952244405,
+          "with_properties": 0.06177881442822446
+        },
+        "2.0": {
+          "noise_only": 0.01536212780897762,
+          "with_properties": 0.06692218369456071
+        }
+      }
+    },
+    {
+      "resistance": 0.01,
+      "layout": "3: плитка 25.4 и 47.8 мм + середина SIP",
+      "interface_jump_kelvin": 19.410173152866548,
+      "tile_face_max_kelvin": 473.6543669551684,
+      "pad_face_max_kelvin": 454.2441938023019,
+      "max_response_kelvin_per_10_percent": 1.3305999865897888,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.004928822693381911,
+          "with_properties": 0.056269730016158606
+        },
+        "2.0": {
+          "noise_only": 0.019715290773527645,
+          "with_properties": 0.06686828966881497
+        }
+      }
+    },
+    {
+      "resistance": 0.01,
+      "layout": "4: плитка 25.4 и 47.8 мм + сторона SIP + середина SIP",
+      "interface_jump_kelvin": 19.410173152866548,
+      "tile_face_max_kelvin": 473.6543669551684,
+      "pad_face_max_kelvin": 454.2441938023019,
+      "max_response_kelvin_per_10_percent": 1.3305999865897888,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.004741768457061579,
+          "with_properties": 0.055698698837139245
+        },
+        "2.0": {
+          "noise_only": 0.018967073828246316,
+          "with_properties": 0.06321147064006026
+        }
+      }
+    },
+    {
+      "resistance": 0.03,
+      "layout": "1: плитка 3 мм до стыка",
+      "interface_jump_kelvin": 56.026765173530464,
+      "tile_face_max_kelvin": 505.4197606160823,
+      "pad_face_max_kelvin": 449.39299544255186,
+      "max_response_kelvin_per_10_percent": 3.669129893343097,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.0018808330865893348,
+          "with_properties": 0.1509340830740088
+        },
+        "2.0": {
+          "noise_only": 0.007523332346357339,
+          "with_properties": 0.30454594656157447
+        }
+      }
+    },
+    {
+      "resistance": 0.03,
+      "layout": "2: плитка 3 мм + середина SIP",
+      "interface_jump_kelvin": 56.026765173530464,
+      "tile_face_max_kelvin": 505.4197606160823,
+      "pad_face_max_kelvin": 449.39299544255186,
+      "max_response_kelvin_per_10_percent": 3.669129893343097,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.0018522447823187225,
+          "with_properties": 0.057673333928827314
+        },
+        "2.0": {
+          "noise_only": 0.00740897912927489,
+          "with_properties": 0.06360750597840317
+        }
+      }
+    },
+    {
+      "resistance": 0.03,
+      "layout": "2: обе стороны стыка",
+      "interface_jump_kelvin": 56.026765173530464,
+      "tile_face_max_kelvin": 505.4197606160823,
+      "pad_face_max_kelvin": 449.39299544255186,
+      "max_response_kelvin_per_10_percent": 4.547460875268996,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.001429387673405986,
+          "with_properties": 0.06037755649809694
+        },
+        "2.0": {
+          "noise_only": 0.005717550693623944,
+          "with_properties": 0.0645961977881531
+        }
+      }
+    },
+    {
+      "resistance": 0.03,
+      "layout": "3: плитка 25.4 и 47.8 мм + середина SIP",
+      "interface_jump_kelvin": 56.026765173530464,
+      "tile_face_max_kelvin": 505.4197606160823,
+      "pad_face_max_kelvin": 449.39299544255186,
+      "max_response_kelvin_per_10_percent": 3.669129893343097,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.0018226728619584215,
+          "with_properties": 0.05625528436064053
+        },
+        "2.0": {
+          "noise_only": 0.007290691447833686,
+          "with_properties": 0.06284324206042767
+        }
+      }
+    },
+    {
+      "resistance": 0.03,
+      "layout": "4: плитка 25.4 и 47.8 мм + сторона SIP + середина SIP",
+      "interface_jump_kelvin": 56.026765173530464,
+      "tile_face_max_kelvin": 505.4197606160823,
+      "pad_face_max_kelvin": 449.39299544255186,
+      "max_response_kelvin_per_10_percent": 3.669129893343097,
+      "uncertainty": {
+        "0.5": {
+          "noise_only": 0.001747163476025937,
+          "with_properties": 0.05567728363024769
+        },
+        "2.0": {
+          "noise_only": 0.006988653904103748,
+          "with_properties": 0.06124910180531919
+        }
+      }
+    }
+  ]
+}

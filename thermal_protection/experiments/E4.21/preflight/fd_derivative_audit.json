@@ -1,0 +1,277 @@
+{
+  "scheme": "conservative backward Euler, cell centers, flux q = k_face (T_right - T_left) / dx",
+  "time_order": "backward difference is first order at t_n; central and BDF2 are the independent second-order estimates",
+  "space_order": "3-point second derivative is the operator the scheme enforces inside a layer; 5-point is the independent estimate",
+  "interface": "a stencil that crosses x=0.5 is not used; the interface-adjacent cell has no 3-point or 5-point reference",
+  "acceptance_rule": {
+    "coverage_min": 0.5,
+    "proxy_fraction_of_pinn_gap": 0.1,
+    "text": "эталон принимается, если покрытие не меньше 0.5, strong-form остаток FD на центральной и пятиточечной оценках меньше 0.1 RMSE невязки PINN, расхождение central и BDF2 меньше 0.1 разности A, а расхождение 5- и 3-точечных T_xx меньше 0.1 разности B. Разность backward и central в порог не входит: это погрешность схемы, а не выбранной оценки."
+  },
+  "scheme_check": {
+    "dx": 0.0012499999999999998,
+    "dt": 2.5e-05,
+    "n_left": 400.0,
+    "interface_face_conductivity": 1.6666666666666665,
+    "scheme_interior_rmse": 8.767304584443912e-11,
+    "scheme_interior_max": 1.2479048905333912e-09,
+    "interface_cell_x": 0.499375,
+    "interface_cell_scheme_rmse": 4.6646980448071055e-11,
+    "interface_cell_scheme_max": 2.7533175739336e-10,
+    "crossed_stencil_vs_flux_rmse": 424.67880303273057,
+    "valid_xx5_count": 792.0,
+    "valid_xx3_count": 796.0
+  },
+  "x1_layer_1": [
+    0.49562500000000004,
+    0.496875,
+    0.498125,
+    0.499375
+  ],
+  "x1_with_5_point": [
+    0.49562500000000004,
+    0.496875
+  ],
+  "regions": [
+    {
+      "scope": "domain",
+      "count": 3200800,
+      "usable": 3166416,
+      "coverage": 0.9892576855786054,
+      "fd_higher_order_residual_rmse": 0.008503330200740206,
+      "proxy_time_backward_vs_central_rmse": 0.008449341598069938,
+      "proxy_time_central_vs_bdf2_rmse": 0.0022076727756537968,
+      "proxy_space_xx5_vs_xx3_rmse": 6.993854165079309e-05
+    },
+    {
+      "scope": "layer_1",
+      "count": 1600400,
+      "usable": 1583208,
+      "coverage": 0.9892576855786054,
+      "fd_higher_order_residual_rmse": 0.007803815416804948,
+      "proxy_time_backward_vs_central_rmse": 0.007709683011315514,
+      "proxy_time_central_vs_bdf2_rmse": 0.0025309640272414722,
+      "proxy_space_xx5_vs_xx3_rmse": 9.67455651648052e-05
+    },
+    {
+      "scope": "layer_1_W1",
+      "count": 1600,
+      "usable": 792,
+      "coverage": 0.495,
+      "fd_higher_order_residual_rmse": 0.20160132480248982,
+      "proxy_time_backward_vs_central_rmse": 0.1988014429224684,
+      "proxy_time_central_vs_bdf2_rmse": 0.10559270131179609,
+      "proxy_space_xx5_vs_xx3_rmse": 0.0029173083725686495
+    },
+    {
+      "scope": "layer_1_W2",
+      "count": 14400,
+      "usable": 14256,
+      "coverage": 0.99,
+      "fd_higher_order_residual_rmse": 0.058712713814022745,
+      "proxy_time_backward_vs_central_rmse": 0.058044488109252224,
+      "proxy_time_central_vs_bdf2_rmse": 0.009577989347614824,
+      "proxy_space_xx5_vs_xx3_rmse": 0.0006725878708018716
+    },
+    {
+      "scope": "layer_1_W3",
+      "count": 64000,
+      "usable": 63360,
+      "coverage": 0.99,
+      "fd_higher_order_residual_rmse": 0.01160953853061761,
+      "proxy_time_backward_vs_central_rmse": 0.01148826647816868,
+      "proxy_time_central_vs_bdf2_rmse": 0.00022282848123670899,
+      "proxy_space_xx5_vs_xx3_rmse": 0.00012128353782793083
+    },
+    {
+      "scope": "layer_1_W4",
+      "count": 80000,
+      "usable": 79200,
+      "coverage": 0.99,
+      "fd_higher_order_residual_rmse": 0.004382068380490895,
+      "proxy_time_backward_vs_central_rmse": 0.004336795020922692,
+      "proxy_time_central_vs_bdf2_rmse": 2.5583997247777455e-05,
+      "proxy_space_xx5_vs_xx3_rmse": 4.527402349825595e-05
+    },
+    {
+      "scope": "layer_1_W5",
+      "count": 1440400,
+      "usable": 1425600,
+      "coverage": 0.9897250763676756,
+      "fd_higher_order_residual_rmse": 0.0018772058964756212,
+      "proxy_time_backward_vs_central_rmse": 0.0018578428520058124,
+      "proxy_time_central_vs_bdf2_rmse": 2.785829361797654e-06,
+      "proxy_space_xx5_vs_xx3_rmse": 1.9363073071123883e-05
+    },
+    {
+      "scope": "layer_1_X1",
+      "count": 16004,
+      "usable": 7996,
+      "coverage": 0.4996250937265684,
+      "fd_higher_order_residual_rmse": 0.022001543920329863,
+      "proxy_time_backward_vs_central_rmse": 0.021560011937466785,
+      "proxy_time_central_vs_bdf2_rmse": 0.02285288222274224,
+      "proxy_space_xx5_vs_xx3_rmse": 0.000452164854845803
+    },
+    {
+      "scope": "layer_1_X2",
+      "count": 16004,
+      "usable": 15992,
+      "coverage": 0.9992501874531368,
+      "fd_higher_order_residual_rmse": 0.03161315639004382,
+      "proxy_time_backward_vs_central_rmse": 0.031125505019753315,
+      "proxy_time_central_vs_bdf2_rmse": 0.016942716679764654,
+      "proxy_space_xx5_vs_xx3_rmse": 0.0004921352714362068
+    },
+    {
+      "scope": "layer_1_X3",
+      "count": 32008,
+      "usable": 31984,
+      "coverage": 0.9992501874531368,
+      "fd_higher_order_residual_rmse": 0.031512148046977315,
+      "proxy_time_backward_vs_central_rmse": 0.031139648054627062,
+      "proxy_time_central_vs_bdf2_rmse": 0.005814944478213579,
+      "proxy_space_xx5_vs_xx3_rmse": 0.00037429258587599125
+    },
+    {
+      "scope": "layer_1_X4",
+      "count": 96024,
+      "usable": 95952,
+      "coverage": 0.9992501874531368,
+      "fd_higher_order_residual_rmse": 0.017962654086035885,
+      "proxy_time_backward_vs_central_rmse": 0.01777641821229096,
+      "proxy_time_central_vs_bdf2_rmse": 0.0017156658949084387,
+      "proxy_space_xx5_vs_xx3_rmse": 0.00018707959932623408
+    },
+    {
+      "scope": "layer_1_X5",
+      "count": 1440360,
+      "usable": 1431284,
+      "coverage": 0.9936987975228415,
+      "fd_higher_order_residual_rmse": 0.0031100050235449584,
+      "proxy_time_backward_vs_central_rmse": 0.0030779559577609585,
+      "proxy_time_central_vs_bdf2_rmse": 8.850938344234786e-05,
+      "proxy_space_xx5_vs_xx3_rmse": 3.2062184964140154e-05
+    },
+    {
+      "scope": "layer_2",
+      "count": 1600400,
+      "usable": 1583208,
+      "coverage": 0.9892576855786054,
+      "fd_higher_order_residual_rmse": 0.00914951987516713,
+      "proxy_time_backward_vs_central_rmse": 0.009129268029080043,
+      "proxy_time_central_vs_bdf2_rmse": 0.0018280752888039113,
+      "proxy_space_xx5_vs_xx3_rmse": 2.0569269248611456e-05
+    },
+    {
+      "scope": "layer_2_W1",
+      "count": 1600,
+      "usable": 792,
+      "coverage": 0.495,
+      "fd_higher_order_residual_rmse": 0.14632231661698208,
+      "proxy_time_backward_vs_central_rmse": 0.1459170979313872,
+      "proxy_time_central_vs_bdf2_rmse": 0.07697360957108443,
+      "proxy_space_xx5_vs_xx3_rmse": 0.00042383892913628663
+    },
+    {
+      "scope": "layer_2_W2",
+      "count": 14400,
+      "usable": 14256,
+      "coverage": 0.99,
+      "fd_higher_order_residual_rmse": 0.05470632735593569,
+      "proxy_time_backward_vs_central_rmse": 0.05458542645902387,
+      "proxy_time_central_vs_bdf2_rmse": 0.006468463842649804,
+      "proxy_space_xx5_vs_xx3_rmse": 0.00012143631992538598
+    },
+    {
+      "scope": "layer_2_W3",
+      "count": 64000,
+      "usable": 63360,
+      "coverage": 0.99,
+      "fd_higher_order_residual_rmse": 0.024884640364662012,
+      "proxy_time_backward_vs_central_rmse": 0.024832661255169284,
+      "proxy_time_central_vs_bdf2_rmse": 0.00016275683598768976,
+      "proxy_space_xx5_vs_xx3_rmse": 5.197956442006344e-05
+    },
+    {
+      "scope": "layer_2_W4",
+      "count": 80000,
+      "usable": 79200,
+      "coverage": 0.99,
+      "fd_higher_order_residual_rmse": 0.014746198970312306,
+      "proxy_time_backward_vs_central_rmse": 0.01471546901445459,
+      "proxy_time_central_vs_bdf2_rmse": 3.539657743138172e-05,
+      "proxy_space_xx5_vs_xx3_rmse": 3.0729889857146767e-05
+    },
+    {
+      "scope": "layer_2_W5",
+      "count": 1440400,
+      "usable": 1425600,
+      "coverage": 0.9897250763676756,
+      "fd_higher_order_residual_rmse": 0.0033976093551704068,
+      "proxy_time_backward_vs_central_rmse": 0.0033905342406472024,
+      "proxy_time_central_vs_bdf2_rmse": 5.636090029025713e-06,
+      "proxy_space_xx5_vs_xx3_rmse": 7.075092593086995e-06
+    },
+    {
+      "scope": "layer_2_X1",
+      "count": 16004,
+      "usable": 7996,
+      "coverage": 0.4996250937265684,
+      "fd_higher_order_residual_rmse": 0.008981683925364466,
+      "proxy_time_backward_vs_central_rmse": 0.008953484368168601,
+      "proxy_time_central_vs_bdf2_rmse": 0.008209051905791827,
+      "proxy_space_xx5_vs_xx3_rmse": 3.156176744967265e-05
+    },
+    {
+      "scope": "layer_2_X2",
+      "count": 16004,
+      "usable": 15992,
+      "coverage": 0.9992501874531368,
+      "fd_higher_order_residual_rmse": 0.012079354505185725,
+      "proxy_time_backward_vs_central_rmse": 0.012038666407978767,
+      "proxy_time_central_vs_bdf2_rmse": 0.010218746423873765,
+      "proxy_space_xx5_vs_xx3_rmse": 4.318232905007388e-05
+    },
+    {
+      "scope": "layer_2_X3",
+      "count": 32008,
+      "usable": 31984,
+      "coverage": 0.9992501874531368,
+      "fd_higher_order_residual_rmse": 0.016363767351080718,
+      "proxy_time_backward_vs_central_rmse": 0.016315517996083995,
+      "proxy_time_central_vs_bdf2_rmse": 0.008359523553639033,
+      "proxy_space_xx5_vs_xx3_rmse": 4.927257344982386e-05
+    },
+    {
+      "scope": "layer_2_X4",
+      "count": 96024,
+      "usable": 95952,
+      "coverage": 0.9992501874531368,
+      "fd_higher_order_residual_rmse": 0.01731529008080915,
+      "proxy_time_backward_vs_central_rmse": 0.017275444648899102,
+      "proxy_time_central_vs_bdf2_rmse": 0.002781682501301043,
+      "proxy_space_xx5_vs_xx3_rmse": 4.007922272285289e-05
+    },
+    {
+      "scope": "layer_2_X5",
+      "count": 1440360,
+      "usable": 1431284,
+      "coverage": 0.9936987975228415,
+      "fd_higher_order_residual_rmse": 0.008027153752997358,
+      "proxy_time_backward_vs_central_rmse": 0.008010439995182307,
+      "proxy_time_central_vs_bdf2_rmse": 0.0002702617912431231,
+      "proxy_space_xx5_vs_xx3_rmse": 1.672317003279882e-05
+    },
+    {
+      "scope": "layer_1_X1_W3",
+      "count": 640,
+      "usable": 320,
+      "coverage": 0.5,
+      "fd_higher_order_residual_rmse": 0.01498021731457771,
+      "proxy_time_backward_vs_central_rmse": 0.014826178339806968,
+      "proxy_time_central_vs_bdf2_rmse": 0.0001082669583957564,
+      "proxy_space_xx5_vs_xx3_rmse": 0.00015404258427082024
+    }
+  ]
+}

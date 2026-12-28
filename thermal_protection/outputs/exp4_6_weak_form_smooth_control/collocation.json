@@ -1,0 +1,11 @@
+{
+  "seed": 0,
+  "n_interior": 4096,
+  "n_boundary": 512,
+  "n_interface": 512,
+  "n_volumes": 128,
+  "interior_1_checksum": 1220.2178955078125,
+  "interior_2_checksum": 3291.178466796875,
+  "volume_checksum": 136.6197052001953,
+  "volumes_cross_interface": false
+}

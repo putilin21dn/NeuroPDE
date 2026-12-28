@@ -1,0 +1,20 @@
+{
+  "dx": 0.0012499999999999998,
+  "dt": 2.5e-05,
+  "k_face": 1.6666666666666665,
+  "interface_flux_gap": 4.440892098500626e-16,
+  "global_energy_gap": 4.440892098500626e-16,
+  "global_flux_reconstruction_gap": 3.3306690738754696e-16,
+  "stored_balance_max": 7.300687832056951e-13,
+  "layer_scheme_rmse": 8.446410522005936e-12,
+  "layer_scheme_max": 3.5427216715788745e-11,
+  "central_minus_scheme_rmse": 0.0013694917258069252,
+  "initial_gap": 0.0,
+  "midpoint_initial_gap": 2.045308636344778e-07,
+  "exact_layer_integral": 0.31830988618379064,
+  "formula": {
+    "residual_vs_layer_residual": 0.0,
+    "divergence_vs_k_Txx": 0.0,
+    "samples": 128.0
+  }
+}

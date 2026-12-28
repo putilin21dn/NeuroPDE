@@ -1,0 +1,66 @@
+{
+  "experiment": "exp2_k_of_t",
+  "summary": "Прямая задача с известным k(T) = 1 + 0.2 T. Точное поле sin(πx) exp(-t), источник выведен из уравнения. k не обучается.",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "seed": 0,
+  "train_seconds": 173.64649280000594,
+  "weights": {
+    "physics": 0.019011933490056834,
+    "boundary": 1.0,
+    "initial": 16.84137804155613
+  },
+  "final_unweighted_losses": {
+    "physics": 6.007064803270623e-05,
+    "boundary": 2.1220905921381927e-08,
+    "initial": 2.4903599182835023e-09
+  },
+  "metrics_vs_exact": {
+    "mae": 5.928025854434497e-05,
+    "rmse": 8.059268842312386e-05,
+    "max_abs": 0.00041847582906496606,
+    "relative_l2": 0.0003431086000581412
+  },
+  "finite_difference_vs_exact": {
+    "mae": 2.756546532869907e-05,
+    "rmse": 3.143092244407445e-05,
+    "max_abs": 5.573374569756151e-05,
+    "relative_l2": 0.00013435938555143623
+  },
+  "metrics_vs_finite_difference": {
+    "mae": 6.35999446226399e-05,
+    "rmse": 8.406347126134424e-05,
+    "max_abs": 0.0004188930615782738,
+    "relative_l2": 0.0003593319949221726
+  },
+  "boundary_and_initial": {
+    "left_rmse": 5.4629552323604e-05,
+    "right_rmse": 0.00013505308015737683,
+    "left_max_abs": 0.00010918918997049332,
+    "right_max_abs": 0.0004186546429991722,
+    "initial_rmse": 4.9993754900765285e-05,
+    "initial_relative_l2": 0.00016178163808940036,
+    "initial_max_abs": 0.00019743398810589952
+  },
+  "holdout_residual_rmse": 0.008334374986588955,
+  "acceptance": {
+    "relative_l2_below_1e-3": true,
+    "max_abs_below_1e-2": true,
+    "boundary_rmse_below_1e-4": false,
+    "initial_relative_l2_below_1e-4": false
+  },
+  "architecture": {
+    "hidden_dim": 128,
+    "num_hidden_layers": 5
+  },
+  "collocation": {
+    "interior": 4096,
+    "boundary_per_side": 1024,
+    "initial": 512
+  },
+  "optimizer": {
+    "adam_epochs": 12000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 100
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "case": "E5.1_sine_5_modes",
+  "seed": 1,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 682.0908613000065,
+    "best_stage": "lbfgs",
+    "best_loss": 4.18399395130109e-06,
+    "final_losses": {
+      "physics_1": 0.00032658371492289007,
+      "physics_2": 4.748674837173894e-05,
+      "boundary": 3.5719962543367956e-09,
+      "interface_temperature": 5.214071951975541e-10,
+      "interface_flux": 2.844978475025073e-08
+    },
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 100.0,
+      "interface_temperature": 55.0353640593348,
+      "interface_flux": 2.0173900705211665
+    },
+    "opening_losses": {
+      "physics_1": 117.2967300415039,
+      "physics_2": 1871.4881591796875,
+      "boundary": 0.00855074729770422,
+      "interface_temperature": 0.018170135095715523,
+      "interface_flux": 0.4956899583339691
+    }
+  },
+  "metrics": {
+    "relative_l2": 8.644228948594613e-05,
+    "rmse": 1.817739769447972e-05,
+    "max_abs": 0.0003465885715094499,
+    "relative_l2_layer_1": 0.0001029407397763276,
+    "relative_l2_layer_2": 6.523033481519918e-05,
+    "temperature_jump_max": 0.00013315677642822266,
+    "flux_jump_max_over_scale": 0.0002898986276704818,
+    "interface_flux_rmse_over_scale": 0.00027674733351034823,
+    "interface_temperature_rmse": 1.4120941902839446e-05,
+    "residual_rmse_1": 0.0222283439680895,
+    "residual_rmse_2": 0.007303688735485228,
+    "residual_rmse_mean": 0.014766016351787363,
+    "residual_max": 0.5611109733581543,
+    "residual_over_storage": 0.0019230797740771315,
+    "corner_residual_rmse": 0.10753675897496721,
+    "fd_vs_exact_relative_l2": 3.3812681960012116e-06
+  },
+  "info": {
+    "k1": 1.0,
+    "k2": 5.0,
+    "n_modes": 5,
+    "mu": [
+      23.705414883307235,
+      68.55489716192095,
+      164.2966049027422,
+      320.14241802898664,
+      463.7986830444294
+    ]
+  }
+}

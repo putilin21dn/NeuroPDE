@@ -1,0 +1,534 @@
+{
+  "status": "pass",
+  "critical_failed": [],
+  "checks": [
+    {
+      "name": "cuda_available",
+      "passed": true,
+      "critical": true,
+      "detail": "CUDA нужна для того же протокола, что в E4.13"
+    },
+    {
+      "name": "tf32_disabled",
+      "passed": true,
+      "critical": true,
+      "detail": "matmul и cudnn TF32 выключены"
+    },
+    {
+      "name": "e410_checkpoint",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt"
+    },
+    {
+      "name": "e413_control_checkpoint",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\control\\checkpoint.pt"
+    },
+    {
+      "name": "e410_has_no_optimizer_state",
+      "passed": true,
+      "critical": true,
+      "detail": "пути оптимизатора: []"
+    },
+    {
+      "name": "init_fingerprint_is_e410b",
+      "passed": true,
+      "critical": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "init_path_is_not_e413",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt"
+    },
+    {
+      "name": "e413_A_seed_0",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\temperature\\seed_0\\checkpoint.pt"
+    },
+    {
+      "name": "e413_A_seed_0_fingerprint",
+      "passed": true,
+      "critical": true,
+      "detail": "608bd0a0b47b82d60c832615a5d418a53a8220d7f692cfb1bf757e3f624191d5:67b003abb7d95b4e45d3023c1bf18be2751e0356a7bda49f784cc69f9ab862c0"
+    },
+    {
+      "name": "e413_A_seed_0_is_not_init",
+      "passed": true,
+      "critical": true,
+      "detail": "E4.13 A не совпадает со стартом E4.10 B"
+    },
+    {
+      "name": "e413_A_seed_0_started_from_e410",
+      "passed": true,
+      "critical": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "e413_A_seed_5",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\temperature\\seed_5\\checkpoint.pt"
+    },
+    {
+      "name": "e413_A_seed_5_fingerprint",
+      "passed": true,
+      "critical": true,
+      "detail": "d35c8b651de0d4bcbb3e5575eb6a762f2eb3a47718129ccb0203a9472368a6c3:fd3d92fc2b7027f7e4ced7f47e653febb2b08da700c84a0d57c3e6ea0ba54725"
+    },
+    {
+      "name": "e413_A_seed_5_is_not_init",
+      "passed": true,
+      "critical": true,
+      "detail": "E4.13 A не совпадает со стартом E4.10 B"
+    },
+    {
+      "name": "e413_A_seed_5_started_from_e410",
+      "passed": true,
+      "critical": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "e413_A_seed_7",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\temperature\\seed_7\\checkpoint.pt"
+    },
+    {
+      "name": "e413_A_seed_7_fingerprint",
+      "passed": true,
+      "critical": true,
+      "detail": "c088833d361f7fab6e8c937f9ba9a05e76ced092901fe9b85681dffe04e7e9bb:85ce1362de71f9fa760903237bb356ac08888a6018f7bf213d42ea6047ad2278"
+    },
+    {
+      "name": "e413_A_seed_7_is_not_init",
+      "passed": true,
+      "critical": true,
+      "detail": "E4.13 A не совпадает со стартом E4.10 B"
+    },
+    {
+      "name": "e413_A_seed_7_started_from_e410",
+      "passed": true,
+      "critical": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "base_points_seed_0",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_12_interface_robustness\\points\\seed_0\\collocation.pt"
+    },
+    {
+      "name": "base_hash_matches_e413_seed_0",
+      "passed": true,
+      "critical": true,
+      "detail": "a85dfb4435d4a1847c1682265fadef566fc2f3018d62a327df506b09e1a64e96"
+    },
+    {
+      "name": "base_hash_matches_metrics_seed_0",
+      "passed": true,
+      "critical": true,
+      "detail": "6dde0ddf9b62cc50b95d3df215c4b4c997ab3222498f79efb9ffd7bf78fa163b"
+    },
+    {
+      "name": "base_points_seed_5",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\points\\seed_5\\collocation.pt"
+    },
+    {
+      "name": "base_hash_matches_e413_seed_5",
+      "passed": true,
+      "critical": true,
+      "detail": "e41ed702ba6544912f92b072332330551079ed6abf95a78ed67311c3e0054582"
+    },
+    {
+      "name": "base_hash_matches_metrics_seed_5",
+      "passed": true,
+      "critical": true,
+      "detail": "c92bd21ab5344c33f30b93ff0a0cdc2fcc9774f8547959b6c3a1e301588a79c6"
+    },
+    {
+      "name": "base_points_seed_7",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\points\\seed_7\\collocation.pt"
+    },
+    {
+      "name": "base_hash_matches_e413_seed_7",
+      "passed": true,
+      "critical": true,
+      "detail": "85d8a5a9b1c6ccd3fdcdddc854841d3415ef2b1a016dad92beda126b83418a9d"
+    },
+    {
+      "name": "base_hash_matches_metrics_seed_7",
+      "passed": true,
+      "critical": true,
+      "detail": "ffd929ab8f83d3cbc5e19823a6fd768bc7797317585f21d0678513ad6f911d56"
+    },
+    {
+      "name": "base_samples_differ_across_seeds",
+      "passed": true,
+      "critical": true,
+      "detail": "внутренние точки seed 0, 5 и 7 попарно различаются"
+    },
+    {
+      "name": "base_linspace_shared",
+      "passed": true,
+      "critical": true,
+      "detail": "граничные linspace совпали между seed"
+    },
+    {
+      "name": "stored_local_files_match",
+      "passed": true,
+      "critical": true,
+      "detail": "E4.10 и копия E4.13 локальной полосы совпали"
+    },
+    {
+      "name": "regenerated_local_matches_e413",
+      "passed": true,
+      "critical": true,
+      "detail": "повтор sample_local_band(TARGET_BAND, seed=0) совпал с файлом"
+    },
+    {
+      "name": "local_x_hash_matches_config",
+      "passed": true,
+      "critical": true,
+      "detail": "7d3673a1f38d1cc226ad8289a91e069b15b9b53d4ba7495c4ea5a19f734ff77c"
+    },
+    {
+      "name": "generator_replay_exact",
+      "passed": true,
+      "critical": true,
+      "detail": "те же четыре блока torch.rand, аффинное отображение только меняет границы t"
+    },
+    {
+      "name": "local_x_unchanged",
+      "passed": true,
+      "critical": true,
+      "detail": "x обоих слоёв совпали побитово"
+    },
+    {
+      "name": "local_t_changed",
+      "passed": true,
+      "critical": true,
+      "detail": "t обоих слоёв изменились"
+    },
+    {
+      "name": "local_count_unchanged",
+      "passed": true,
+      "critical": true,
+      "detail": "{'layer_1': 1024, 'layer_2': 1024}"
+    },
+    {
+      "name": "local_time_window",
+      "passed": true,
+      "critical": true,
+      "detail": "новая полоса полуинтервал [1e-4, 5e-3) и большая часть точек лежит после 1e-3"
+    },
+    {
+      "name": "local_space_window",
+      "passed": true,
+      "critical": true,
+      "detail": "пространственная полоса |x-0.5| < 0.005, стык не входит"
+    },
+    {
+      "name": "only_t_stop_changed",
+      "passed": true,
+      "critical": true,
+      "detail": "t_stop 1e-3 -> 5e-3"
+    },
+    {
+      "name": "local_loss_is_mean",
+      "passed": true,
+      "critical": true,
+      "detail": "L = L_base + lambda_local * (mean(R1^2) + mean(R2^2))"
+    },
+    {
+      "name": "protocol_A_coefficients",
+      "passed": true,
+      "critical": true,
+      "detail": "λ_T, λ_q=0, λ_local, Adam, LBFGS, clip совпали с E4.13 A"
+    },
+    {
+      "name": "interface_hash",
+      "passed": true,
+      "critical": true,
+      "detail": "68b3fed1aa536331f56da02016259c4b72a87e3c94fd0dc9f31ca31c2eeea140"
+    },
+    {
+      "name": "set_seed_does_not_change_weights_0",
+      "passed": true,
+      "critical": true,
+      "detail": "веса остаются E4.10 B"
+    },
+    {
+      "name": "lambda_multiplies_mean_seed_0",
+      "passed": true,
+      "critical": true,
+      "detail": "local=71.59318542480469"
+    },
+    {
+      "name": "set_seed_does_not_change_weights_5",
+      "passed": true,
+      "critical": true,
+      "detail": "веса остаются E4.10 B"
+    },
+    {
+      "name": "lambda_multiplies_mean_seed_5",
+      "passed": true,
+      "critical": true,
+      "detail": "local=71.59318542480469"
+    },
+    {
+      "name": "set_seed_does_not_change_weights_7",
+      "passed": true,
+      "critical": true,
+      "detail": "веса остаются E4.10 B"
+    },
+    {
+      "name": "lambda_multiplies_mean_seed_7",
+      "passed": true,
+      "critical": true,
+      "detail": "local=71.59318542480469"
+    },
+    {
+      "name": "architecture_unchanged",
+      "passed": true,
+      "critical": true,
+      "detail": "MultichannelLayer, tanh, 12801 параметров на слой"
+    },
+    {
+      "name": "pde_coefficients",
+      "passed": true,
+      "critical": true,
+      "detail": "k1=1, k2=5, rho=c=1, xi=0.5, t_final=0.1"
+    },
+    {
+      "name": "evaluation_grids",
+      "passed": true,
+      "critical": true,
+      "detail": "те же _axes и interface_refined_axes, что у E4.13"
+    },
+    {
+      "name": "fd_reference",
+      "passed": true,
+      "critical": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_two_layer_transient\\fd_reference.npz совпал с сеткой 800×4001, зазор по координатам не больше 1e-12"
+    },
+    {
+      "name": "core_sources_not_modified",
+      "passed": true,
+      "critical": true,
+      "detail": "git чист либо недоступен, хеши файлов записаны"
+    },
+    {
+      "name": "per_seed_init_independent",
+      "passed": true,
+      "critical": true,
+      "detail": "каждый seed заново читает checkpoint E4.10 B; веса предыдущего seed не переносятся"
+    },
+    {
+      "name": "shared_local_sample_is_intentional",
+      "passed": true,
+      "critical": false,
+      "detail": "Локальная полоса E4.13 одна на все seed, generator seed 0. E4.15 сохраняет эту общность и меняет только t_stop. Отдельная локальная выборка на training seed была бы вторым фактором."
+    }
+  ],
+  "ambiguity": {
+    "point": "Формулировка «собственная выборка seed» относится в E4.13 к внутренним точкам. Локальная полоса общая.",
+    "decision": "Оставлен общий generator seed 0. Изменён только t_stop этой полосы."
+  },
+  "seed0_limitation": "Seed 0 в E4.13 импортирован из более раннего прогона. E4.15 обучает его заново от E4.10 B. Это парное сравнение по seed и по точкам, но не побитовое повторение старой стохастической траектории.",
+  "normalization": {
+    "local_loss": "MSE слоя 1 + MSE слоя 2",
+    "reduction": "torch.mean по точкам своего слоя, затем сумма двух слоёв",
+    "formula": "L = L_base + lambda_local * (mean(R1^2) + mean(R2^2))",
+    "mean_in_source": true,
+    "total_scales_by_lambda_only": true,
+    "extra_scaling_by_other_group_size": false,
+    "lambda_recalibrated": false,
+    "n_local_per_layer": 1024,
+    "note": "λ заморожен и не пересчитывается. Стартовое значение λ L_local изменится, потому что точки лежат в другом времени и невязка на них другая. Это следствие сдвига носителя выборки при неизменном среднем и неизменном λ, а не второй фактор эксперимента."
+  },
+  "openings_on_e410b": {
+    "0": {
+      "e413_band": {
+        "total": 6.530537939397618e-05,
+        "base": 5.4990934586385265e-05,
+        "local": 342.9723205566406,
+        "local_weighted": 7.054075284987499e-06,
+        "temperature": 1.192895183521614e-06,
+        "temperature_weighted": 1.031444634385967e-05,
+        "flux": 2.041450443357462e-06,
+        "flux_weighted": 0.0,
+        "temperature_early": 2.384864501436823e-06,
+        "temperature_late": 9.258466215911199e-10,
+        "flux_early": 4.029027422802756e-06,
+        "flux_late": 5.387342127960437e-08,
+        "physics_1": 0.0009481539600528777,
+        "physics_2": 0.002002440858632326,
+        "boundary": 2.3643611513080032e-08,
+        "interface_temperature": 8.799166550943482e-08,
+        "interface_flux": 7.56398321755114e-08
+      },
+      "e415_band": {
+        "total": 5.972379585728049e-05,
+        "base": 4.9409351049689576e-05,
+        "local": 71.59318542480469,
+        "local_weighted": 1.4724911883821807e-06,
+        "temperature": 1.192895183521614e-06,
+        "temperature_weighted": 1.031444634385967e-05,
+        "flux": 2.041450443357462e-06,
+        "flux_weighted": 0.0,
+        "temperature_early": 2.384864501436823e-06,
+        "temperature_late": 9.258466215911199e-10,
+        "flux_early": 4.029027422802756e-06,
+        "flux_late": 5.387342127960437e-08,
+        "physics_1": 0.0009481539600528777,
+        "physics_2": 0.002002440858632326,
+        "boundary": 2.3643611513080032e-08,
+        "interface_temperature": 8.799166550943482e-08,
+        "interface_flux": 7.56398321755114e-08
+      }
+    },
+    "5": {
+      "e413_band": {
+        "total": 0.0002210866950917989,
+        "base": 0.0002107722539221868,
+        "local": 342.9723205566406,
+        "local_weighted": 7.054075284987499e-06,
+        "temperature": 1.192895183521614e-06,
+        "temperature_weighted": 1.031444634385967e-05,
+        "flux": 2.041450443357462e-06,
+        "flux_weighted": 0.0,
+        "temperature_early": 2.384864501436823e-06,
+        "temperature_late": 9.258466215911199e-10,
+        "flux_early": 4.029027422802756e-06,
+        "flux_late": 5.387342127960437e-08,
+        "physics_1": 0.002068299101665616,
+        "physics_2": 0.015513226389884949,
+        "boundary": 2.3643611513080032e-08,
+        "interface_temperature": 8.799166550943482e-08,
+        "interface_flux": 7.56398321755114e-08
+      },
+      "e415_band": {
+        "total": 0.00021550511883106083,
+        "base": 0.00020519067766144872,
+        "local": 71.59318542480469,
+        "local_weighted": 1.4724911883821807e-06,
+        "temperature": 1.192895183521614e-06,
+        "temperature_weighted": 1.031444634385967e-05,
+        "flux": 2.041450443357462e-06,
+        "flux_weighted": 0.0,
+        "temperature_early": 2.384864501436823e-06,
+        "temperature_late": 9.258466215911199e-10,
+        "flux_early": 4.029027422802756e-06,
+        "flux_late": 5.387342127960437e-08,
+        "physics_1": 0.002068299101665616,
+        "physics_2": 0.015513226389884949,
+        "boundary": 2.3643611513080032e-08,
+        "interface_temperature": 8.799166550943482e-08,
+        "interface_flux": 7.56398321755114e-08
+      }
+    },
+    "7": {
+      "e413_band": {
+        "total": 0.00035794751602225006,
+        "base": 0.0003476330603007227,
+        "local": 342.9723205566406,
+        "local_weighted": 7.054075284987499e-06,
+        "temperature": 1.192895183521614e-06,
+        "temperature_weighted": 1.031444634385967e-05,
+        "flux": 2.041450443357462e-06,
+        "flux_weighted": 0.0,
+        "temperature_early": 2.384864501436823e-06,
+        "temperature_late": 9.258466215911199e-10,
+        "flux_early": 4.029027422802756e-06,
+        "flux_late": 5.387342127960437e-08,
+        "physics_1": 0.005661798641085625,
+        "physics_2": 0.02256711572408676,
+        "boundary": 2.3643611513080032e-08,
+        "interface_temperature": 8.799166550943482e-08,
+        "interface_flux": 7.56398321755114e-08
+      },
+      "e415_band": {
+        "total": 0.00035236592520959675,
+        "base": 0.0003420514694880694,
+        "local": 71.59318542480469,
+        "local_weighted": 1.4724911883821807e-06,
+        "temperature": 1.192895183521614e-06,
+        "temperature_weighted": 1.031444634385967e-05,
+        "flux": 2.041450443357462e-06,
+        "flux_weighted": 0.0,
+        "temperature_early": 2.384864501436823e-06,
+        "temperature_late": 9.258466215911199e-10,
+        "flux_early": 4.029027422802756e-06,
+        "flux_late": 5.387342127960437e-08,
+        "physics_1": 0.005661798641085625,
+        "physics_2": 0.02256711572408676,
+        "boundary": 2.3643611513080032e-08,
+        "interface_temperature": 8.799166550943482e-08,
+        "interface_flux": 7.56398321755114e-08
+      }
+    }
+  },
+  "architecture": {
+    "class_layer_1": "MultichannelLayer",
+    "class_layer_2": "MultichannelLayer",
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "linear_layers": 5,
+    "tanh_layers": 4,
+    "numel_layer_1": 12801,
+    "numel_layer_2": 12801,
+    "activation": "tanh"
+  },
+  "environment": {
+    "executable": "C:\\Users\\dmitry\\Documents\\project\\my_venv\\Scripts\\python.exe",
+    "python": "3.12.7 (tags/v3.12.7:0b05ead, Oct  1 2024, 03:06:41) [MSC v.1941 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.15.0+cu132",
+    "numpy": "2.3.4",
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "tf32_matmul": false,
+    "tf32_cudnn": false
+  },
+  "git": {
+    "available": false
+  },
+  "source_hashes": {
+    "local_band.py": "02696fdfedbc445c41d37d6f8843314182b5160eb43fd4aaaa8a803f6f6e33de",
+    "local_physics.py": "066f51903d474d8e05d1973b20da3ad8a9ac6b9cf9c7fe396ff336afb0c64ab2",
+    "interface_recovery.py": "3c1c23f5a2715bab40a51c4d4724bb6ea98ab70b733e9492b63475ab3846befd",
+    "residual_localization.py": "b27bab20255ca7fbc1e037e8376980caaba126d4d044ccc0861c41056c19e42d"
+  },
+  "fd_sha256": "c73470acbd3059594255f41aded8e3124e896c8e7a33ffb7714fde519599bbc0",
+  "success_rule": {
+    "primary_metric": "RMSE strong-form слоя 1 в ячейке |x-ξ|<0.005, t∈[0.001, 0.005)",
+    "primary_grid": "800x4001",
+    "supported_requires_same_improvement_on_all_grids": true,
+    "strong_form_ratio_max": 1.05,
+    "layer_2_ratio_max": 1.1,
+    "relative_l2": "headline E4.13, E4.15 не выше E4.13 A того же seed",
+    "neighbor_ratio_blocks_supported": 1.1,
+    "neighbor_ratio_rejects_if_at_least_two_seeds": 1.25,
+    "transfer_regions": [
+      "neighbor_spatial",
+      "early_near",
+      "later_band",
+      "rest_of_layer"
+    ],
+    "interface_ratio_blocks_supported": 1.1,
+    "interface_ratio_rejects_if_every_seed": 2.0,
+    "energy_abs_ratio_systematic": 1.25,
+    "energy_abs_ratio_rejects": 2.0,
+    "n_seeds": 3,
+    "power": "низкая; доверительный интервал при n=3 не доказывает причинность"
+  }
+}

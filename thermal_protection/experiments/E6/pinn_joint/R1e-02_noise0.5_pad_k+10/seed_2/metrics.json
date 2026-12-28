@@ -1,0 +1,71 @@
+{
+  "scenario": "R1e-02_noise0.5_pad_k+10",
+  "seed": 2,
+  "truth": {
+    "resistance": 0.01,
+    "noise_kelvin": 0.5,
+    "log_scales": {
+      "pad_k": 0.09531017980432493
+    }
+  },
+  "torch": "2.15.0+cu132",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 486.08882599999197,
+    "best_stage": "lbfgs",
+    "best_loss": 2.898507091231295e-06,
+    "final_losses": {
+      "physics_1": 1.0114553106177482e-06,
+      "physics_2": 4.102340426470619e-06,
+      "boundary": 9.038669759320328e-07,
+      "interface_temperature": 2.156156586607949e-09,
+      "interface_flux": 7.114126532314913e-08,
+      "sensors": 5.009073333894776e-07,
+      "prior": 2.4864981174468994
+    },
+    "weights": {
+      "physics_1": 0.6426207465657751,
+      "physics_2": 0.01,
+      "boundary": 0.5700734490613634,
+      "interface_temperature": 7.3804934797388775,
+      "interface_flux": 0.10019762872288195,
+      "sensors": 3.3117819909441883,
+      "prior": 4.139727488680235e-09
+    },
+    "opening_losses": {
+      "physics_1": 1.5561277866363525,
+      "physics_2": 281025.8125,
+      "boundary": 1.754159927368164,
+      "interface_temperature": 0.13549229502677917,
+      "interface_flux": 9.980276107788086,
+      "sensors": 0.3019522428512573,
+      "prior": 0.0
+    },
+    "resistance": 0.009903300064397637,
+    "log_scales": {
+      "tile_k": 0.009814124554395676,
+      "tile_c": 0.010580450296401978,
+      "pad_k": 0.1041698008775711,
+      "pad_c": -0.11777929216623306
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.000904802882752466,
+    "rmse": 0.00030533358905171075,
+    "max_abs": 0.002927941195555832,
+    "relative_l2_layer_1": 0.0009490559736002723,
+    "relative_l2_layer_2": 0.001869108423274519,
+    "resistance_drift_last_20_steps": 0.011035692878067493,
+    "relative_error": -0.009669993560236345
+  }
+}

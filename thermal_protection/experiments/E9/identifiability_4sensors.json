@@ -1,0 +1,73 @@
+{
+  "table_degrees_ok": false,
+  "rows": [
+    {
+      "tile_degree": 3,
+      "pad_degree": 2,
+      "resistance": 0.0,
+      "degree_ok": false,
+      "sensors_ok": true,
+      "condition_number": 5129.410507940083,
+      "leading": {
+        "tile": 0.07663613087583468,
+        "pad": 0.5203461864337532
+      },
+      "k_relative_rmse_sigma": {
+        "tile": 0.0013854668075502724,
+        "pad": 0.0022117097567716927
+      },
+      "min_singular": 4.3325435057186015
+    },
+    {
+      "tile_degree": 3,
+      "pad_degree": 2,
+      "resistance": 0.01,
+      "degree_ok": false,
+      "sensors_ok": true,
+      "condition_number": 5444.089762646975,
+      "leading": {
+        "tile": 0.07578160413374871,
+        "pad": 0.5485099081125488
+      },
+      "k_relative_rmse_sigma": {
+        "tile": 0.0014045970357868184,
+        "pad": 0.0022373005337815335
+      },
+      "min_singular": 4.1117537907680815
+    },
+    {
+      "tile_degree": 2,
+      "pad_degree": 1,
+      "resistance": 0.0,
+      "degree_ok": true,
+      "sensors_ok": true,
+      "condition_number": 105.64735461963615,
+      "leading": {
+        "tile": 0.003932530632944435,
+        "pad": 0.008065493038481539
+      },
+      "k_relative_rmse_sigma": {
+        "tile": 0.0008846704247753527,
+        "pad": 0.0009909674118827316
+      },
+      "min_singular": 202.8378977557862
+    },
+    {
+      "tile_degree": 2,
+      "pad_degree": 1,
+      "resistance": 0.01,
+      "degree_ok": true,
+      "sensors_ok": true,
+      "condition_number": 109.68351379694182,
+      "leading": {
+        "tile": 0.003970971035861795,
+        "pad": 0.008315784472031103
+      },
+      "k_relative_rmse_sigma": {
+        "tile": 0.0009039796071754772,
+        "pad": 0.001002578128565342
+      },
+      "min_singular": 196.86727554517705
+    }
+  ]
+}

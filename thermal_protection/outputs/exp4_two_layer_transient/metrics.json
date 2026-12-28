@@ -1,0 +1,549 @@
+{
+  "experiment": "exp4_two_layer_transient",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.15.0+cu132",
+  "seed": 0,
+  "train_seconds": 163.99169910000637,
+  "fd_reference_seconds": 0.10669780000171158,
+  "fd_study_seconds": 0.5005111000064062,
+  "problem": {
+    "x_left": 0.0,
+    "x_right": 1.0,
+    "interface": 0.5,
+    "L1": 0.5,
+    "L2": 0.5,
+    "k1": 1.0,
+    "k2": 5.0,
+    "rho1": 1.0,
+    "rho2": 1.0,
+    "c1": 1.0,
+    "c2": 1.0,
+    "T_left": 0.0,
+    "T_right": 0.0,
+    "T_initial_amplitude": 1.0,
+    "initial_profile": "sine",
+    "t_final": 0.1
+  },
+  "architecture": {
+    "type": "CoordinateMLP",
+    "networks": 2,
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "activation": "tanh",
+    "initialization": "xavier_uniform",
+    "parameters_per_network": 12737,
+    "input": "(x, t)"
+  },
+  "collocation": {
+    "interior_per_layer": 4096,
+    "boundary_per_side": 512,
+    "initial_per_layer": 512,
+    "interface": 512,
+    "evaluation_overlap_sample": {
+      "checked_pairs": 768,
+      "near_matches": 0
+    }
+  },
+  "optimizer": {
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 40,
+    "best_stage": "lbfgs",
+    "best_index": 6039
+  },
+  "weights": {
+    "initial_losses": {
+      "physics_1": 1748.3876953125,
+      "physics_2": 17264.0703125,
+      "boundary": 4.35072660446167,
+      "initial": 4.751401424407959,
+      "interface_temperature": 5.841616153717041,
+      "interface_flux": 163.78292846679688
+    },
+    "raw_weights": {
+      "physics_1": 0.0005719555237554242,
+      "physics_2": 5.792376779628573e-05,
+      "boundary": 0.2298466649167291,
+      "initial": 0.21046422111653162,
+      "interface_temperature": 0.17118550306727984,
+      "interface_flux": 0.006105642446140084
+    },
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 0.2298466649167291,
+      "initial": 0.21046422111653162,
+      "interface_temperature": 0.17118550306727984,
+      "interface_flux": 0.01
+    },
+    "loss_floor": 0.0001,
+    "weight_cap": 100.0,
+    "weight_floor": 0.01,
+    "physics_on_floor": [
+      "physics_1",
+      "physics_2"
+    ],
+    "components_on_floor": [
+      "physics_1",
+      "physics_2",
+      "interface_flux"
+    ]
+  },
+  "weights_used": {
+    "physics_1": 0.01,
+    "physics_2": 0.01,
+    "boundary": 0.2298466649167291,
+    "initial": 0.21046422111653162,
+    "interface_temperature": 0.17118550306727984,
+    "interface_flux": 0.01
+  },
+  "weights_are_constant": true,
+  "final_unweighted_losses": {
+    "physics_1": 0.00015727791469544172,
+    "physics_2": 9.182330541079864e-05,
+    "boundary": 2.607860324133071e-06,
+    "initial": 2.0474315533647314e-05,
+    "interface_temperature": 1.527760105091147e-05,
+    "interface_flux": 2.506702730897814e-05
+  },
+  "final_weighted_contributions": {
+    "physics_1": 1.5727791469544172e-06,
+    "physics_2": 9.182330541079864e-07,
+    "boundary": 5.994079980706465e-07,
+    "initial": 4.309110871683186e-06,
+    "interface_temperature": 2.6153038215614833e-06,
+    "interface_flux": 2.506702730897814e-07
+  },
+  "finite_difference": {
+    "levels": [
+      {
+        "n_cells": 50,
+        "n_times": 251
+      },
+      {
+        "n_cells": 100,
+        "n_times": 501
+      },
+      {
+        "n_cells": 200,
+        "n_times": 1001
+      },
+      {
+        "n_cells": 400,
+        "n_times": 2001
+      },
+      {
+        "n_cells": 800,
+        "n_times": 4001
+      }
+    ],
+    "homogeneous_vs_exact": [
+      {
+        "n_cells": 50,
+        "n_times": 251,
+        "dx": 0.02,
+        "dt": 0.0004,
+        "rmse": 0.0004598007103964132,
+        "max_abs": 0.0008452633868262227,
+        "relative_l2": 0.001969483404601271
+      },
+      {
+        "n_cells": 100,
+        "n_times": 501,
+        "dx": 0.01,
+        "dt": 0.0002,
+        "rmse": 0.0002137387642874955,
+        "max_abs": 0.00039292649777838973,
+        "relative_l2": 0.0009158564497829525
+      },
+      {
+        "n_cells": 200,
+        "n_times": 1001,
+        "dx": 0.005,
+        "dt": 0.0001,
+        "rmse": 0.00010281991571630312,
+        "max_abs": 0.0001890044380848943,
+        "relative_l2": 0.0004406993692103253
+      },
+      {
+        "n_cells": 400,
+        "n_times": 2001,
+        "dx": 0.0025,
+        "dt": 5e-05,
+        "rmse": 5.039646105649737e-05,
+        "max_abs": 9.263373172696543e-05,
+        "relative_l2": 0.00021604084146905695
+      },
+      {
+        "n_cells": 800,
+        "n_times": 4001,
+        "dx": 0.00125,
+        "dt": 2.5e-05,
+        "rmse": 2.4944714564305493e-05,
+        "max_abs": 4.58492871555638e-05,
+        "relative_l2": 0.00010694296042547822
+      }
+    ],
+    "two_layer_vs_finest": [
+      {
+        "n_cells": 50,
+        "n_times": 251,
+        "dx": 0.02,
+        "dt": 0.0004,
+        "rmse_vs_finest": 0.0011722985539312876,
+        "max_abs_vs_finest": 0.002746781309975743,
+        "relative_l2_vs_finest": 0.005565681568992169,
+        "energy_balance_max_abs": 5.266620473065586e-15,
+        "is_reference": false
+      },
+      {
+        "n_cells": 100,
+        "n_times": 501,
+        "dx": 0.01,
+        "dt": 0.0002,
+        "rmse_vs_finest": 0.0005262400498185486,
+        "max_abs_vs_finest": 0.0011860253152081723,
+        "relative_l2_vs_finest": 0.0025039171427788686,
+        "energy_balance_max_abs": 9.235667786100521e-15,
+        "is_reference": false
+      },
+      {
+        "n_cells": 200,
+        "n_times": 1001,
+        "dx": 0.005,
+        "dt": 0.0001,
+        "rmse_vs_finest": 0.0002215847287264113,
+        "max_abs_vs_finest": 0.0004889942418404569,
+        "relative_l2_vs_finest": 0.001055521542583612,
+        "energy_balance_max_abs": 3.760186606527327e-14,
+        "is_reference": false
+      },
+      {
+        "n_cells": 400,
+        "n_times": 2001,
+        "dx": 0.0025,
+        "dt": 5e-05,
+        "rmse_vs_finest": 7.356902257026e-05,
+        "max_abs_vs_finest": 0.00016160142140142497,
+        "relative_l2_vs_finest": 0.00035064785421955023,
+        "energy_balance_max_abs": 7.002731727823175e-14,
+        "is_reference": false
+      },
+      {
+        "n_cells": 800,
+        "n_times": 4001,
+        "dx": 0.00125,
+        "dt": 2.5e-05,
+        "rmse_vs_finest": 0.0,
+        "max_abs_vs_finest": 0.0,
+        "relative_l2_vs_finest": 0.0,
+        "energy_balance_max_abs": 7.300687832056951e-13,
+        "is_reference": true
+      }
+    ],
+    "reference": {
+      "n_cells": 800,
+      "n_times": 4001,
+      "dx": 0.00125,
+      "dt": 2.5e-05,
+      "interface_conductivity": 1.6666666666666667,
+      "energy_balance_max_abs": 7.300687832056951e-13,
+      "interface_temperature_gap_max_abs": 0.0
+    }
+  },
+  "reference_grid": {
+    "n_cells": 800,
+    "n_times": 4001,
+    "eval_stride": 40
+  },
+  "metrics_best": {
+    "field": {
+      "mae": 0.0004739508388349344,
+      "rmse": 0.0008121954538206677,
+      "max_abs": 0.019505957322757728,
+      "relative_l2": 0.0038288649748472714,
+      "relative_l2_uncentered": 0.002594314338568467
+    },
+    "initial_time": {
+      "mae": 0.0021960726781480922,
+      "rmse": 0.0031672217710142438,
+      "max_abs": 0.019505957322757728,
+      "relative_l2": 0.010291286714402726,
+      "relative_l2_uncentered": 0.004479127983611678
+    },
+    "final_time": {
+      "mae": 0.00021175010014187659,
+      "rmse": 0.0002757072480744503,
+      "max_abs": 0.001138787512619292,
+      "relative_l2": 0.009173433232717293,
+      "relative_l2_uncentered": 0.00443926333555913
+    },
+    "snapshots": [
+      {
+        "mae": 0.0021960726781480922,
+        "rmse": 0.0031672217710142438,
+        "max_abs": 0.019505957322757728,
+        "relative_l2": 0.010291286714402726,
+        "relative_l2_uncentered": 0.004479127983611678,
+        "time": 0.0
+      },
+      {
+        "mae": 0.0006349416220728266,
+        "rmse": 0.0008138431990030975,
+        "max_abs": 0.0026232234621366146,
+        "relative_l2": 0.004812287027612038,
+        "relative_l2_uncentered": 0.00220085495686128,
+        "time": 0.025
+      },
+      {
+        "mae": 0.00038303641938610994,
+        "rmse": 0.00046476709863113146,
+        "max_abs": 0.0011008766819423366,
+        "relative_l2": 0.004821488120376748,
+        "relative_l2_uncentered": 0.002286585435798927,
+        "time": 0.05
+      },
+      {
+        "mae": 0.00018466957550434325,
+        "rmse": 0.00027884604873524546,
+        "max_abs": 0.000875729975213668,
+        "relative_l2": 0.005156857397555782,
+        "relative_l2_uncentered": 0.0024825404106062375,
+        "time": 0.075
+      },
+      {
+        "mae": 0.00021175010014187659,
+        "rmse": 0.0002757072480744503,
+        "max_abs": 0.001138787512619292,
+        "relative_l2": 0.009173433232717293,
+        "relative_l2_uncentered": 0.00443926333555913,
+        "time": 0.1
+      }
+    ],
+    "boundary_left_mae": 0.0011980464914813638,
+    "boundary_left_max": 0.0038842353969812393,
+    "boundary_right_mae": 0.0003008948697242886,
+    "boundary_right_max": 0.0012278556823730469,
+    "initial_condition_mae": 0.0021960726781480922,
+    "initial_condition_max": 0.019505957322757728,
+    "temperature_jump_max": 0.02710813283920288,
+    "temperature_jump_rmse": 0.004322143737226725,
+    "temperature_jump_over_amplitude": 0.02710813283920288,
+    "flux_mismatch_max": 0.04442673921585083,
+    "flux_mismatch_rmse": 0.00592811219394207,
+    "flux_mismatch_over_scale": 0.020581888034939766,
+    "flux_scale": 2.1585357189178467,
+    "mean_relative_flux_mismatch_where_flux_is_not_small": 0.0217217058525454,
+    "interface_temperature_rmse_vs_fd": 0.0009488145953982,
+    "interface_flux_rmse_vs_fd": 0.0860332021954924,
+    "residual_1_rmse": 0.013596754173531542,
+    "residual_1_max": 0.11455631256103516,
+    "residual_2_rmse": 0.0136213510714447,
+    "residual_2_max": 0.4297236204147339,
+    "fd_energy_balance_max_abs": 7.300687832056951e-13,
+    "fd_energy_balance_max_rel": 1.1467886260950446e-12,
+    "reference_interface_temperature_final": 0.06539568903525866,
+    "reference_interface_flux_max_abs": 2.1122295130450532
+  },
+  "metrics_adam": {
+    "field": {
+      "mae": 0.0013697472650003087,
+      "rmse": 0.00239933721573447,
+      "max_abs": 0.038053194242160804,
+      "relative_l2": 0.01131099439790968,
+      "relative_l2_uncentered": 0.007663961811851356
+    },
+    "initial_time": {
+      "mae": 0.005736979619041991,
+      "rmse": 0.007361301095229857,
+      "max_abs": 0.038053194242160804,
+      "relative_l2": 0.023919152379972875,
+      "relative_l2_uncentered": 0.01041045184558598
+    },
+    "final_time": {
+      "mae": 0.000622927801517921,
+      "rmse": 0.0008391308537372574,
+      "max_abs": 0.0027470099852326957,
+      "relative_l2": 0.02791987121859469,
+      "relative_l2_uncentered": 0.013511153075403836
+    },
+    "snapshots": [
+      {
+        "mae": 0.005736979619041991,
+        "rmse": 0.007361301095229857,
+        "max_abs": 0.038053194242160804,
+        "relative_l2": 0.023919152379972875,
+        "relative_l2_uncentered": 0.01041045184558598,
+        "time": 0.0
+      },
+      {
+        "mae": 0.001940857341118033,
+        "rmse": 0.0024121192552351853,
+        "max_abs": 0.004259372314767806,
+        "relative_l2": 0.014262956568587499,
+        "relative_l2_uncentered": 0.006523031249665442,
+        "time": 0.025
+      },
+      {
+        "mae": 0.0007714433419299061,
+        "rmse": 0.0010170666718443654,
+        "max_abs": 0.0022044244858723805,
+        "relative_l2": 0.010551037047096722,
+        "relative_l2_uncentered": 0.0050038177098279575,
+        "time": 0.05
+      },
+      {
+        "mae": 0.0005775935889721615,
+        "rmse": 0.0007322446116542087,
+        "max_abs": 0.0017566622140001709,
+        "relative_l2": 0.01354181298087757,
+        "relative_l2_uncentered": 0.0065191056037025175,
+        "time": 0.075
+      },
+      {
+        "mae": 0.000622927801517921,
+        "rmse": 0.0008391308537372574,
+        "max_abs": 0.0027470099852326957,
+        "relative_l2": 0.02791987121859469,
+        "relative_l2_uncentered": 0.013511153075403836,
+        "time": 0.1
+      }
+    ],
+    "boundary_left_mae": 0.0007734340615570545,
+    "boundary_left_max": 0.006464852951467037,
+    "boundary_right_mae": 0.002328727161511779,
+    "boundary_right_max": 0.011399000883102417,
+    "initial_condition_mae": 0.005736979619041991,
+    "initial_condition_max": 0.038053194242160804,
+    "temperature_jump_max": 0.04985523223876953,
+    "temperature_jump_rmse": 0.00908434297889471,
+    "temperature_jump_over_amplitude": 0.04985523223876953,
+    "flux_mismatch_max": 0.059099435806274414,
+    "flux_mismatch_rmse": 0.010081700049340725,
+    "flux_mismatch_over_scale": 0.027979645878076553,
+    "flux_scale": 2.1122295130450532,
+    "mean_relative_flux_mismatch_where_flux_is_not_small": 0.034404101310905585,
+    "interface_temperature_rmse_vs_fd": 0.0023659263545525214,
+    "interface_flux_rmse_vs_fd": 0.13115434323935285,
+    "residual_1_rmse": 0.022986413163557626,
+    "residual_1_max": 0.29534912109375,
+    "residual_2_rmse": 0.042297639856573685,
+    "residual_2_max": 1.1154975891113281,
+    "fd_energy_balance_max_abs": 7.300687832056951e-13,
+    "fd_energy_balance_max_rel": 1.1467886260950446e-12,
+    "reference_interface_temperature_final": 0.06539568903525866,
+    "reference_interface_flux_max_abs": 2.1122295130450532
+  },
+  "metrics_lbfgs_end": {
+    "field": {
+      "mae": 0.0004739508388349344,
+      "rmse": 0.0008121954538206677,
+      "max_abs": 0.019505957322757728,
+      "relative_l2": 0.0038288649748472714,
+      "relative_l2_uncentered": 0.002594314338568467
+    },
+    "initial_time": {
+      "mae": 0.0021960726781480922,
+      "rmse": 0.0031672217710142438,
+      "max_abs": 0.019505957322757728,
+      "relative_l2": 0.010291286714402726,
+      "relative_l2_uncentered": 0.004479127983611678
+    },
+    "final_time": {
+      "mae": 0.00021175010014187659,
+      "rmse": 0.0002757072480744503,
+      "max_abs": 0.001138787512619292,
+      "relative_l2": 0.009173433232717293,
+      "relative_l2_uncentered": 0.00443926333555913
+    },
+    "snapshots": [
+      {
+        "mae": 0.0021960726781480922,
+        "rmse": 0.0031672217710142438,
+        "max_abs": 0.019505957322757728,
+        "relative_l2": 0.010291286714402726,
+        "relative_l2_uncentered": 0.004479127983611678,
+        "time": 0.0
+      },
+      {
+        "mae": 0.0006349416220728266,
+        "rmse": 0.0008138431990030975,
+        "max_abs": 0.0026232234621366146,
+        "relative_l2": 0.004812287027612038,
+        "relative_l2_uncentered": 0.00220085495686128,
+        "time": 0.025
+      },
+      {
+        "mae": 0.00038303641938610994,
+        "rmse": 0.00046476709863113146,
+        "max_abs": 0.0011008766819423366,
+        "relative_l2": 0.004821488120376748,
+        "relative_l2_uncentered": 0.002286585435798927,
+        "time": 0.05
+      },
+      {
+        "mae": 0.00018466957550434325,
+        "rmse": 0.00027884604873524546,
+        "max_abs": 0.000875729975213668,
+        "relative_l2": 0.005156857397555782,
+        "relative_l2_uncentered": 0.0024825404106062375,
+        "time": 0.075
+      },
+      {
+        "mae": 0.00021175010014187659,
+        "rmse": 0.0002757072480744503,
+        "max_abs": 0.001138787512619292,
+        "relative_l2": 0.009173433232717293,
+        "relative_l2_uncentered": 0.00443926333555913,
+        "time": 0.1
+      }
+    ],
+    "boundary_left_mae": 0.0011980464914813638,
+    "boundary_left_max": 0.0038842353969812393,
+    "boundary_right_mae": 0.0003008948697242886,
+    "boundary_right_max": 0.0012278556823730469,
+    "initial_condition_mae": 0.0021960726781480922,
+    "initial_condition_max": 0.019505957322757728,
+    "temperature_jump_max": 0.02710813283920288,
+    "temperature_jump_rmse": 0.004322143737226725,
+    "temperature_jump_over_amplitude": 0.02710813283920288,
+    "flux_mismatch_max": 0.04442673921585083,
+    "flux_mismatch_rmse": 0.00592811219394207,
+    "flux_mismatch_over_scale": 0.020581888034939766,
+    "flux_scale": 2.1585357189178467,
+    "mean_relative_flux_mismatch_where_flux_is_not_small": 0.0217217058525454,
+    "interface_temperature_rmse_vs_fd": 0.0009488145953982,
+    "interface_flux_rmse_vs_fd": 0.0860332021954924,
+    "residual_1_rmse": 0.013596754173531542,
+    "residual_1_max": 0.11455631256103516,
+    "residual_2_rmse": 0.0136213510714447,
+    "residual_2_max": 0.4297236204147339,
+    "fd_energy_balance_max_abs": 7.300687832056951e-13,
+    "fd_energy_balance_max_rel": 1.1467886260950446e-12,
+    "reference_interface_temperature_final": 0.06539568903525866,
+    "reference_interface_flux_max_abs": 2.1122295130450532
+  },
+  "seed_repeat": {
+    "steps": 2,
+    "max_abs_difference": 0.0,
+    "first_total": 48.76932144165039,
+    "second_total": 48.76932144165039
+  },
+  "guides": {
+    "relative_l2_below_1e-2": true,
+    "flux_mismatch_over_scale_below_1e-2": false,
+    "fd_energy_balance_below_1e-8": true
+  },
+  "figures": [
+    "temperature_comparison.png",
+    "temperature_3d.png",
+    "absolute_error.png",
+    "interface_temperature.png",
+    "interface_flux.png",
+    "temperature_profiles.png",
+    "loss_history.png",
+    "energy_balance.png",
+    "residual_map.png"
+  ]
+}

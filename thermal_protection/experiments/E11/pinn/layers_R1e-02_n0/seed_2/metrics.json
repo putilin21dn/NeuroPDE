@@ -1,0 +1,91 @@
+{
+  "scenario": "layers_R1e-02_n0",
+  "seed": 2,
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 949.6401573999319,
+    "best_stage": "lbfgs",
+    "best_loss": 1.5454544382009772e-06,
+    "final_losses": {
+      "physics_1": 1.1014061556124943e-06,
+      "physics_2": 1.4862520401948132e-05,
+      "boundary": 1.2558835749132413e-07,
+      "interface_temperature": 1.741389366038959e-09,
+      "interface_flux": 2.8978725197248423e-08,
+      "sensors": 7.708349869517406e-08,
+      "positivity": 0.0
+    },
+    "weights": {
+      "physics_1": 1.101540981957599,
+      "physics_2": 0.01,
+      "boundary": 0.5700734490613634,
+      "interface_temperature": 6.571916006925943,
+      "interface_flux": 0.173622171558726,
+      "sensors": 1.2391117329526655,
+      "positivity": 100.0
+    },
+    "opening_losses": {
+      "physics_1": 0.9078191518783569,
+      "physics_2": 98472.2578125,
+      "boundary": 1.754159927368164,
+      "interface_temperature": 0.15216262638568878,
+      "interface_flux": 5.7596330642700195,
+      "sensors": 0.8070297241210938,
+      "positivity": 0.0
+    },
+    "coefficients": {
+      "tile": [
+        0.001900757197290659,
+        0.0062220715917646885,
+        0.0032401960343122482
+      ],
+      "pad": [
+        0.002027299255132675,
+        0.01018659770488739
+      ]
+    },
+    "resistance": 0.01,
+    "capacity_scales": [
+      0.014442097395658493,
+      0.0970940813422203
+    ],
+    "errors": {
+      "tile_rmse": 0.9875494447618508,
+      "tile_max": 0.9907528345056847,
+      "tile_rmse_sensor": 0.9891304491961868,
+      "tile_max_sensor": 0.9907528345056847,
+      "tile_min_k": 0.0004737311210245379,
+      "pad_rmse": 0.9866729548175862,
+      "pad_max": 0.987605743845487,
+      "pad_rmse_sensor": 0.9870247180989236,
+      "pad_max_sensor": 0.987605743845487,
+      "pad_min_k": 0.000505269557918897
+    },
+    "misfit_rms_kelvin": 8.445597698914842,
+    "solver_ok": true,
+    "positive": true,
+    "curvature_weight": 0.0,
+    "start_factor": 0.8
+  },
+  "scale_relative_errors": [
+    0.9868708205494013,
+    0.9117326533252543
+  ],
+  "metrics": {
+    "relative_l2": 0.010341136536759037,
+    "rmse": 0.0034928293285335543,
+    "max_abs": 0.017933758533833,
+    "relative_l2_layer_1": 0.010846213944816115,
+    "relative_l2_layer_2": 0.00518316422604518
+  }
+}

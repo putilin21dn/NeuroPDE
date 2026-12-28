@@ -1,0 +1,40 @@
+{
+  "per_seed": [
+    {
+      "seed": 0,
+      "path": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_12_interface_robustness\\points\\seed_0\\collocation.pt",
+      "base_x": "a85dfb4435d4a1847c1682265fadef566fc2f3018d62a327df506b09e1a64e96",
+      "base_t": "6dde0ddf9b62cc50b95d3df215c4b4c997ab3222498f79efb9ffd7bf78fa163b",
+      "base_x_2": "ed088ae63be851e0fa967824325f123f353ad7567d944914236fcc99c0d9b1ce",
+      "base_t_2": "929773caf68ff9077e30d7d38e31d9387a34acb36b42f0de087f51e20ac6b77c",
+      "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+      "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87"
+    },
+    {
+      "seed": 5,
+      "path": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\points\\seed_5\\collocation.pt",
+      "base_x": "e41ed702ba6544912f92b072332330551079ed6abf95a78ed67311c3e0054582",
+      "base_t": "c92bd21ab5344c33f30b93ff0a0cdc2fcc9774f8547959b6c3a1e301588a79c6",
+      "base_x_2": "7be4a0c7b0fe3a5e0411c5178b8d1a700dda9eb7a628653bfbc56388def311dd",
+      "base_t_2": "61b522c95ea26052798126d2630fa9cb024c861441d3dd6125485b551c042bcd",
+      "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+      "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87"
+    },
+    {
+      "seed": 7,
+      "path": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\points\\seed_7\\collocation.pt",
+      "base_x": "85d8a5a9b1c6ccd3fdcdddc854841d3415ef2b1a016dad92beda126b83418a9d",
+      "base_t": "ffd929ab8f83d3cbc5e19823a6fd768bc7797317585f21d0678513ad6f911d56",
+      "base_x_2": "d45d72e92b239807f133010ea2b517de12d9cdd3b81163e5f57f2a5a05207d82",
+      "base_t_2": "38f9593ff8c082f980f59f7be99bb8b016bce21890eec957534f60eb0ea65a36",
+      "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+      "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87"
+    }
+  ],
+  "e413_final_fingerprints": {
+    "0": "608bd0a0b47b82d60c832615a5d418a53a8220d7f692cfb1bf757e3f624191d5:67b003abb7d95b4e45d3023c1bf18be2751e0356a7bda49f784cc69f9ab862c0",
+    "5": "d35c8b651de0d4bcbb3e5575eb6a762f2eb3a47718129ccb0203a9472368a6c3:fd3d92fc2b7027f7e4ced7f47e653febb2b08da700c84a0d57c3e6ea0ba54725",
+    "7": "c088833d361f7fab6e8c937f9ba9a05e76ced092901fe9b85681dffe04e7e9bb:85ce1362de71f9fa760903237bb356ac08888a6018f7bf213d42ea6047ad2278"
+  },
+  "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+}

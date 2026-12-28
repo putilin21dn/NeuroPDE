@@ -1,0 +1,73 @@
+{
+  "weighted_physics": 5.17611362549133e-05,
+  "base_total": 6.155340088298544e-05,
+  "local_target": 754.9949340820312,
+  "local_control": 0.021409427747130394,
+  "alphas": {
+    "0.1": {
+      "lambda_local": 6.855825637803469e-09,
+      "target_fraction": 0.1,
+      "control_fraction": 2.8357048214053623e-06,
+      "grad_norm_base": 0.005336024127407201,
+      "grad_norm_local_term": 0.0013241198399416858,
+      "grad_ratio": 0.24814727376150036
+    },
+    "0.3": {
+      "lambda_local": 2.0567476913410404e-08,
+      "target_fraction": 0.29999999999999993,
+      "control_fraction": 8.507114464216085e-06,
+      "grad_norm_base": 0.005336024127407201,
+      "grad_norm_local_term": 0.0039723592765220014,
+      "grad_ratio": 0.7444417756881825
+    }
+  },
+  "audit_target": {
+    "band": "target",
+    "count_layer_1": 1024.0,
+    "count_layer_2": 1024.0,
+    "counts_equal": true,
+    "x1_min": 0.495000422000885,
+    "x1_max": 0.49999919533729553,
+    "x2_min": 0.5000043511390686,
+    "x2_max": 0.5049991011619568,
+    "t1_min": 0.00010038863547379151,
+    "t1_max": 0.0009991973638534546,
+    "t2_min": 0.0001015467569231987,
+    "t2_max": 0.000998428207822144,
+    "max_distance_layer_1": 0.00499957799911499,
+    "max_distance_layer_2": 0.004999101161956787,
+    "layer_1_left_of_interface": true,
+    "layer_2_right_of_interface": true,
+    "time_half_open": true,
+    "inside_distance": true,
+    "requires_grad": true,
+    "physical_time": true
+  },
+  "audit_control": {
+    "band": "control",
+    "count_layer_1": 1024.0,
+    "count_layer_2": 1024.0,
+    "counts_equal": true,
+    "x1_min": 0.495000422000885,
+    "x1_max": 0.49999919533729553,
+    "x2_min": 0.5000043511390686,
+    "x2_max": 0.5049991011619568,
+    "t1_min": 0.010004318319261074,
+    "t1_max": 0.019991081207990646,
+    "t2_min": 0.010017186403274536,
+    "t2_max": 0.019982535392045975,
+    "max_distance_layer_1": 0.00499957799911499,
+    "max_distance_layer_2": 0.004999101161956787,
+    "layer_1_left_of_interface": true,
+    "layer_2_right_of_interface": true,
+    "time_half_open": true,
+    "inside_distance": true,
+    "requires_grad": true,
+    "physical_time": true
+  },
+  "base_interior_checksum": 1014.2904052734375,
+  "base_time_checksum": 205.92742919921875,
+  "start_fingerprint": "21c0bf6bd21c28dbe617e63083ebeb974c2bb73d58c2d5ad134f181cf601bffb:f15a71d8c8652f4fe4d3fb5461c288d292ed9c1c767c28721c9a051f09bc133c",
+  "fingerprint_unchanged_by_probe": true,
+  "trainer_has_no_reference_argument": true
+}

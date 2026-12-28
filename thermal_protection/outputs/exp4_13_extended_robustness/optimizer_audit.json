@@ -1,0 +1,32 @@
+{
+  "e410_checkpoint_keys": [
+    "alpha",
+    "band",
+    "best_index",
+    "best_stage",
+    "final_model_layer_1",
+    "final_model_layer_2",
+    "lambda_local",
+    "model_layer_1",
+    "model_layer_2",
+    "n_local",
+    "seed",
+    "start_fingerprint"
+  ],
+  "e410_optimizer_paths": [],
+  "trainer_creates_new_adam": true,
+  "trainer_loads_optimizer_state": false,
+  "trainer_mentions_fd": false,
+  "e412_writes_constant_false": true,
+  "e412_summary_key": "adam_moments_loaded_all_false",
+  "e412_summary_value": true,
+  "e412_readme_sentence": "Оптимизатор каждого прогона новый. Моменты Adam из E4.10 не загружаются: в checkpoint их нет, и обучающий шаг их не читает. Проверка `adam_moments_loaded` для всех дообученных прогонов: True.",
+  "e412_flag_interpretation": {
+    "readme_value_means_every_stored_flag_is_false": true,
+    "stored_flag_was_measured_from_optimizer_state": false,
+    "stored_flags_say_moments_were_not_loaded": true
+  },
+  "e410_final_adam_lr": 1.5625e-05,
+  "new_adam_lr": 6.25e-05,
+  "what_e412_checked": "Константа False в train.json, отсутствие ключа optimizer в checkpoint E4.10 и отсутствие optimizer.load_state_dict в исходнике обучения. optimizer.state в момент создания Adam не снимался."
+}

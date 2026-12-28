@@ -1,0 +1,43 @@
+{
+  "scenario": "flux_layers_n0",
+  "seed": 2,
+  "fit": {
+    "coefficients": {
+      "tile": [
+        0.20502675679826443,
+        0.28382900712886655,
+        0.38875759207580574
+      ],
+      "pad": [
+        0.1630865606874758,
+        0.606764739229274
+      ]
+    },
+    "resistance": 0.010019199004511762,
+    "capacity_scales": [
+      1.0975366939764581,
+      1.1069826508870322
+    ],
+    "misfit_rms_kelvin": 0.005761512581050578,
+    "flux_misfit_rms_w_m2": 53.61249134080923,
+    "converged": true,
+    "solver_calls": 63,
+    "seconds": 46.18986469996162,
+    "positive": true,
+    "errors": {
+      "tile_rmse": 0.002236861925704165,
+      "tile_max": 0.0025467989395405732,
+      "tile_rmse_sensor": 0.0023623548215104128,
+      "tile_max_sensor": 0.0025467989395405732,
+      "tile_min_k": 0.05109940158401757,
+      "pad_rmse": 0.002190697199172575,
+      "pad_max": 0.002941177331603373,
+      "pad_rmse_sensor": 0.0024656023712668665,
+      "pad_max_sensor": 0.002941177331603373,
+      "pad_min_k": 0.04064652725168661
+    },
+    "start_factor": 0.8
+  },
+  "resistance_relative_error": 0.0019199004511760709,
+  "max_scale_relative_error": 0.006347864442756368
+}

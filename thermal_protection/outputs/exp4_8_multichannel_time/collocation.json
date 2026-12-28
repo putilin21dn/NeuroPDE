@@ -1,0 +1,26 @@
+{
+  "seed": 0,
+  "source": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_7_time_parameterization\\collocation.pt",
+  "fingerprint": {
+    "interior_1": 1220.2178955078125,
+    "interior_2": 3291.178466796875,
+    "interface": 25.600000381469727
+  },
+  "counts": {
+    "x_interior_1": 4096,
+    "t_interior_1": 4096,
+    "x_interior_2": 4096,
+    "t_interior_2": 4096,
+    "x_left": 512,
+    "t_left": 512,
+    "x_right": 512,
+    "t_right": 512,
+    "x_initial_1": 512,
+    "t_initial_1": 512,
+    "x_initial_2": 512,
+    "t_initial_2": 512,
+    "x_interface": 512,
+    "t_interface": 512
+  },
+  "order": "\u0441\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d \u0444\u0430\u0439\u043b E4.7 \u0431\u0435\u0437 \u043d\u043e\u0432\u043e\u0439 \u0433\u0435\u043d\u0435\u0440\u0430\u0446\u0438\u0438"
+}

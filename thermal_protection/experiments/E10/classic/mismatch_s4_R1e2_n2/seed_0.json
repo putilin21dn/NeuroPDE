@@ -1,0 +1,55 @@
+{
+  "scenario": "mismatch_s4_R1e2_n2",
+  "seed": 0,
+  "fit": {
+    "coefficients": {
+      "tile": [
+        0.2117339521781128,
+        0.28307852302763625,
+        0.3607214388978655
+      ],
+      "pad": [
+        0.16049196376192623,
+        0.575910552748215
+      ]
+    },
+    "resistance": 0.01,
+    "misfit_rms_kelvin": 2.0206724292986395,
+    "converged": true,
+    "solver_calls": 68,
+    "seconds": 21.56351269991137,
+    "positive": true,
+    "errors": {
+      "tile_rmse": 0.01763084242880523,
+      "tile_max": 0.030083642112358033,
+      "tile_rmse_sensor": 0.02321824262455964,
+      "tile_max_sensor": 0.030083642112358033,
+      "tile_min_k": 0.052771054960237984,
+      "pad_rmse": 0.02564601996350245,
+      "pad_max": 0.030323631820294072,
+      "pad_rmse_sensor": 0.02303791305474559,
+      "pad_max_sensor": 0.02637326952469754,
+      "pad_min_k": 0.03999986848227649
+    },
+    "curvature_weight": 0.1,
+    "start_factor": null
+  },
+  "errors_against_data_k": {
+    "tile_rmse": 0.00786540041721908,
+    "tile_max": 0.030793238973419346,
+    "tile_rmse_sensor": 0.012194348977197352,
+    "tile_max_sensor": 0.030793238973419346,
+    "tile_min_k": 0.052771054960237984,
+    "pad_rmse": 0.0061184525146461945,
+    "pad_max": 0.017979690744552745,
+    "pad_rmse_sensor": 0.007356211581498253,
+    "pad_max_sensor": 0.017979690744552745,
+    "pad_min_k": 0.03999986848227649
+  },
+  "irreducible_model_error": {
+    "tile_rmse": 0.01768381025086642,
+    "tile_max": 0.025841821930528863,
+    "pad_rmse": 0.02795546467640816,
+    "pad_max": 0.034036090665261254
+  }
+}

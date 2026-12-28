@@ -1,0 +1,8 @@
+{
+  "seed": 7,
+  "protocol": "A",
+  "lambda_temperature": 8.646565504112276,
+  "lambda_flux": 0.0,
+  "lambda_local": 2.0567476913410404e-08,
+  "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+}

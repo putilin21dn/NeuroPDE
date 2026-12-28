@@ -1,0 +1,37 @@
+{
+  "scenario": "multi_k12_r1e2",
+  "seed": 0,
+  "fit": {
+    "coefficients": {
+      "tile": [
+        0.20475856412105853,
+        0.28896347046698967,
+        0.3763184908833869
+      ],
+      "pad": [
+        0.15909351712630268,
+        0.6763974894867574
+      ]
+    },
+    "resistance": 0.011280883069575143,
+    "misfit_rms_kelvin": 0.49455038133730944,
+    "converged": true,
+    "solver_calls": 131,
+    "seconds": 53.027894299943,
+    "positive": true,
+    "errors": {
+      "tile_rmse": 0.0057717218943327655,
+      "tile_max": 0.010868802722911575,
+      "tile_rmse_sensor": 0.0021484079115128398,
+      "tile_max_sensor": 0.0038515537362191488,
+      "tile_min_k": 0.05103255916048004,
+      "pad_rmse": 0.015353165166571932,
+      "pad_max": 0.027353362463131692,
+      "pad_rmse_sensor": 0.013159255269025859,
+      "pad_max_sensor": 0.027353362463131692,
+      "pad_min_k": 0.03965132965084065
+    },
+    "curvature_weight": 0.1,
+    "start_factor": null
+  }
+}

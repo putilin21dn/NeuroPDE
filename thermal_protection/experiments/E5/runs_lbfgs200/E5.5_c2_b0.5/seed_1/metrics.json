@@ -1,0 +1,65 @@
+{
+  "case": "E5.5_c2_b0.5",
+  "seed": 1,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 325.87361050001346,
+    "best_stage": "lbfgs",
+    "best_loss": 4.017276467038755e-07,
+    "final_losses": {
+      "physics_1": 1.61515963554848e-05,
+      "physics_2": 3.495113105600467e-06,
+      "boundary": 3.550661062945437e-07,
+      "interface_temperature": 1.709974384311863e-08,
+      "interface_flux": 4.9140581381834636e-08
+    },
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 0.5471346324556203,
+      "interface_temperature": 0.5503544011022561,
+      "interface_flux": 0.03216695047814386
+    },
+    "opening_losses": {
+      "physics_1": 134.41030883789062,
+      "physics_2": 10344.5859375,
+      "boundary": 1.8277037143707275,
+      "interface_temperature": 1.8170109987258911,
+      "interface_flux": 31.08780860900879
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0005861582911690327,
+    "rmse": 0.0001724477557073157,
+    "max_abs": 0.0017285736384515648,
+    "relative_l2_layer_1": 0.0007463113351538697,
+    "relative_l2_layer_2": 0.000533330256511102,
+    "temperature_jump_max": 0.00030539793078787625,
+    "flux_jump_max_over_scale": 0.0003037697169929743,
+    "interface_flux_rmse_over_scale": 0.0005198523745422452,
+    "interface_temperature_rmse": 3.890300188869447e-05,
+    "residual_rmse_1": 0.004312112103328199,
+    "residual_rmse_2": 0.001918114522279933,
+    "residual_rmse_mean": 0.003115113312804066,
+    "residual_max": 0.03884755074977875,
+    "residual_over_storage": 0.0012803282324411942,
+    "corner_residual_rmse": 0.00515611876049708
+  },
+  "info": {
+    "contrast": 2.0,
+    "beta": 0.5,
+    "ramp": 0.15
+  }
+}

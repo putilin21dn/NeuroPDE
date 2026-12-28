@@ -1,0 +1,11 @@
+{
+  "alpha": 99.0,
+  "t_max": 0.1,
+  "d_tau_linear_dt": 20.0,
+  "d_tau_log_dt_at_zero": 429.95153708421924,
+  "map_d_tau_linear_dt": 19.99999970197678,
+  "map_d_tau_log_dt_at_zero": 429.95153067744224,
+  "map_gap_linear": 2.9802322032423945e-07,
+  "map_gap_log": 6.406777004031028e-06,
+  "both_finite_at_zero": true
+}

@@ -1,0 +1,57 @@
+{
+  "procedure": "Начальные веса D взяты из checkpoint линейного прогона E4.7. Столбцы первого слоя для x и τ_linear, смещения и все скрытые слои копируются. Столбец τ_log обнуляется. Seed 0. Оба канала проходят то же аффинное отображение в [-1, 1], что CoordinateMLP при границах [-1, 1]: в точной арифметике оно тождественно. Поэтому при нулевом столбце поле D совпадает с линейной моделью, в том числе при τ_log = 0. Перенос только задаёт старт. Дальше сеть обучается отдельно: короткий прогон и полный прогон оба начинаются с этого состояния, а не друг с друга. Множитель жёсткого начального условия — физическое время t.",
+  "source": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_7_time_parameterization\\full\\linear\\checkpoint.pt",
+  "seed": 0,
+  "rule": "Полное обучение запускается только если короткий прогон закончился без исключения и у лучшей модели конечны потеря, градиент, T, T_x, T_xx, T_t, невязка и метрики. Сравнение с A, B и C это правило не меняет.",
+  "reproduction": {
+    "layer_1": {
+      "value_at_tau_log_zero": 0.0,
+      "value_physical": 0.0,
+      "temperature_t": 0.0,
+      "temperature_x": 0.0
+    },
+    "layer_2": {
+      "value_at_tau_log_zero": 0.0,
+      "value_physical": 0.0,
+      "temperature_t": 0.0,
+      "temperature_x": 0.0
+    }
+  },
+  "linear_opening_loss": 0.0008552201325073838,
+  "multichannel_opening_loss": 0.0008552201325073838,
+  "opening_loss_relative_gap": 0.0,
+  "columns": {
+    "layer_1": {
+      "x": 2.432703733444214,
+      "tau_linear": 2.5437207221984863,
+      "tau_log": 0.0
+    },
+    "layer_2": {
+      "x": 2.007559299468994,
+      "tau_linear": 2.4085097312927246,
+      "tau_log": 0.0
+    }
+  },
+  "preflight": {
+    "loss_finite": true,
+    "grad_finite": true,
+    "grad_norm": 0.03608205781983448,
+    "losses": {
+      "physics_1": 0.02946719527244568,
+      "physics_2": 0.017495300620794296,
+      "boundary": 6.276769681790029e-08,
+      "initial": 0.0,
+      "interface_temperature": 1.255977849723422e-06,
+      "interface_flux": 1.1237877970415866e-06
+    },
+    "derivatives_finite": true,
+    "time_derivative_at_zero_finite": true
+  },
+  "weights": {
+    "physics_1": 0.01845607378543195,
+    "physics_2": 0.01,
+    "boundary": 45.61435404909862,
+    "interface_temperature": 100.0,
+    "interface_flux": 7.080910719082824
+  }
+}

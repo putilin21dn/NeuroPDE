@@ -1,0 +1,20 @@
+{
+  "name": "multichannel",
+  "label": "D multichannel",
+  "phase": "full",
+  "kind": "multichannel",
+  "adam_epochs": 6000,
+  "lbfgs_steps": 40,
+  "reused_checkpoint": false,
+  "source": null,
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "channels": [
+    "x_normalized",
+    "tau_linear",
+    "tau_log"
+  ],
+  "hard_initial_factor": "physical_t"
+}

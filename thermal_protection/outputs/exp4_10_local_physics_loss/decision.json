@@ -1,0 +1,9 @@
+{
+  "alpha": 0.3,
+  "lambda_local": 2.0567476913410404e-08,
+  "full_budget": true,
+  "reason": "promising",
+  "target_rmse_after": 15.316223591584405,
+  "adam_steps": 1500,
+  "lbfgs_steps": 10
+}

@@ -1,0 +1,12 @@
+{
+  "fine_cells": 1600,
+  "fine_times": 8001,
+  "seconds": 0.3047520000000077,
+  "rmse": 3.637581125311796e-05,
+  "max_abs": 7.858407847660676e-05,
+  "relative_l2": 0.00017342948120472113,
+  "interface_flux_rmse": 0.00047100940920793456,
+  "interface_flux_max_abs": 0.008948652892322911,
+  "fine_energy_balance_max_abs": 2.8582691768974655e-12,
+  "reference_energy_balance_max_abs": 7.300687832056951e-13
+}

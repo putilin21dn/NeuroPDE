@@ -1,0 +1,57 @@
+{
+  "variant": "temperature",
+  "seed": 4,
+  "level": "old",
+  "source": "новый прогон E4.19",
+  "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+  "final_fingerprint": "b50e6110003b2006bdb1471185570aa1c63b1aff71b1c31a174c3298df0d3d69:8eb195e91f6027320842745486c15c9b750ae15e1a92004918f022ef52590e06",
+  "init_source": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt",
+  "train_seconds": 77.81545110000297,
+  "best_index": 1509,
+  "best_stage": "lbfgs",
+  "best_total": 0.0003976832376793027,
+  "opening": {
+    "total": 0.0011566788889467716,
+    "base": 0.0011463644914329052,
+    "local": 71.59309387207031,
+    "local_weighted": 1.47248930537343e-06,
+    "temperature": 1.192892341350671e-06,
+    "temperature_weighted": 1.0314421768842438e-05,
+    "flux": 2.0414624941622606e-06,
+    "flux_weighted": 0.0,
+    "temperature_early": 2.3848594992159633e-06,
+    "temperature_late": 9.251263088927431e-10,
+    "flux_early": 4.029024239571299e-06,
+    "flux_late": 5.390067769894813e-08,
+    "physics_1": 0.04155901446938515,
+    "physics_2": 0.03674623370170593,
+    "boundary": 2.3643611513080032e-08,
+    "interface_temperature": 8.799219131105929e-08,
+    "interface_flux": 7.565293458355882e-08
+  },
+  "finite": true,
+  "coefficients": {
+    "lambda_temperature": 8.646565504112276,
+    "lambda_flux": 0.0,
+    "lambda_local": 2.0567476913410404e-08
+  },
+  "optimizer_probe": {
+    "class_name": "Adam",
+    "learning_rate": 6.25e-05,
+    "moments_loaded": false
+  },
+  "best_check": {
+    "best_index": 1509,
+    "best_stage": "lbfgs",
+    "best_total": 0.0003976832376793027
+  },
+  "history_length": 1510,
+  "checksums": {
+    "base_x": "bd0782270e42f4d16c3e484b025128d14bff94a1a03614ba7a01745eb57372ad",
+    "base_t": "8ddda32876648f5aa03824d35479d02290cfaf576a79797431a273c6e248afbd",
+    "base_x_2": "a2da7609063a7979eec56f931e4becb16bea877d3f2748b387f35c4b43b1fff0",
+    "base_t_2": "511c75f05765005c5eadf0cf2d80bc9e2b7b5b1980a582b8ef2c2543c29192eb",
+    "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+    "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87"
+  }
+}

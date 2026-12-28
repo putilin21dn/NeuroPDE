@@ -1,0 +1,36 @@
+{
+  "training_not_run": true,
+  "tf32": false,
+  "residual": "rho c T_t - d/dx(k T_x), функция layer_residual",
+  "flux_sign": "q = k dT/dx, без смены знака",
+  "strong_form_rmse": "полусумма RMSE слоя 1 и слоя 2, не RMSE объединённой выборки",
+  "field_headline": "каждый 40-й уровень FD плюс контрольные моменты; это определение relative_l2 в E4.13",
+  "field_full": "все 4001 уровней FD; диагностические кривые E4.14, не метрика E4.13",
+  "fd_matches_strong_form_800": {
+    "x": true,
+    "t": true,
+    "x_gap": 0.0,
+    "t_gap": 0.0
+  },
+  "grids": {
+    "800x4001": {
+      "n_x": 800,
+      "n_t": 4001
+    },
+    "1600x8001": {
+      "n_x": 1600,
+      "n_t": 8001
+    },
+    "interface_refined": {
+      "n_x": 2112,
+      "n_t": 6001
+    }
+  },
+  "interface": 0.5,
+  "t_final": 0.1,
+  "conductivity": [
+    1.0,
+    5.0
+  ],
+  "ratio_floor": 1e-08
+}

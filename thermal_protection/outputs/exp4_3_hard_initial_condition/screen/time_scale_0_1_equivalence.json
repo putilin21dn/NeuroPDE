@@ -1,0 +1,7 @@
+{
+  "t_scale": 0.1,
+  "max_abs_temperature": 0.0,
+  "max_abs_time_derivative": 0.0,
+  "max_abs_state": 0.0,
+  "note": "t_scale equal to the physical duration uses the same network normalization as variant B"
+}

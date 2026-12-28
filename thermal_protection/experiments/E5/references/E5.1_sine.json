@@ -1,0 +1,28 @@
+{
+  "case": "E5.1_sine",
+  "info": {
+    "k1": 1.0,
+    "k2": 5.0
+  },
+  "n_cells": 800,
+  "n_times": 4001,
+  "seconds": 0.6964887999929488,
+  "max_picard_iterations": 2,
+  "convergence": [
+    {
+      "n_cells": 200,
+      "n_times": 1001,
+      "relative_l2_vs_fine": 7.203318223053496e-05
+    },
+    {
+      "n_cells": 400,
+      "n_times": 2001,
+      "relative_l2_vs_fine": 1.4493154579541233e-05
+    }
+  ],
+  "interface_temperature_max": 0.9999980723435097,
+  "temperature_range": [
+    0.00010064556544778011,
+    0.9999980723435097
+  ]
+}

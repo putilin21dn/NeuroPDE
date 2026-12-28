@@ -1,0 +1,13 @@
+{
+  "early_interior": 1638,
+  "late_interior": 2458,
+  "early_boundary": 205,
+  "late_boundary": 307,
+  "early_interface": 205,
+  "late_interface": 307,
+  "initial": 512,
+  "time": 512,
+  "interior_total": 4096,
+  "boundary_total": 512,
+  "interface_total": 512
+}

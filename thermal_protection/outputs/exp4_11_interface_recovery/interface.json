@@ -1,0 +1,226 @@
+{
+  "uniform_8001": {
+    "E4.3 B": {
+      "n_t": 8001.0,
+      "temperature_jump_max": 0.005558609962463379,
+      "temperature_jump_rmse": 0.0008981617522447097,
+      "temperature_jump_mean_abs": 0.000390389293897897,
+      "flux_mismatch_max": 0.006356388330459595,
+      "flux_mismatch_rmse": 0.0007669232490365817,
+      "flux_mismatch_mean_abs": 0.0005381001974456012,
+      "flux_scale": 2.109914541244507,
+      "early": {
+        "count": 800.0,
+        "temperature_jump_max": 0.005558609962463379,
+        "temperature_jump_rmse": 0.0026715210876863153,
+        "temperature_jump_mean_abs": 0.0019413509871810675,
+        "flux_mismatch_max": 0.006356388330459595,
+        "flux_mismatch_rmse": 0.0016914389683680769,
+        "flux_mismatch_mean_abs": 0.0009528659284114838
+      },
+      "very_early": {
+        "count": 81.0,
+        "temperature_jump_max": 0.0049776434898376465,
+        "temperature_jump_rmse": 0.0033097622864525517,
+        "temperature_jump_mean_abs": 0.0029682267922908068,
+        "flux_mismatch_max": 0.006356388330459595,
+        "flux_mismatch_rmse": 0.00476238378948715,
+        "flux_mismatch_mean_abs": 0.00446175504475832
+      },
+      "late": {
+        "count": 6401.0,
+        "temperature_jump_max": 0.0006534457206726074,
+        "temperature_jump_rmse": 0.00021253989230352616,
+        "temperature_jump_mean_abs": 0.00016595552733633667,
+        "flux_mismatch_max": 0.0010137557983398438,
+        "flux_mismatch_rmse": 0.0005582012270829021,
+        "flux_mismatch_mean_abs": 0.00047226643073372543
+      }
+    },
+    "E4.8": {
+      "n_t": 8001.0,
+      "temperature_jump_max": 0.0028551816940307617,
+      "temperature_jump_rmse": 0.00026602698558291806,
+      "temperature_jump_mean_abs": 7.629249012097716e-05,
+      "flux_mismatch_max": 0.004102282226085663,
+      "flux_mismatch_rmse": 0.0004413803044984005,
+      "flux_mismatch_mean_abs": 0.00028465030482038856,
+      "flux_scale": 2.1146936416625977,
+      "early": {
+        "count": 800.0,
+        "temperature_jump_max": 0.0028551816940307617,
+        "temperature_jump_rmse": 0.0008286702043575914,
+        "temperature_jump_mean_abs": 0.0004006001981906593,
+        "flux_mismatch_max": 0.004102282226085663,
+        "flux_mismatch_rmse": 0.0011202384893734035,
+        "flux_mismatch_mean_abs": 0.0008825010736472905
+      },
+      "very_early": {
+        "count": 81.0,
+        "temperature_jump_max": 0.0028551816940307617,
+        "temperature_jump_rmse": 0.002337778260194858,
+        "temperature_jump_mean_abs": 0.002232626546174288,
+        "flux_mismatch_max": 0.004102282226085663,
+        "flux_mismatch_rmse": 0.0020867074252641326,
+        "flux_mismatch_mean_abs": 0.00173743418417871
+      },
+      "late": {
+        "count": 6401.0,
+        "temperature_jump_max": 9.274482727050781e-05,
+        "temperature_jump_rmse": 4.270116986220004e-05,
+        "temperature_jump_mean_abs": 3.654949978226796e-05,
+        "flux_mismatch_max": 0.0006598234176635742,
+        "flux_mismatch_rmse": 0.00020950767864754463,
+        "flux_mismatch_mean_abs": 0.00018127984367311
+      }
+    },
+    "A": {
+      "n_t": 8001.0,
+      "temperature_jump_max": 0.0030906200408935547,
+      "temperature_jump_rmse": 0.00029698332175311917,
+      "temperature_jump_mean_abs": 6.601691711694002e-05,
+      "flux_mismatch_max": 0.004070408642292023,
+      "flux_mismatch_rmse": 0.00030314637746170405,
+      "flux_mismatch_mean_abs": 0.00021720075164921582,
+      "flux_scale": 2.11305832862854,
+      "early": {
+        "count": 800.0,
+        "temperature_jump_max": 0.0030906200408935547,
+        "temperature_jump_rmse": 0.0009348170215899845,
+        "temperature_jump_mean_abs": 0.0004395308205857873,
+        "flux_mismatch_max": 0.004070408642292023,
+        "flux_mismatch_rmse": 0.0006604688569646798,
+        "flux_mismatch_mean_abs": 0.00038841215427964926
+      },
+      "very_early": {
+        "count": 81.0,
+        "temperature_jump_max": 0.0030906200408935547,
+        "temperature_jump_rmse": 0.002564550417939781,
+        "temperature_jump_mean_abs": 0.0024456926621496677,
+        "flux_mismatch_max": 0.004070408642292023,
+        "flux_mismatch_rmse": 0.0017666010237851037,
+        "flux_mismatch_mean_abs": 0.0013684207806363702
+      },
+      "late": {
+        "count": 6401.0,
+        "temperature_jump_max": 8.535385131835938e-05,
+        "temperature_jump_rmse": 3.0129755351843542e-05,
+        "temperature_jump_mean_abs": 2.407354440947529e-05,
+        "flux_mismatch_max": 0.0004353523254394531,
+        "flux_mismatch_rmse": 0.0002154249710393157,
+        "flux_mismatch_mean_abs": 0.00018609022663440555
+      }
+    },
+    "B": {
+      "n_t": 8001.0,
+      "temperature_jump_max": 0.0027714967727661133,
+      "temperature_jump_rmse": 0.0002607198896081056,
+      "temperature_jump_mean_abs": 6.168386607896537e-05,
+      "flux_mismatch_max": 0.00336640328168869,
+      "flux_mismatch_rmse": 0.00026038064320783123,
+      "flux_mismatch_mean_abs": 0.0001980896486202255,
+      "flux_scale": 2.1129324436187744,
+      "early": {
+        "count": 800.0,
+        "temperature_jump_max": 0.0027714967727661133,
+        "temperature_jump_rmse": 0.0008195876535111645,
+        "temperature_jump_mean_abs": 0.0003927905054297298,
+        "flux_mismatch_max": 0.00336640328168869,
+        "flux_mismatch_rmse": 0.0004676712764396336,
+        "flux_mismatch_mean_abs": 0.00026879951474256814
+      },
+      "very_early": {
+        "count": 81.0,
+        "temperature_jump_max": 0.0027714967727661133,
+        "temperature_jump_rmse": 0.002289763531014321,
+        "temperature_jump_mean_abs": 0.002188109327107668,
+        "flux_mismatch_max": 0.00336640328168869,
+        "flux_mismatch_rmse": 0.0012362408992213358,
+        "flux_mismatch_mean_abs": 0.0008761618519201875
+      },
+      "late": {
+        "count": 6401.0,
+        "temperature_jump_max": 8.845329284667969e-05,
+        "temperature_jump_rmse": 2.8995889969296737e-05,
+        "temperature_jump_mean_abs": 2.3716931536910124e-05,
+        "flux_mismatch_max": 0.0004373788833618164,
+        "flux_mismatch_rmse": 0.00021391324506156694,
+        "flux_mismatch_mean_abs": 0.00017920603568200022
+      }
+    },
+    "C": {
+      "n_t": 8001.0,
+      "temperature_jump_max": 0.0030982494354248047,
+      "temperature_jump_rmse": 0.0003009815476550255,
+      "temperature_jump_mean_abs": 6.613187724724412e-05,
+      "flux_mismatch_max": 0.002107582986354828,
+      "flux_mismatch_rmse": 0.0002495187499840836,
+      "flux_mismatch_mean_abs": 0.0001973815233213827,
+      "flux_scale": 2.113201856613159,
+      "early": {
+        "count": 800.0,
+        "temperature_jump_max": 0.0030982494354248047,
+        "temperature_jump_rmse": 0.0009481268296719146,
+        "temperature_jump_mean_abs": 0.00045112578663975,
+        "flux_mismatch_max": 0.002107582986354828,
+        "flux_mismatch_rmse": 0.00041459543595550436,
+        "flux_mismatch_mean_abs": 0.0002775688481051475
+      },
+      "very_early": {
+        "count": 81.0,
+        "temperature_jump_max": 0.0030982494354248047,
+        "temperature_jump_rmse": 0.0025747731664687787,
+        "temperature_jump_mean_abs": 0.002453953493386507,
+        "flux_mismatch_max": 0.002107582986354828,
+        "flux_mismatch_rmse": 0.0009937935714934695,
+        "flux_mismatch_mean_abs": 0.0008253226988017559
+      },
+      "late": {
+        "count": 6401.0,
+        "temperature_jump_max": 9.202957153320312e-05,
+        "temperature_jump_rmse": 2.7671359798640266e-05,
+        "temperature_jump_mean_abs": 2.2798269128543325e-05,
+        "flux_mismatch_max": 0.00043261051177978516,
+        "flux_mismatch_rmse": 0.00021226331126119227,
+        "flux_mismatch_mean_abs": 0.00017776075401343405
+      }
+    },
+    "D": {
+      "n_t": 8001.0,
+      "temperature_jump_max": 0.003026425838470459,
+      "temperature_jump_rmse": 0.00029126924995251174,
+      "temperature_jump_mean_abs": 6.467386992881075e-05,
+      "flux_mismatch_max": 0.0027127116918563843,
+      "flux_mismatch_rmse": 0.000255498096316782,
+      "flux_mismatch_mean_abs": 0.0001984226837521419,
+      "flux_scale": 2.113175630569458,
+      "early": {
+        "count": 800.0,
+        "temperature_jump_max": 0.003026425838470459,
+        "temperature_jump_rmse": 0.0009172657710997292,
+        "temperature_jump_mean_abs": 0.00043596385512501,
+        "flux_mismatch_max": 0.0027127116918563843,
+        "flux_mismatch_rmse": 0.00044996272262438957,
+        "flux_mismatch_mean_abs": 0.0002877058577723801
+      },
+      "very_early": {
+        "count": 81.0,
+        "temperature_jump_max": 0.003026425838470459,
+        "temperature_jump_rmse": 0.0025118447448628494,
+        "temperature_jump_mean_abs": 0.0023957197554409504,
+        "flux_mismatch_max": 0.0027127116918563843,
+        "flux_mismatch_rmse": 0.001133921741038332,
+        "flux_mismatch_mean_abs": 0.0009034588583745062
+      },
+      "late": {
+        "count": 6401.0,
+        "temperature_jump_max": 9.065866470336914e-05,
+        "temperature_jump_rmse": 2.779044916258663e-05,
+        "temperature_jump_mean_abs": 2.2854381313663907e-05,
+        "flux_mismatch_max": 0.00042998790740966797,
+        "flux_mismatch_rmse": 0.00021096688405314545,
+        "flux_mismatch_mean_abs": 0.00017705549544189125
+      }
+    }
+  }
+}

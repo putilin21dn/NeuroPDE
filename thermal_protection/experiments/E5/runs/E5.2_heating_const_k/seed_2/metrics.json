@@ -1,0 +1,65 @@
+{
+  "case": "E5.2_heating_const_k",
+  "seed": 2,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 40,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 258.4462359000463,
+    "best_stage": "lbfgs",
+    "best_loss": 1.044408918460249e-06,
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 0.621920316340847,
+      "interface_temperature": 7.488427834257789,
+      "interface_flux": 0.027850488061359806
+    },
+    "opening_losses": {
+      "physics_1": 218.57180786132812,
+      "physics_2": 5549.61669921875,
+      "boundary": 1.6079230308532715,
+      "interface_temperature": 0.1335393786430359,
+      "interface_flux": 35.90601348876953
+    },
+    "final_losses": {
+      "physics_1": 5.396362394094467e-05,
+      "physics_2": 1.1252302101638634e-05,
+      "boundary": 5.618877594315563e-07,
+      "interface_temperature": 2.2309796232633516e-09,
+      "interface_flux": 9.369233566758339e-07
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0008180319077428233,
+    "rmse": 0.00022528775046497257,
+    "max_abs": 0.00201996879925816,
+    "relative_l2_layer_1": 0.0009733739286730083,
+    "relative_l2_layer_2": 0.002520781203944828,
+    "temperature_jump_max": 0.00011607236228883266,
+    "flux_jump_max_over_scale": 0.0013052183203399181,
+    "interface_flux_rmse_over_scale": 0.0004578882456496845,
+    "interface_temperature_rmse": 0.00010912045486597698,
+    "residual_rmse_1": 0.007881359442605613,
+    "residual_rmse_2": 0.003534337748222702,
+    "residual_rmse_mean": 0.005707848595414157,
+    "residual_max": 0.09769439697265625,
+    "residual_over_storage": 0.002690178402170821,
+    "corner_residual_rmse": 0.0031160393980010984
+  },
+  "info": {
+    "contrast": 5.0,
+    "beta": 0.0,
+    "ramp": 0.15
+  }
+}

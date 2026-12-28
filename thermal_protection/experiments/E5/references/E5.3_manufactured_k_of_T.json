@@ -1,0 +1,28 @@
+{
+  "case": "E5.3_manufactured_k_of_T",
+  "info": {
+    "k1": "1 + 0.5 T",
+    "k2": "5 (1 - 0.3 T)"
+  },
+  "n_cells": 800,
+  "n_times": 4001,
+  "seconds": 1.5462010998744518,
+  "max_picard_iterations": 4,
+  "convergence": [
+    {
+      "n_cells": 200,
+      "n_times": 1001,
+      "relative_l2_vs_fine": 2.0106204129196426e-05
+    },
+    {
+      "n_cells": 400,
+      "n_times": 2001,
+      "relative_l2_vs_fine": 4.021782153163161e-06
+    }
+  ],
+  "interface_temperature_max": 0.7000000019513789,
+  "temperature_range": [
+    0.27778190537689257,
+    1.10757280299605
+  ]
+}

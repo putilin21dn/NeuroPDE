@@ -1,0 +1,34 @@
+{
+  "summary": {
+    "shift": 0.05,
+    "time_count": 14.0,
+    "weight_l2_tau_linear": 3.4799563307826302,
+    "weight_l2_tau_log": 0.29989079872674296,
+    "weight_l2_x": 3.1834647494211135,
+    "temperature_shift_rmse_tau_linear": 0.01006989274173975,
+    "temperature_shift_rmse_tau_linear_early": 0.004786744713783264,
+    "temperature_shift_rmse_tau_linear_late": 0.014584731310606003,
+    "temperature_shift_rmse_tau_log": 0.0007743965834379196,
+    "temperature_shift_rmse_tau_log_early": 0.0002322416694369167,
+    "temperature_shift_rmse_tau_log_late": 0.0012244272511452436,
+    "network_shift_rmse_tau_linear": 1.7948358058929443,
+    "network_shift_rmse_tau_linear_early": 2.3287456035614014,
+    "network_shift_rmse_tau_linear_late": 0.43995457887649536,
+    "network_shift_rmse_tau_log": 0.11540932953357697,
+    "network_shift_rmse_tau_log_early": 0.14984264969825745,
+    "network_shift_rmse_tau_log_late": 0.031054019927978516,
+    "mean_abs_dN_d_tau_linear": 22.865272521972656,
+    "mean_abs_dN_d_tau_log": 1.197312593460083
+  },
+  "verdict": {
+    "threshold": 0.01,
+    "weight_ratio": 0.08617659827337504,
+    "response_ratio": 0.06430077289223676,
+    "early_network_ratio": 0.06434479123400161,
+    "late_network_ratio": 0.07058460445457948,
+    "sensitivity_finite": true,
+    "uses_log_channel": true,
+    "log_channel_ignored": false,
+    "uses_both_channels": true
+  }
+}

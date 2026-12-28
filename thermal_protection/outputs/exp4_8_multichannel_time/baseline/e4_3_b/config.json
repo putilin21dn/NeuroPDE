@@ -1,0 +1,16 @@
+{
+  "name": "e4_3_b",
+  "label": "A E4.3 B",
+  "phase": "baseline",
+  "kind": "hard_linear",
+  "adam_epochs": 6000,
+  "lbfgs_steps": 40,
+  "reused_checkpoint": true,
+  "source": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_3_hard_initial_condition\\hard_initial\\hard_linear",
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "channels": null,
+  "hard_initial_factor": "physical_t"
+}

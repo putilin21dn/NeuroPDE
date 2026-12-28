@@ -1,0 +1,36 @@
+{
+  "coordinate_system": "физические x и t задачи, без перехода в tau",
+  "x_domain": "[0, 1], интерфейс x=0.5",
+  "t_domain": "[0, 0.1), внутреннее время — torch.rand, правый конец не включается",
+  "layer_1_x": "[0, 0.5)",
+  "layer_2_x": "[0.5, 1)",
+  "n_interior_per_layer": 4096,
+  "neighbor_distance": "евклидово расстояние в прямоугольнике слоя после нормировки x на ширину слоя и t на 0.1",
+  "neighbor_distance_raw": "дополнительно евклидово расстояние в исходных (x, t); оси имеют разный масштаб",
+  "density_cells": "10 равных интервалов x на слой и 10 равных интервалов t на [0, 0.1]",
+  "cv": "std/mean чисел в ячейках, включая пустые, ddof=0",
+  "tv_distance": "половина L1 между плотностью seed и средней плотностью остальных семи seed на тех же ячейках",
+  "outlier_z": "(значение seed − среднее остальных семи) / их выборочное std, ddof=1",
+  "time_windows": "[0, 0.001), [0.001, 0.01), [0.01, 0.1); t=0.1 во внутренних точках не встречается",
+  "a_and_d": "один файл внутренних точек на seed; checksum A и D сравниваются по train.json",
+  "imported_seeds": "0–2 читаются из outputs/exp4_12_interface_robustness/points",
+  "new_seeds": "3–7 читаются из outputs/exp4_13_extended_robustness/points",
+  "frozen": {
+    "local_count_layer_1": 1024,
+    "local_count_layer_2": 1024,
+    "local_band": {
+      "name": "target",
+      "t_start": 0.0001,
+      "t_stop": 0.001,
+      "distance": 0.005
+    },
+    "local_hash_matches_e410": true,
+    "interface_count": 512,
+    "interface_t_hash_matches_e411": true,
+    "interface_x_hash_matches_e411": true,
+    "same_for_every_seed": true
+  },
+  "not_regenerated": true,
+  "base_interface_time_identical_across_seeds": true,
+  "base_left_time_identical_across_seeds": true
+}

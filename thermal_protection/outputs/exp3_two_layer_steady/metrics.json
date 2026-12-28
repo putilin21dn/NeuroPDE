@@ -1,0 +1,68 @@
+{
+  "experiment": "exp3_two_layer_steady",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "seed": 0,
+  "train_seconds": 90.67633309999655,
+  "problem": {
+    "x_left": 0.0,
+    "x_right": 1.0,
+    "interface": 0.5,
+    "length_1": 0.5,
+    "length_2": 0.5,
+    "conductivity_1": 1.0,
+    "conductivity_2": 5.0,
+    "temperature_left": 0.0,
+    "temperature_right": 1.0,
+    "analytical_flux": 1.6666666666666667,
+    "analytical_interface_temperature": 0.8333333333333334,
+    "slope_1": 1.6666666666666667,
+    "slope_2": 0.33333333333333337
+  },
+  "architecture": {
+    "type": "SpatialMLP",
+    "networks": 2,
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "input": "x"
+  },
+  "collocation": {
+    "interior_per_layer": 1024,
+    "interface": 64
+  },
+  "optimizer": {
+    "adam_epochs": 4000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 80
+  },
+  "weights": {
+    "physics_1": 0.01,
+    "physics_2": 0.01,
+    "boundary": 0.38354181688165795,
+    "interface_temperature": 0.6074429980541219,
+    "interface_flux": 1.2545382488286292
+  },
+  "metrics": {
+    "field": {
+      "mae": 2.7820827162650586e-06,
+      "rmse": 2.839817938031105e-06,
+      "max_abs": 3.5301844278912142e-06,
+      "relative_l2": 9.309341024120601e-06
+    },
+    "temperature_jump": 7.152557373046875e-07,
+    "relative_temperature_jump": 7.152557373046875e-07,
+    "flux_1_interface": 1.6666688919067383,
+    "flux_2_interface": 1.6666709184646606,
+    "relative_flux_mismatch": 1.2159316611359827e-06,
+    "left_boundary_abs": 2.5033950805664062e-06,
+    "right_boundary_abs": 3.2186508178710938e-06,
+    "flux_1_max_abs_error": 3.647804260253906e-05,
+    "flux_2_max_abs_error": 1.9431114196777344e-05
+  },
+  "acceptance": {
+    "relative_l2_below_1e-3": true,
+    "relative_temperature_jump_below_1e-3": true,
+    "relative_flux_mismatch_below_1e-3": true,
+    "flux_matches_analytical_below_1e-3": true
+  }
+}

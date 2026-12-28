@@ -1,0 +1,92 @@
+{
+  "noise_kelvin": 2.0,
+  "rows": [
+    {
+      "data_seed": 0,
+      "chosen": {
+        "train_seed": 2,
+        "misfit_rms_kelvin": 2.004658538475883,
+        "tile_rmse": 0.0017116131111954748,
+        "pad_rmse": 0.0037073221769105794
+      },
+      "candidates": [
+        {
+          "train_seed": 0,
+          "misfit_rms_kelvin": 2.044517434198088,
+          "tile_rmse": 0.006195850958642717,
+          "pad_rmse": 0.008035275151442863
+        },
+        {
+          "train_seed": 1,
+          "misfit_rms_kelvin": 2.187700595568575,
+          "tile_rmse": 0.00469736390755907,
+          "pad_rmse": 0.04703467035316245
+        },
+        {
+          "train_seed": 2,
+          "misfit_rms_kelvin": 2.004658538475883,
+          "tile_rmse": 0.0017116131111954748,
+          "pad_rmse": 0.0037073221769105794
+        }
+      ]
+    },
+    {
+      "data_seed": 1,
+      "chosen": {
+        "train_seed": 2,
+        "misfit_rms_kelvin": 1.9650735050845167,
+        "tile_rmse": 0.0011013530213165824,
+        "pad_rmse": 0.007471121513220161
+      },
+      "candidates": [
+        {
+          "train_seed": 0,
+          "misfit_rms_kelvin": 1.9934445367444291,
+          "tile_rmse": 0.004913932832619297,
+          "pad_rmse": 0.005895158763324076
+        },
+        {
+          "train_seed": 1,
+          "misfit_rms_kelvin": 2.2087052632603115,
+          "tile_rmse": 0.004061143873789099,
+          "pad_rmse": 0.04835158729285277
+        },
+        {
+          "train_seed": 2,
+          "misfit_rms_kelvin": 1.9650735050845167,
+          "tile_rmse": 0.0011013530213165824,
+          "pad_rmse": 0.007471121513220161
+        }
+      ]
+    },
+    {
+      "data_seed": 2,
+      "chosen": {
+        "train_seed": 2,
+        "misfit_rms_kelvin": 2.0169737110160946,
+        "tile_rmse": 0.004038576966362741,
+        "pad_rmse": 0.0017094919664442055
+      },
+      "candidates": [
+        {
+          "train_seed": 0,
+          "misfit_rms_kelvin": 2.0377216507170326,
+          "tile_rmse": 0.004872069650653845,
+          "pad_rmse": 0.006338583424827388
+        },
+        {
+          "train_seed": 1,
+          "misfit_rms_kelvin": 2.145137795533713,
+          "tile_rmse": 0.005471146854923041,
+          "pad_rmse": 0.04099384639381718
+        },
+        {
+          "train_seed": 2,
+          "misfit_rms_kelvin": 2.0169737110160946,
+          "tile_rmse": 0.004038576966362741,
+          "pad_rmse": 0.0017094919664442055
+        }
+      ]
+    }
+  ]
+}

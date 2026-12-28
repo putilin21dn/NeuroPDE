@@ -1,0 +1,22 @@
+{
+  "name": "hybrid_25",
+  "label": "C 25/75",
+  "family": "hybrid",
+  "weak_fraction": 0.25,
+  "strong_fraction": 0.75,
+  "adam_epochs": 6000,
+  "lbfgs_steps": 40,
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "gate": "linear",
+  "n_interior": 4096,
+  "n_boundary": 512,
+  "n_initial": 512,
+  "n_interface": 512,
+  "volumes_per_dx": 8,
+  "include_initial": false,
+  "conductivity_1": 1.0,
+  "conductivity_2": 1.0
+}

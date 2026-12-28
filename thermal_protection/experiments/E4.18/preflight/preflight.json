@@ -1,0 +1,583 @@
+{
+  "status": "pass",
+  "failed": [],
+  "checks": [
+    {
+      "name": "lambda_increased",
+      "passed": true,
+      "detail": "2.0567476913410404e-08 -> 1.4407006613337981e-07, отношение 7.004752"
+    },
+    {
+      "name": "only_lambda_local_in_config",
+      "passed": true,
+      "detail": "конфигурации совпали вне λ_local"
+    },
+    {
+      "name": "e410_checkpoint_exists",
+      "passed": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt"
+    },
+    {
+      "name": "e410_has_no_optimizer",
+      "passed": true,
+      "detail": "в E4.10 B нет ключей оптимизатора"
+    },
+    {
+      "name": "e410_fingerprint",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "local_points_file",
+      "passed": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\experiments\\E4.15\\data\\local_points_extended.pt"
+    },
+    {
+      "name": "local_hashes_match_e415_summary",
+      "passed": true,
+      "detail": "checksum x/t локальной полосы"
+    },
+    {
+      "name": "evaluation_grid_function_shared",
+      "passed": true,
+      "detail": "E4.15 и E4.17 вызывают один _axes и один список сеток"
+    },
+    {
+      "name": "fd_reference_exists",
+      "passed": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_two_layer_transient\\fd_reference.npz"
+    },
+    {
+      "name": "fd_grid_matches_800x4001",
+      "passed": true,
+      "detail": "x True, t True, shape (4001, 800)"
+    },
+    {
+      "name": "E4.15_seed_0_files",
+      "passed": true,
+      "detail": "checkpoint True, history True"
+    },
+    {
+      "name": "E4.15_seed_0_no_optimizer",
+      "passed": true,
+      "detail": "checkpoint без состояния оптимизатора"
+    },
+    {
+      "name": "E4.15_seed_0_fingerprint",
+      "passed": true,
+      "detail": "2899a26eaecfb9e658e2d53b9eac1ec0e7ff8c6d87e1354f2cab866bae03ea5a:b0c35c5033c542e504d28a502fddce3fcf452f749d44daad7953ad8f7aa3bdde"
+    },
+    {
+      "name": "E4.15_seed_0_start",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "E4.15_seed_0_architecture",
+      "passed": true,
+      "detail": "тензоров состояния 44"
+    },
+    {
+      "name": "E4.15_seed_0_history_keys",
+      "passed": true,
+      "detail": "все нужные ряды есть"
+    },
+    {
+      "name": "E4.15_seed_0_best_rule",
+      "passed": true,
+      "detail": "история 1501 lbfgs, train.json 1501 lbfgs"
+    },
+    {
+      "name": "E4.15_seed_0_base_points",
+      "passed": true,
+      "detail": "checksum базовых точек совпал с samples.json E4.13"
+    },
+    {
+      "name": "E4.15_seed_0_local_points",
+      "passed": true,
+      "detail": "копия полосы совпала с data/local_points_extended.pt"
+    },
+    {
+      "name": "E4.15_seed_0_base_recomputed",
+      "passed": true,
+      "detail": "повторный hash исходного collocation.pt"
+    },
+    {
+      "name": "E4.17_seed_0_files",
+      "passed": true,
+      "detail": "checkpoint True, history True"
+    },
+    {
+      "name": "E4.17_seed_0_no_optimizer",
+      "passed": true,
+      "detail": "checkpoint без состояния оптимизатора"
+    },
+    {
+      "name": "E4.17_seed_0_fingerprint",
+      "passed": true,
+      "detail": "0057e33a54a8271f8794caf078fec43d4a75afbe2866e6bf14b73cc374ef0e68:4719c37f8993ad08a0025e212f475b78f30eaacb2a65f0fda1fb5f4a94bbff5d"
+    },
+    {
+      "name": "E4.17_seed_0_start",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "E4.17_seed_0_architecture",
+      "passed": true,
+      "detail": "тензоров состояния 44"
+    },
+    {
+      "name": "E4.17_seed_0_history_keys",
+      "passed": true,
+      "detail": "все нужные ряды есть"
+    },
+    {
+      "name": "E4.17_seed_0_best_rule",
+      "passed": true,
+      "detail": "история 1509 lbfgs, train.json 1509 lbfgs"
+    },
+    {
+      "name": "E4.17_seed_0_base_points",
+      "passed": true,
+      "detail": "checksum базовых точек совпал с samples.json E4.13"
+    },
+    {
+      "name": "E4.17_seed_0_local_points",
+      "passed": true,
+      "detail": "копия полосы совпала с E4.15"
+    },
+    {
+      "name": "E4.17_seed_0_base_recomputed",
+      "passed": true,
+      "detail": "повторный hash исходного collocation.pt"
+    },
+    {
+      "name": "seed_0_base_points_shared",
+      "passed": true,
+      "detail": "внутренние и граничные checksum совпали"
+    },
+    {
+      "name": "seed_0_checksum_metadata",
+      "passed": true,
+      "detail": "E4.17 не записал в train.json ключи interface_t, interface_x, local_t, local_x; файлы полосы и исходный collocation.pt при этом совпали"
+    },
+    {
+      "name": "seed_0_same_start",
+      "passed": true,
+      "detail": "старт E4.10 B"
+    },
+    {
+      "name": "E4.15_seed_5_files",
+      "passed": true,
+      "detail": "checkpoint True, history True"
+    },
+    {
+      "name": "E4.15_seed_5_no_optimizer",
+      "passed": true,
+      "detail": "checkpoint без состояния оптимизатора"
+    },
+    {
+      "name": "E4.15_seed_5_fingerprint",
+      "passed": true,
+      "detail": "6a88f0b8ab0b2cc9953b1aec21e64d0b8a25ca7af6ae3eee02347dfbf7a96f2b:d8352cf1c503f574865ef2582709ecee3ceaee847cd95be80b2f66fcb3e92019"
+    },
+    {
+      "name": "E4.15_seed_5_start",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "E4.15_seed_5_architecture",
+      "passed": true,
+      "detail": "тензоров состояния 44"
+    },
+    {
+      "name": "E4.15_seed_5_history_keys",
+      "passed": true,
+      "detail": "все нужные ряды есть"
+    },
+    {
+      "name": "E4.15_seed_5_best_rule",
+      "passed": true,
+      "detail": "история 1500 lbfgs, train.json 1500 lbfgs"
+    },
+    {
+      "name": "E4.15_seed_5_base_points",
+      "passed": true,
+      "detail": "checksum базовых точек совпал с samples.json E4.13"
+    },
+    {
+      "name": "E4.15_seed_5_local_points",
+      "passed": true,
+      "detail": "копия полосы совпала с data/local_points_extended.pt"
+    },
+    {
+      "name": "E4.15_seed_5_base_recomputed",
+      "passed": true,
+      "detail": "повторный hash исходного collocation.pt"
+    },
+    {
+      "name": "E4.17_seed_5_files",
+      "passed": true,
+      "detail": "checkpoint True, history True"
+    },
+    {
+      "name": "E4.17_seed_5_no_optimizer",
+      "passed": true,
+      "detail": "checkpoint без состояния оптимизатора"
+    },
+    {
+      "name": "E4.17_seed_5_fingerprint",
+      "passed": true,
+      "detail": "e5bdf24d966b4772ec291cc65759894c57e1430bbee2ea7b82ae2705f36b2185:50478c6bdf26d2ba5cfc395073eaf910b02792e3b278243194b40e956ddf48f7"
+    },
+    {
+      "name": "E4.17_seed_5_start",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "E4.17_seed_5_architecture",
+      "passed": true,
+      "detail": "тензоров состояния 44"
+    },
+    {
+      "name": "E4.17_seed_5_history_keys",
+      "passed": true,
+      "detail": "все нужные ряды есть"
+    },
+    {
+      "name": "E4.17_seed_5_best_rule",
+      "passed": true,
+      "detail": "история 1509 lbfgs, train.json 1509 lbfgs"
+    },
+    {
+      "name": "E4.17_seed_5_base_points",
+      "passed": true,
+      "detail": "checksum базовых точек совпал с samples.json E4.13"
+    },
+    {
+      "name": "E4.17_seed_5_local_points",
+      "passed": true,
+      "detail": "копия полосы совпала с E4.15"
+    },
+    {
+      "name": "E4.17_seed_5_base_recomputed",
+      "passed": true,
+      "detail": "повторный hash исходного collocation.pt"
+    },
+    {
+      "name": "seed_5_base_points_shared",
+      "passed": true,
+      "detail": "внутренние и граничные checksum совпали"
+    },
+    {
+      "name": "seed_5_checksum_metadata",
+      "passed": true,
+      "detail": "E4.17 не записал в train.json ключи interface_t, interface_x, local_t, local_x; файлы полосы и исходный collocation.pt при этом совпали"
+    },
+    {
+      "name": "seed_5_same_start",
+      "passed": true,
+      "detail": "старт E4.10 B"
+    },
+    {
+      "name": "E4.15_seed_7_files",
+      "passed": true,
+      "detail": "checkpoint True, history True"
+    },
+    {
+      "name": "E4.15_seed_7_no_optimizer",
+      "passed": true,
+      "detail": "checkpoint без состояния оптимизатора"
+    },
+    {
+      "name": "E4.15_seed_7_fingerprint",
+      "passed": true,
+      "detail": "456772cb52ee31c4ffbf8dbd0f89728311b01a6efde735583cb7a0544d7b709f:4890d2966150e76898ebebc5d60e6d1b438a648d82531747319449d8d5f8a0f8"
+    },
+    {
+      "name": "E4.15_seed_7_start",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "E4.15_seed_7_architecture",
+      "passed": true,
+      "detail": "тензоров состояния 44"
+    },
+    {
+      "name": "E4.15_seed_7_history_keys",
+      "passed": true,
+      "detail": "все нужные ряды есть"
+    },
+    {
+      "name": "E4.15_seed_7_best_rule",
+      "passed": true,
+      "detail": "история 1509 lbfgs, train.json 1509 lbfgs"
+    },
+    {
+      "name": "E4.15_seed_7_base_points",
+      "passed": true,
+      "detail": "checksum базовых точек совпал с samples.json E4.13"
+    },
+    {
+      "name": "E4.15_seed_7_local_points",
+      "passed": true,
+      "detail": "копия полосы совпала с data/local_points_extended.pt"
+    },
+    {
+      "name": "E4.15_seed_7_base_recomputed",
+      "passed": true,
+      "detail": "повторный hash исходного collocation.pt"
+    },
+    {
+      "name": "E4.17_seed_7_files",
+      "passed": true,
+      "detail": "checkpoint True, history True"
+    },
+    {
+      "name": "E4.17_seed_7_no_optimizer",
+      "passed": true,
+      "detail": "checkpoint без состояния оптимизатора"
+    },
+    {
+      "name": "E4.17_seed_7_fingerprint",
+      "passed": true,
+      "detail": "6c6705b4ed58f79b28b596f0574426268fcd741b10f31446f76bf5da1fecee7f:215b593de5a20a00262a508a6469799aac2bfcb9c7ce9aaa9ef7cd4af0609ae1"
+    },
+    {
+      "name": "E4.17_seed_7_start",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "E4.17_seed_7_architecture",
+      "passed": true,
+      "detail": "тензоров состояния 44"
+    },
+    {
+      "name": "E4.17_seed_7_history_keys",
+      "passed": true,
+      "detail": "все нужные ряды есть"
+    },
+    {
+      "name": "E4.17_seed_7_best_rule",
+      "passed": true,
+      "detail": "история 1500 lbfgs, train.json 1500 lbfgs"
+    },
+    {
+      "name": "E4.17_seed_7_base_points",
+      "passed": true,
+      "detail": "checksum базовых точек совпал с samples.json E4.13"
+    },
+    {
+      "name": "E4.17_seed_7_local_points",
+      "passed": true,
+      "detail": "копия полосы совпала с E4.15"
+    },
+    {
+      "name": "E4.17_seed_7_base_recomputed",
+      "passed": true,
+      "detail": "повторный hash исходного collocation.pt"
+    },
+    {
+      "name": "seed_7_base_points_shared",
+      "passed": true,
+      "detail": "внутренние и граничные checksum совпали"
+    },
+    {
+      "name": "seed_7_checksum_metadata",
+      "passed": true,
+      "detail": "E4.17 не записал в train.json ключи interface_t, interface_x, local_t, local_x; файлы полосы и исходный collocation.pt при этом совпали"
+    },
+    {
+      "name": "seed_7_same_start",
+      "passed": true,
+      "detail": "старт E4.10 B"
+    }
+  ],
+  "fingerprints": {
+    "seeds": {
+      "0": {
+        "E4.15": {
+          "checkpoint_sha256": "a6d3e12d22ece07f0fedfb30df8a08a70bed148a1ec18d609ba5321b2e874c20",
+          "history_sha256": "368297d35c0d54446a1b107a282f6d7180d312dfb90e606f96c1a3d47a15159a",
+          "final_fingerprint": "2899a26eaecfb9e658e2d53b9eac1ec0e7ff8c6d87e1354f2cab866bae03ea5a:b0c35c5033c542e504d28a502fddce3fcf452f749d44daad7953ad8f7aa3bdde",
+          "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+          "best_index": 1501,
+          "best_stage": "lbfgs",
+          "best_total": 5.089765909360722e-05,
+          "best_local": 106.51996612548828,
+          "best_local_weighted": 2.1908469441032384e-06,
+          "best_local_share": 0.04304415926229523,
+          "opening_local": 71.59309387207031,
+          "opening_temperature_weighted": 1.0314421768842438e-05,
+          "lambda_local": 2.0567476913410404e-08,
+          "history_length": 1510,
+          "base_checksums": {
+            "base_x": "a85dfb4435d4a1847c1682265fadef566fc2f3018d62a327df506b09e1a64e96",
+            "base_t": "6dde0ddf9b62cc50b95d3df215c4b4c997ab3222498f79efb9ffd7bf78fa163b",
+            "base_x_2": "ed088ae63be851e0fa967824325f123f353ad7567d944914236fcc99c0d9b1ce",
+            "base_t_2": "929773caf68ff9077e30d7d38e31d9387a34acb36b42f0de087f51e20ac6b77c",
+            "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "local_x": "7d3673a1f38d1cc226ad8289a91e069b15b9b53d4ba7495c4ea5a19f734ff77c",
+            "local_t": "597e293f79e385a012d58cbcf5e7642eedc82ac2f9809c9297300b61d8386f31",
+            "interface_t": "68b3fed1aa536331f56da02016259c4b72a87e3c94fd0dc9f31ca31c2eeea140",
+            "interface_x": "6cdf56c93d3cee64ff024b6cc5e9b36754a56b60911858d9e046be5961a1f066"
+          }
+        },
+        "E4.17": {
+          "checkpoint_sha256": "631394039ff6a86e4dbc6fd3324b692f48559252fbbbc0463ff6758dda9ef0c1",
+          "history_sha256": "9c242ce055d9e2bb3e69eb2998e211a73022f9812b77e3596e063e57ded0b89f",
+          "final_fingerprint": "0057e33a54a8271f8794caf078fec43d4a75afbe2866e6bf14b73cc374ef0e68:4719c37f8993ad08a0025e212f475b78f30eaacb2a65f0fda1fb5f4a94bbff5d",
+          "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+          "best_index": 1509,
+          "best_stage": "lbfgs",
+          "best_total": 5.5628268455620855e-05,
+          "best_local": 74.65182495117188,
+          "best_local_weighted": 1.0755093357692826e-05,
+          "best_local_share": 0.19333863261037917,
+          "opening_local": 71.59309387207031,
+          "opening_temperature_weighted": 1.0314421768842438e-05,
+          "lambda_local": 1.440700661333798e-07,
+          "history_length": 1510,
+          "base_checksums": {
+            "base_x": "a85dfb4435d4a1847c1682265fadef566fc2f3018d62a327df506b09e1a64e96",
+            "base_t": "6dde0ddf9b62cc50b95d3df215c4b4c997ab3222498f79efb9ffd7bf78fa163b",
+            "base_x_2": "ed088ae63be851e0fa967824325f123f353ad7567d944914236fcc99c0d9b1ce",
+            "base_t_2": "929773caf68ff9077e30d7d38e31d9387a34acb36b42f0de087f51e20ac6b77c",
+            "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87"
+          }
+        }
+      },
+      "5": {
+        "E4.15": {
+          "checkpoint_sha256": "b7d39b41dc3288a912e29d4012c9ebbbd91cfe0437982b866e01eabe4ad6899e",
+          "history_sha256": "024985e775ee46814bd49e85d7858ac75e9e7bfa8fedbca8272a72e110f3ab75",
+          "final_fingerprint": "6a88f0b8ab0b2cc9953b1aec21e64d0b8a25ca7af6ae3eee02347dfbf7a96f2b:d8352cf1c503f574865ef2582709ecee3ceaee847cd95be80b2f66fcb3e92019",
+          "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+          "best_index": 1500,
+          "best_stage": "lbfgs",
+          "best_total": 5.26277108292561e-05,
+          "best_local": 203.90077209472656,
+          "best_local_weighted": 4.193724422684845e-06,
+          "best_local_share": 0.07968662053895616,
+          "opening_local": 71.59309387207031,
+          "opening_temperature_weighted": 1.0314421768842438e-05,
+          "lambda_local": 2.0567476913410404e-08,
+          "history_length": 1510,
+          "base_checksums": {
+            "base_x": "e41ed702ba6544912f92b072332330551079ed6abf95a78ed67311c3e0054582",
+            "base_t": "c92bd21ab5344c33f30b93ff0a0cdc2fcc9774f8547959b6c3a1e301588a79c6",
+            "base_x_2": "7be4a0c7b0fe3a5e0411c5178b8d1a700dda9eb7a628653bfbc56388def311dd",
+            "base_t_2": "61b522c95ea26052798126d2630fa9cb024c861441d3dd6125485b551c042bcd",
+            "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "local_x": "7d3673a1f38d1cc226ad8289a91e069b15b9b53d4ba7495c4ea5a19f734ff77c",
+            "local_t": "597e293f79e385a012d58cbcf5e7642eedc82ac2f9809c9297300b61d8386f31",
+            "interface_t": "68b3fed1aa536331f56da02016259c4b72a87e3c94fd0dc9f31ca31c2eeea140",
+            "interface_x": "6cdf56c93d3cee64ff024b6cc5e9b36754a56b60911858d9e046be5961a1f066"
+          }
+        },
+        "E4.17": {
+          "checkpoint_sha256": "c781c0148ac053d1c6ec5ee176601e232e5a18d70843c309c55a0d6486d794f9",
+          "history_sha256": "f238125037dd1b9d5a92382c972ca83020f08659c2f64642180a468998bf94e4",
+          "final_fingerprint": "e5bdf24d966b4772ec291cc65759894c57e1430bbee2ea7b82ae2705f36b2185:50478c6bdf26d2ba5cfc395073eaf910b02792e3b278243194b40e956ddf48f7",
+          "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+          "best_index": 1509,
+          "best_stage": "lbfgs",
+          "best_total": 5.7149653002852574e-05,
+          "best_local": 63.74335479736328,
+          "best_local_weighted": 9.18350934121962e-06,
+          "best_local_share": 0.16069230272948873,
+          "opening_local": 71.59309387207031,
+          "opening_temperature_weighted": 1.0314421768842438e-05,
+          "lambda_local": 1.440700661333798e-07,
+          "history_length": 1510,
+          "base_checksums": {
+            "base_x": "e41ed702ba6544912f92b072332330551079ed6abf95a78ed67311c3e0054582",
+            "base_t": "c92bd21ab5344c33f30b93ff0a0cdc2fcc9774f8547959b6c3a1e301588a79c6",
+            "base_x_2": "7be4a0c7b0fe3a5e0411c5178b8d1a700dda9eb7a628653bfbc56388def311dd",
+            "base_t_2": "61b522c95ea26052798126d2630fa9cb024c861441d3dd6125485b551c042bcd",
+            "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87"
+          }
+        }
+      },
+      "7": {
+        "E4.15": {
+          "checkpoint_sha256": "de4f1025f12376c0240f56fd3b52f95757e9f20faead6b846599446e10db6e1b",
+          "history_sha256": "42234789b1c03f76eaee51ca8f318e849c1f25cccb4025beabdb6fbeaddf8fcc",
+          "final_fingerprint": "456772cb52ee31c4ffbf8dbd0f89728311b01a6efde735583cb7a0544d7b709f:4890d2966150e76898ebebc5d60e6d1b438a648d82531747319449d8d5f8a0f8",
+          "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+          "best_index": 1509,
+          "best_stage": "lbfgs",
+          "best_total": 0.00010147492139367387,
+          "best_local": 29.51229476928711,
+          "best_local_weighted": 6.069934413290753e-07,
+          "best_local_share": 0.005981708908886293,
+          "opening_local": 71.59309387207031,
+          "opening_temperature_weighted": 1.0314421768842438e-05,
+          "lambda_local": 2.0567476913410404e-08,
+          "history_length": 1510,
+          "base_checksums": {
+            "base_x": "85d8a5a9b1c6ccd3fdcdddc854841d3415ef2b1a016dad92beda126b83418a9d",
+            "base_t": "ffd929ab8f83d3cbc5e19823a6fd768bc7797317585f21d0678513ad6f911d56",
+            "base_x_2": "d45d72e92b239807f133010ea2b517de12d9cdd3b81163e5f57f2a5a05207d82",
+            "base_t_2": "38f9593ff8c082f980f59f7be99bb8b016bce21890eec957534f60eb0ea65a36",
+            "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "local_x": "7d3673a1f38d1cc226ad8289a91e069b15b9b53d4ba7495c4ea5a19f734ff77c",
+            "local_t": "597e293f79e385a012d58cbcf5e7642eedc82ac2f9809c9297300b61d8386f31",
+            "interface_t": "68b3fed1aa536331f56da02016259c4b72a87e3c94fd0dc9f31ca31c2eeea140",
+            "interface_x": "6cdf56c93d3cee64ff024b6cc5e9b36754a56b60911858d9e046be5961a1f066"
+          }
+        },
+        "E4.17": {
+          "checkpoint_sha256": "b30874154ec6d51a38ffd5968ad0d6a819285fefe26870338b1e99dfccf5eee7",
+          "history_sha256": "a18e6604d901d29196da4d230839d2f91eaf6e5330e715cf7fd52751c2be70ec",
+          "final_fingerprint": "6c6705b4ed58f79b28b596f0574426268fcd741b10f31446f76bf5da1fecee7f:215b593de5a20a00262a508a6469799aac2bfcb9c7ce9aaa9ef7cd4af0609ae1",
+          "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+          "best_index": 1500,
+          "best_stage": "lbfgs",
+          "best_total": 0.00012410912313498557,
+          "best_local": 29.304733276367188,
+          "best_local_weighted": 4.2219348611472765e-06,
+          "best_local_share": 0.03401792514926842,
+          "opening_local": 71.59309387207031,
+          "opening_temperature_weighted": 1.0314421768842438e-05,
+          "lambda_local": 1.440700661333798e-07,
+          "history_length": 1510,
+          "base_checksums": {
+            "base_x": "85d8a5a9b1c6ccd3fdcdddc854841d3415ef2b1a016dad92beda126b83418a9d",
+            "base_t": "ffd929ab8f83d3cbc5e19823a6fd768bc7797317585f21d0678513ad6f911d56",
+            "base_x_2": "d45d72e92b239807f133010ea2b517de12d9cdd3b81163e5f57f2a5a05207d82",
+            "base_t_2": "38f9593ff8c082f980f59f7be99bb8b016bce21890eec957534f60eb0ea65a36",
+            "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+            "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87"
+          }
+        }
+      }
+    },
+    "init_checkpoint_sha256": "bbeb06c739cb97186411b03431885a0f90f38cef94968e4db7bd49d46a676022",
+    "init_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+    "local_points_sha256": "3ea85414aa6301f46915efa7607810f69edf0618ce564594c072211d8be16a11",
+    "local_tensor_hashes": {
+      "x_1": "7d3673a1f38d1cc226ad8289a91e069b15b9b53d4ba7495c4ea5a19f734ff77c",
+      "t_1": "597e293f79e385a012d58cbcf5e7642eedc82ac2f9809c9297300b61d8386f31",
+      "x_2": "be22d46c501b9bb6658b71fe2bf3830721ee84a6085e989ee3a35aab893fc97c",
+      "t_2": "335af22ba2870924752fd70dfb9fb1d9d3161b9af8513cbe794ebe7d14df3ddb"
+    },
+    "grid_800": {
+      "n_x": 800,
+      "n_t": 4001,
+      "x_sha256": "9ca7f001f6ac6bf59c9a229cedc0e51aee4d836d5189b440068de041412db7f8",
+      "t_sha256": "7eb4b6886adadf4fb04ae4c91643d1f5b4bd3c7af707e14beba7ce78c2956eab"
+    },
+    "fd_reference_sha256": "c73470acbd3059594255f41aded8e3124e896c8e7a33ffb7714fde519599bbc0"
+  }
+}

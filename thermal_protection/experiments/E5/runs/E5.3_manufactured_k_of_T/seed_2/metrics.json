@@ -1,0 +1,65 @@
+{
+  "case": "E5.3_manufactured_k_of_T",
+  "seed": 2,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 40,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 308.71837599994615,
+    "best_stage": "lbfgs",
+    "best_loss": 2.321770011803892e-07,
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 2.1709829229294164,
+      "interface_temperature": 7.488429505469625,
+      "interface_flux": 0.053633614796055634
+    },
+    "opening_losses": {
+      "physics_1": 326.80126953125,
+      "physics_2": 3049.060546875,
+      "boundary": 0.46062085032463074,
+      "interface_temperature": 0.1335393488407135,
+      "interface_flux": 18.645023345947266
+    },
+    "final_losses": {
+      "physics_1": 1.0204645150224678e-05,
+      "physics_2": 8.60280397319002e-06,
+      "boundary": 1.4123465952309289e-08,
+      "interface_temperature": 1.167139052071775e-09,
+      "interface_flux": 8.764399694882741e-08
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.00026540127662702805,
+    "rmse": 5.2726197767388975e-05,
+    "max_abs": 0.0005665906884733118,
+    "relative_l2_layer_1": 0.000319457514183072,
+    "relative_l2_layer_2": 0.0005851306989643215,
+    "temperature_jump_max": 0.0001519918441772461,
+    "flux_jump_max_over_scale": 0.0007356795249506831,
+    "interface_flux_rmse_over_scale": 0.00022255409603671002,
+    "interface_temperature_rmse": 4.6536904766343555e-05,
+    "residual_rmse_1": 0.003290560167156688,
+    "residual_rmse_2": 0.0030760953320113265,
+    "residual_rmse_mean": 0.0031833277495840074,
+    "residual_max": 0.024712264681705287,
+    "residual_over_storage": 0.004686439097393093,
+    "corner_residual_rmse": 0.008198864150861513,
+    "fd_vs_exact_relative_l2": 9.701501553537713e-07
+  },
+  "info": {
+    "k1": "1 + 0.5 T",
+    "k2": "5 (1 - 0.3 T)"
+  }
+}

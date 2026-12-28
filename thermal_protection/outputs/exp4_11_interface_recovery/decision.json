@@ -1,0 +1,36 @@
+{
+  "temperature": {
+    "variant": "temperature",
+    "fraction": 0.5,
+    "lambda_temperature": 8.646565504112276,
+    "lambda_flux": 0.0,
+    "full_budget": true,
+    "reason": "promising",
+    "temperature_jump_after": 0.0021805167198181152,
+    "flux_mismatch_after": 0.00022582881501875818,
+    "relative_l2_after": 0.0007418045883229539
+  },
+  "flux": {
+    "variant": "flux",
+    "fraction": 0.3,
+    "lambda_temperature": 0.0,
+    "lambda_flux": 0.9936298895271053,
+    "full_budget": true,
+    "reason": "promising",
+    "temperature_jump_after": 0.0023573637008666992,
+    "flux_mismatch_after": 0.00022238062229007483,
+    "relative_l2_after": 0.0007595536599215419
+  },
+  "both": {
+    "variant": "both",
+    "fraction": 0.1,
+    "lambda_temperature": 1.7293131008224554,
+    "lambda_flux": 0.3312099631757017,
+    "full_budget": true,
+    "reason": "promising",
+    "temperature_jump_after": 0.002334773540496826,
+    "flux_mismatch_after": 0.0002276166487718001,
+    "relative_l2_after": 0.0007509234623121582
+  },
+  "adam_moments": "новый Adam создаётся без моментов E4.10 и E4.8"
+}

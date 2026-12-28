@@ -1,0 +1,230 @@
+{
+  "status": "pass",
+  "failed": [],
+  "checks": [
+    {
+      "name": "cuda",
+      "passed": true,
+      "detail": "NVIDIA GeForce RTX 5060 Ti"
+    },
+    {
+      "name": "tf32",
+      "passed": true,
+      "detail": "matmul и cudnn выключены"
+    },
+    {
+      "name": "fd_shape",
+      "passed": true,
+      "detail": "(4001, 800)"
+    },
+    {
+      "name": "fd_axes",
+      "passed": true,
+      "detail": "центры 800 и linspace 4001"
+    },
+    {
+      "name": "interface_not_in_cells",
+      "passed": true,
+      "detail": "стык 0.5"
+    },
+    {
+      "name": "coefficients",
+      "passed": true,
+      "detail": "k=1/5, rho=c=1"
+    },
+    {
+      "name": "fd_file",
+      "passed": true,
+      "detail": "c73470acbd3059594255f41aded8e3124e896c8e7a33ffb7714fde519599bbc0"
+    },
+    {
+      "name": "fd_scheme_identity",
+      "passed": true,
+      "detail": "interior 8.767e-11, face cell 4.665e-11"
+    },
+    {
+      "name": "collocation_file",
+      "passed": true,
+      "detail": "3ea85414aa6301f46915efa7607810f69edf0618ce564594c072211d8be16a11"
+    },
+    {
+      "name": "E4.19_seed_2_old_fingerprint",
+      "passed": true,
+      "detail": "54060e4a2a5d747a"
+    },
+    {
+      "name": "E4.19_seed_2_old_lambda",
+      "passed": true,
+      "detail": "2.05674769e-08"
+    },
+    {
+      "name": "E4.19_seed_2_old_architecture",
+      "passed": true,
+      "detail": "44 тензоров"
+    },
+    {
+      "name": "E4.19_seed_2_old_initial",
+      "passed": true,
+      "detail": "0.000e+00"
+    },
+    {
+      "name": "E4.19_seed_2_new_fingerprint",
+      "passed": true,
+      "detail": "cfe576d9da7b0d22"
+    },
+    {
+      "name": "E4.19_seed_2_new_lambda",
+      "passed": true,
+      "detail": "1.44070066e-07"
+    },
+    {
+      "name": "E4.19_seed_2_new_architecture",
+      "passed": true,
+      "detail": "44 тензоров"
+    },
+    {
+      "name": "E4.19_seed_2_new_initial",
+      "passed": true,
+      "detail": "0.000e+00"
+    },
+    {
+      "name": "E4.19_seed_3_old_fingerprint",
+      "passed": true,
+      "detail": "c5a31effbaf7cd82"
+    },
+    {
+      "name": "E4.19_seed_3_old_lambda",
+      "passed": true,
+      "detail": "2.05674769e-08"
+    },
+    {
+      "name": "E4.19_seed_3_old_architecture",
+      "passed": true,
+      "detail": "44 тензоров"
+    },
+    {
+      "name": "E4.19_seed_3_old_initial",
+      "passed": true,
+      "detail": "0.000e+00"
+    },
+    {
+      "name": "E4.19_seed_3_new_fingerprint",
+      "passed": true,
+      "detail": "c670c41f5aac446b"
+    },
+    {
+      "name": "E4.19_seed_3_new_lambda",
+      "passed": true,
+      "detail": "1.44070066e-07"
+    },
+    {
+      "name": "E4.19_seed_3_new_architecture",
+      "passed": true,
+      "detail": "44 тензоров"
+    },
+    {
+      "name": "E4.19_seed_3_new_initial",
+      "passed": true,
+      "detail": "0.000e+00"
+    },
+    {
+      "name": "E4.19_seed_4_old_fingerprint",
+      "passed": true,
+      "detail": "b50e6110003b2006"
+    },
+    {
+      "name": "E4.19_seed_4_old_lambda",
+      "passed": true,
+      "detail": "2.05674769e-08"
+    },
+    {
+      "name": "E4.19_seed_4_old_architecture",
+      "passed": true,
+      "detail": "44 тензоров"
+    },
+    {
+      "name": "E4.19_seed_4_old_initial",
+      "passed": true,
+      "detail": "0.000e+00"
+    },
+    {
+      "name": "E4.19_seed_4_new_fingerprint",
+      "passed": true,
+      "detail": "98b1a4fd2e81c858"
+    },
+    {
+      "name": "E4.19_seed_4_new_lambda",
+      "passed": true,
+      "detail": "1.44070066e-07"
+    },
+    {
+      "name": "E4.19_seed_4_new_architecture",
+      "passed": true,
+      "detail": "44 тензоров"
+    },
+    {
+      "name": "E4.19_seed_4_new_initial",
+      "passed": true,
+      "detail": "0.000e+00"
+    },
+    {
+      "name": "E4.15_seed_7_old_fingerprint",
+      "passed": true,
+      "detail": "456772cb52ee31c4"
+    },
+    {
+      "name": "E4.15_seed_7_old_lambda",
+      "passed": true,
+      "detail": "2.05674769e-08"
+    },
+    {
+      "name": "E4.15_seed_7_old_architecture",
+      "passed": true,
+      "detail": "44 тензоров"
+    },
+    {
+      "name": "E4.15_seed_7_old_initial",
+      "passed": true,
+      "detail": "0.000e+00"
+    },
+    {
+      "name": "E4.17_seed_7_new_fingerprint",
+      "passed": true,
+      "detail": "6c6705b4ed58f79b"
+    },
+    {
+      "name": "E4.17_seed_7_new_lambda",
+      "passed": true,
+      "detail": "1.44070066e-07"
+    },
+    {
+      "name": "E4.17_seed_7_new_architecture",
+      "passed": true,
+      "detail": "44 тензоров"
+    },
+    {
+      "name": "E4.17_seed_7_new_initial",
+      "passed": true,
+      "detail": "0.000e+00"
+    },
+    {
+      "name": "formula",
+      "passed": true,
+      "detail": "{'residual_vs_layer_residual': 0.0, 'residual_vs_A_minus_B': 0.0, 'divergence_vs_k_Txx': 0.0}"
+    }
+  ],
+  "scheme": {
+    "dx": 0.0012499999999999998,
+    "dt": 2.5e-05,
+    "n_left": 400.0,
+    "interface_face_conductivity": 1.6666666666666665,
+    "scheme_interior_rmse": 8.767304584443912e-11,
+    "scheme_interior_max": 1.2479048905333912e-09,
+    "interface_cell_x": 0.499375,
+    "interface_cell_scheme_rmse": 4.6646980448071055e-11,
+    "interface_cell_scheme_max": 2.7533175739336e-10,
+    "crossed_stencil_vs_flux_rmse": 424.67880303273057,
+    "valid_xx5_count": 792.0,
+    "valid_xx3_count": 796.0
+  }
+}

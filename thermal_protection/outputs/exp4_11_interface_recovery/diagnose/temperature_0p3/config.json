@@ -1,0 +1,10 @@
+{
+  "variant": "temperature",
+  "fraction": 0.3,
+  "lambda_temperature": 5.187939302467367,
+  "lambda_flux": 0.0,
+  "lambda_local": 2.0567476913410404e-08,
+  "adam_steps": 300,
+  "lbfgs_steps": 0,
+  "full_budget": false
+}

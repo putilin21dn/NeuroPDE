@@ -1,0 +1,12 @@
+{
+  "alpha": 0.3,
+  "lambda_local": 2.0567476913410404e-08,
+  "band": {
+    "name": "target",
+    "t_start": 0.0001,
+    "t_stop": 0.001,
+    "distance": 0.005
+  },
+  "adam_steps": 1500,
+  "lbfgs_steps": 10
+}

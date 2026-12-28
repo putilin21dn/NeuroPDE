@@ -1,0 +1,24 @@
+{
+  "seed": 0,
+  "fingerprint": {
+    "interior_1": 1220.2178955078125,
+    "interior_2": 3291.178466796875,
+    "interface": 25.600000381469727
+  },
+  "counts": {
+    "x_interior_1": 4096,
+    "t_interior_1": 4096,
+    "x_interior_2": 4096,
+    "t_interior_2": 4096,
+    "x_left": 512,
+    "t_left": 512,
+    "x_right": 512,
+    "t_right": 512,
+    "x_initial_1": 512,
+    "t_initial_1": 512,
+    "x_initial_2": 512,
+    "t_initial_2": 512,
+    "x_interface": 512,
+    "t_interface": 512
+  }
+}

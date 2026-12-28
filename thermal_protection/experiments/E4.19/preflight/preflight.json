@@ -1,0 +1,81 @@
+{
+  "status": "pass",
+  "failed": [],
+  "checks": [
+    {
+      "name": "seeds_are_held_out_remainder",
+      "passed": true,
+      "detail": "(1, 2, 3, 4, 6)"
+    },
+    {
+      "name": "old_lambda_is_e415",
+      "passed": true,
+      "detail": "2.0567476913410404e-08"
+    },
+    {
+      "name": "new_lambda_is_e417",
+      "passed": true,
+      "detail": "1.4407006613337981e-07"
+    },
+    {
+      "name": "lambda_not_recomputed",
+      "passed": true,
+      "detail": "отношение 7.004752"
+    },
+    {
+      "name": "shared_budget",
+      "passed": true,
+      "detail": "Adam 1500, λ_q=0"
+    },
+    {
+      "name": "init_has_no_optimizer",
+      "passed": true,
+      "detail": "E4.10 B"
+    },
+    {
+      "name": "init_fingerprint",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "seed_1_base_points",
+      "passed": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_12_interface_robustness\\points\\seed_1\\collocation.pt"
+    },
+    {
+      "name": "seed_2_base_points",
+      "passed": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_12_interface_robustness\\points\\seed_2\\collocation.pt"
+    },
+    {
+      "name": "seed_3_base_points",
+      "passed": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\points\\seed_3\\collocation.pt"
+    },
+    {
+      "name": "seed_4_base_points",
+      "passed": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\points\\seed_4\\collocation.pt"
+    },
+    {
+      "name": "seed_6_base_points",
+      "passed": true,
+      "detail": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_13_extended_robustness\\points\\seed_6\\collocation.pt"
+    },
+    {
+      "name": "local_band_file",
+      "passed": true,
+      "detail": "LocalBand(name='extended_time', t_start=0.0001, t_stop=0.005, distance=0.005), n=1024"
+    },
+    {
+      "name": "interface_sample",
+      "passed": true,
+      "detail": "interface.pt"
+    },
+    {
+      "name": "fd_matches_800",
+      "passed": true,
+      "detail": "(4001, 800)"
+    }
+  ]
+}

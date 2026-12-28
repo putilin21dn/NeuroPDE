@@ -1,0 +1,56 @@
+{
+  "case": "E5.4_li900_sip",
+  "info": {
+    "tile": "LI-900",
+    "pad": "SIP (Nomex felt)",
+    "source": "NASA Ames TPSX, id=1 and id=11, 1 atm",
+    "tile_mm": 50.8,
+    "pad_mm": 4.064,
+    "length_m": 0.054864,
+    "initial_kelvin": 300.0,
+    "temperature_scale_kelvin": 1000.0,
+    "duration_seconds": 2000.0,
+    "ramp_seconds": 600.0,
+    "back_side": "held at initial temperature",
+    "fit_max_relative_error": {
+      "tile_k": 0.01885280259058142,
+      "tile_c": 0.008478877324521905,
+      "pad_k": 0.0035680939798887756,
+      "pad_c": 0.007463666224496679
+    },
+    "fit_range_kelvin": {
+      "tile_k": [
+        255.556,
+        1644.44
+      ],
+      "tile_c": [
+        255.372,
+        1533.15
+      ],
+      "pad_k": [
+        255.556,
+        700.0
+      ],
+      "pad_c": [
+        255.556,
+        588.889
+      ]
+    }
+  },
+  "n_cells": 810,
+  "n_times": 4001,
+  "seconds": 1.4909198000095785,
+  "max_picard_iterations": 4,
+  "convergence": [
+    {
+      "n_cells": 405,
+      "n_times": 2001,
+      "relative_l2_vs_fine": 5.780660348404829e-06
+    }
+  ],
+  "interface_temperature_max": 0.15665755185588318,
+  "temperature_range": [
+    0.0,
+    0.9996473464044241
+  ]
+}

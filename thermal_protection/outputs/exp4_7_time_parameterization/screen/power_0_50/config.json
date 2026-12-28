@@ -1,0 +1,18 @@
+{
+  "name": "power_0_50",
+  "label": "E \u03b3=0.5",
+  "kind": "power",
+  "gamma": 0.5,
+  "phase": "screen",
+  "adam_epochs": 1200,
+  "lbfgs_steps": 6,
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "n_interior": 4096,
+  "n_boundary": 512,
+  "n_initial": 512,
+  "n_interface": 512,
+  "include_initial": false
+}

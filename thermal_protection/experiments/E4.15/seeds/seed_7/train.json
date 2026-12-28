@@ -1,0 +1,63 @@
+{
+  "variant": "temperature",
+  "letter": "A",
+  "seed": 7,
+  "source": "новый прогон E4.15",
+  "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+  "final_fingerprint": "456772cb52ee31c4ffbf8dbd0f89728311b01a6efde735583cb7a0544d7b709f:4890d2966150e76898ebebc5d60e6d1b438a648d82531747319449d8d5f8a0f8",
+  "init_source": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt",
+  "train_seconds": 86.19046779999917,
+  "best_index": 1509,
+  "best_stage": "lbfgs",
+  "best_total": 0.00010147492139367387,
+  "opening": {
+    "total": 0.000352365750586614,
+    "base": 0.00034205132396891713,
+    "local": 71.59309387207031,
+    "local_weighted": 1.47248930537343e-06,
+    "temperature": 1.192892341350671e-06,
+    "temperature_weighted": 1.0314421768842438e-05,
+    "flux": 2.0414624941622606e-06,
+    "flux_weighted": 0.0,
+    "temperature_early": 2.3848594992159633e-06,
+    "temperature_late": 9.251263088927431e-10,
+    "flux_early": 4.029024239571299e-06,
+    "flux_late": 5.390067769894813e-08,
+    "physics_1": 0.005661814007908106,
+    "physics_2": 0.022567057982087135,
+    "boundary": 2.3643611513080032e-08,
+    "interface_temperature": 8.799219131105929e-08,
+    "interface_flux": 7.565293458355882e-08
+  },
+  "finite": true,
+  "lbfgs_error": null,
+  "checksums": {
+    "base_x": "85d8a5a9b1c6ccd3fdcdddc854841d3415ef2b1a016dad92beda126b83418a9d",
+    "base_t": "ffd929ab8f83d3cbc5e19823a6fd768bc7797317585f21d0678513ad6f911d56",
+    "base_x_2": "d45d72e92b239807f133010ea2b517de12d9cdd3b81163e5f57f2a5a05207d82",
+    "base_t_2": "38f9593ff8c082f980f59f7be99bb8b016bce21890eec957534f60eb0ea65a36",
+    "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+    "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+    "local_x": "7d3673a1f38d1cc226ad8289a91e069b15b9b53d4ba7495c4ea5a19f734ff77c",
+    "local_t": "597e293f79e385a012d58cbcf5e7642eedc82ac2f9809c9297300b61d8386f31",
+    "interface_t": "68b3fed1aa536331f56da02016259c4b72a87e3c94fd0dc9f31ca31c2eeea140",
+    "interface_x": "6cdf56c93d3cee64ff024b6cc5e9b36754a56b60911858d9e046be5961a1f066"
+  },
+  "coefficients": {
+    "lambda_temperature": 8.646565504112276,
+    "lambda_flux": 0.0,
+    "lambda_local": 2.0567476913410404e-08
+  },
+  "optimizer_probe": {
+    "class_name": "Adam",
+    "learning_rate": 6.25e-05,
+    "moments_loaded": false,
+    "init_checkpoint": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt"
+  },
+  "best_check": {
+    "best_index": 1509,
+    "best_stage": "lbfgs",
+    "best_total": 0.00010147492139367387
+  },
+  "history_length": 1510
+}

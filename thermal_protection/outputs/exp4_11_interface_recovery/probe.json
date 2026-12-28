@@ -1,0 +1,90 @@
+{
+  "base_total": 5.49911055713892e-05,
+  "weighted_physics": 3.752363453892769e-05,
+  "base_interface_temperature": 8.799219131105929e-08,
+  "base_interface_flux": 7.565293458355882e-08,
+  "sample": {
+    "temperature": 1.192892341350671e-06,
+    "flux": 2.0414624941622606e-06,
+    "temperature_early": 2.3848594992159633e-06,
+    "temperature_late": 9.251263088927431e-10,
+    "flux_early": 4.029024239571299e-06,
+    "flux_late": 5.390067769894813e-08
+  },
+  "gradients": {
+    "base": 0.0029018462550193425,
+    "transient_weighted": 0.0035875099238715435,
+    "local_term": 0.002159678653054894,
+    "base_interface_temperature": 1.9560537361707092e-05,
+    "base_interface_flux": 0.0003778633812707915,
+    "weighted_base_interface_temperature": 0.0019560537387349974,
+    "weighted_base_interface_flux": 0.002675616214339768,
+    "sample_temperature": 0.00016780340434819087,
+    "sample_flux": 0.0008761349529452282
+  },
+  "fractions": {
+    "0.1": {
+      "lambda_temperature": 1.7293131008224554,
+      "lambda_flux": 0.3312099631757017,
+      "grad_temperature_term": 0.00029018463592403026,
+      "grad_flux_term": 0.0002901846064960208,
+      "grad_joint_term": 0.0003920663957339063,
+      "temperature_ratio": 0.1000000035915397,
+      "flux_ratio": 0.09999999345040647,
+      "joint_ratio": 0.13510929293919224
+    },
+    "0.3": {
+      "lambda_temperature": 5.187939302467367,
+      "lambda_flux": 0.9936298895271053,
+      "grad_temperature_term": 0.0008705538853676087,
+      "grad_flux_term": 0.0008705538684817535,
+      "grad_joint_term": 0.001176199134370976,
+      "temperature_ratio": 0.30000000305385094,
+      "flux_ratio": 0.2999999972348469,
+      "joint_ratio": 0.4053278606116698
+    },
+    "0.5": {
+      "lambda_temperature": 8.646565504112276,
+      "lambda_flux": 1.6560498158785089,
+      "grad_temperature_term": 0.001450923199623769,
+      "grad_flux_term": 0.0014509231053148543,
+      "grad_joint_term": 0.0019603319828759938,
+      "temperature_ratio": 0.5000000248511091,
+      "flux_ratio": 0.4999999923514842,
+      "joint_ratio": 0.6755464661455426
+    }
+  },
+  "corner_t0": {
+    "temperature_mse": 0.0,
+    "flux_mse": 3.0172338152251177e-13,
+    "grad_temperature": 0.0,
+    "grad_flux": 0.0,
+    "excluded": true,
+    "reason": "при жёстком условии T = sin(πx) + t N параметр сети умножается на t, поэтому на t = 0 градиент обоих скачков по весам нулевой. Начальный наклон в ξ = 0.5 аналитически равен нулю, так что конфликт k1 и k2 в этой точке не возникает; остаток потока в float32 — константа от cos(π/2), она не обучается. Точка в дополнительную выборку не входит"
+  },
+  "audit": {
+    "count": 512,
+    "n_early": 256,
+    "n_late": 256,
+    "x_equals_interface": true,
+    "x_max_abs_gap": 0.0,
+    "same_coordinate_for_both_networks": true,
+    "x_requires_grad": true,
+    "includes_t0": false,
+    "min_t": 9.999999747378752e-06,
+    "max_t": 0.10000000149011612,
+    "early_min": 9.999999747378752e-06,
+    "early_max": 0.009999999776482582,
+    "late_min": 0.01035156287252903,
+    "late_max": 0.10000000149011612,
+    "strictly_increasing": true,
+    "t_early_min": 1e-05,
+    "t_split": 0.01
+  },
+  "base_interface_count": 512,
+  "base_interface_includes_t0": true,
+  "base_interface_min_t": 0.0,
+  "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+  "fingerprint_unchanged_by_probe": true,
+  "trainer_has_no_reference_argument": true
+}

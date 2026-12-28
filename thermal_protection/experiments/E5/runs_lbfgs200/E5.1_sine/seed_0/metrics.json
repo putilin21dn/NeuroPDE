@@ -1,0 +1,64 @@
+{
+  "case": "E5.1_sine",
+  "seed": 0,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 471.51087570004165,
+    "best_stage": "lbfgs",
+    "best_loss": 2.960253732453566e-05,
+    "final_losses": {
+      "physics_1": 0.0006109935347922146,
+      "physics_2": 0.001320362905971706,
+      "boundary": 1.2108282376743773e-08,
+      "interface_temperature": 4.5505466061968036e-08,
+      "interface_flux": 5.97294160797901e-08
+    },
+    "weights": {
+      "physics_1": 0.01779579128558544,
+      "physics_2": 0.01,
+      "boundary": 45.61435404909862,
+      "interface_temperature": 100.0,
+      "interface_flux": 7.080910719082824
+    },
+    "opening_losses": {
+      "physics_1": 56.19306182861328,
+      "physics_2": 1302.073486328125,
+      "boundary": 0.021922923624515533,
+      "interface_temperature": 0.004462672397494316,
+      "interface_flux": 0.14122477173805237
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.00041408225920707916,
+    "rmse": 8.70765228638889e-05,
+    "max_abs": 0.0012962381658941924,
+    "relative_l2_layer_1": 0.0003957326243208218,
+    "relative_l2_layer_2": 0.00046136691598785924,
+    "temperature_jump_max": 0.001892685890197754,
+    "flux_jump_max_over_scale": 0.00044774601701647043,
+    "interface_flux_rmse_over_scale": 0.005734598429029763,
+    "interface_temperature_rmse": 0.00012885124857499845,
+    "residual_rmse_1": 0.21802666025922804,
+    "residual_rmse_2": 0.12428623464755525,
+    "residual_rmse_mean": 0.17115644745339165,
+    "residual_max": 21.841690063476562,
+    "residual_over_storage": 0.020609237749041654,
+    "corner_residual_rmse": 7.310755501283797
+  },
+  "info": {
+    "k1": 1.0,
+    "k2": 5.0
+  }
+}

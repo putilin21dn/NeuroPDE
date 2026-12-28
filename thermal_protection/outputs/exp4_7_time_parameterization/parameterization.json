@@ -1,0 +1,191 @@
+{
+  "maps": {
+    "linear": {
+      "kind": "linear",
+      "alpha": 99.0,
+      "gamma": 1.0,
+      "t_min": 0.0,
+      "t_max": 0.10000000149011612
+    },
+    "logarithmic": {
+      "kind": "logarithmic",
+      "alpha": 99.0,
+      "gamma": 1.0,
+      "t_min": 0.0,
+      "t_max": 0.10000000149011612
+    },
+    "power_0_25": {
+      "kind": "power",
+      "alpha": 99.0,
+      "gamma": 0.25,
+      "t_min": 0.0,
+      "t_max": 0.10000000149011612
+    },
+    "power_0_50": {
+      "kind": "power",
+      "alpha": 99.0,
+      "gamma": 0.5,
+      "t_min": 0.0,
+      "t_max": 0.10000000149011612
+    },
+    "power_0_75": {
+      "kind": "power",
+      "alpha": 99.0,
+      "gamma": 0.75,
+      "t_min": 0.0,
+      "t_max": 0.10000000149011612
+    },
+    "power_1_00": {
+      "kind": "power",
+      "alpha": 99.0,
+      "gamma": 1.0,
+      "t_min": 0.0,
+      "t_max": 0.10000000149011612
+    }
+  },
+  "derivative_scale": {
+    "linear": {
+      "count": 4096.0,
+      "t_min": 1.1843442734971177e-05,
+      "derivative_min": 20.0,
+      "derivative_max": 20.0,
+      "product_max": 1.9988298416137695,
+      "derivative_finite": 1.0
+    },
+    "logarithmic": {
+      "count": 4096.0,
+      "t_min": 1.1843442734971177e-05,
+      "derivative_min": 4.302006721496582,
+      "derivative_max": 424.9687805175781,
+      "product_max": 0.42994898557662964,
+      "derivative_finite": 1.0
+    },
+    "power_0_25": {
+      "count": 4096.0,
+      "t_min": 1.1843442734971177e-05,
+      "derivative_min": 5.002195358276367,
+      "derivative_max": 4404.14453125,
+      "product_max": 0.4999268651008606,
+      "derivative_finite": 1.0
+    },
+    "power_0_50": {
+      "count": 4096.0,
+      "t_min": 1.1843442734971177e-05,
+      "derivative_min": 10.00292682647705,
+      "derivative_max": 918.8846435546875,
+      "product_max": 0.9997074604034424,
+      "derivative_finite": 1.0
+    },
+    "power_0_75": {
+      "count": 4096.0,
+      "t_min": 1.1843442734971177e-05,
+      "derivative_min": 15.00219440460205,
+      "derivative_max": 143.78770446777344,
+      "product_max": 1.4993417263031006,
+      "derivative_finite": 1.0
+    },
+    "power_1_00": {
+      "count": 4096.0,
+      "t_min": 1.1843442734971177e-05,
+      "derivative_min": 20.0,
+      "derivative_max": 20.0,
+      "product_max": 1.9988298416137695,
+      "derivative_finite": 1.0
+    }
+  },
+  "preflight": {
+    "linear": {
+      "loss_finite": true,
+      "grad_finite": true,
+      "grad_norm": 28.517300511653985,
+      "losses": {
+        "physics_1": 54.182701110839844,
+        "physics_2": 1295.19091796875,
+        "boundary": 0.021922921761870384,
+        "initial": 0.0,
+        "interface_temperature": 0.004462672397494316,
+        "interface_flux": 0.14122477173805237
+      },
+      "time_derivative_at_zero_finite": true
+    },
+    "logarithmic": {
+      "loss_finite": true,
+      "grad_finite": true,
+      "grad_norm": 24.24718755704224,
+      "losses": {
+        "physics_1": 45.34822082519531,
+        "physics_2": 1306.590576171875,
+        "boundary": 0.02721082605421543,
+        "initial": 0.0,
+        "interface_temperature": 0.00021663366351276636,
+        "interface_flux": 0.06492440402507782
+      },
+      "time_derivative_at_zero_finite": true
+    },
+    "power_0_25": {
+      "loss_finite": true,
+      "grad_finite": true,
+      "grad_norm": 24.151913609592917,
+      "losses": {
+        "physics_1": 45.379356384277344,
+        "physics_2": 1310.1339111328125,
+        "boundary": 0.027110222727060318,
+        "initial": 0.0,
+        "interface_temperature": 0.00020411548030097038,
+        "interface_flux": 0.0635916069149971
+      },
+      "time_derivative_at_zero_finite": false
+    },
+    "power_0_50": {
+      "loss_finite": true,
+      "grad_finite": true,
+      "grad_norm": 23.699924287468857,
+      "losses": {
+        "physics_1": 48.75954055786133,
+        "physics_2": 1317.382080078125,
+        "boundary": 0.02531176060438156,
+        "initial": 0.0,
+        "interface_temperature": 0.0009947885992005467,
+        "interface_flux": 0.06451369822025299
+      },
+      "time_derivative_at_zero_finite": false
+    },
+    "power_0_75": {
+      "loss_finite": true,
+      "grad_finite": true,
+      "grad_norm": 25.110821285267278,
+      "losses": {
+        "physics_1": 51.74095916748047,
+        "physics_2": 1308.4833984375,
+        "boundary": 0.023525875061750412,
+        "initial": 0.0,
+        "interface_temperature": 0.0025214150082319975,
+        "interface_flux": 0.09233180433511734
+      },
+      "time_derivative_at_zero_finite": false
+    },
+    "power_1_00": {
+      "loss_finite": true,
+      "grad_finite": true,
+      "grad_norm": 28.517300511653985,
+      "losses": {
+        "physics_1": 54.182701110839844,
+        "physics_2": 1295.19091796875,
+        "boundary": 0.021922921761870384,
+        "initial": 0.0,
+        "interface_temperature": 0.004462672397494316,
+        "interface_flux": 0.14122477173805237
+      },
+      "time_derivative_at_zero_finite": true
+    }
+  },
+  "weights_source": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_3_hard_initial_condition\\hard_initial\\hard_linear\\metrics.json",
+  "weights": {
+    "physics_1": 0.01845607378543195,
+    "physics_2": 0.01,
+    "boundary": 45.61435404909862,
+    "interface_temperature": 100.0,
+    "interface_flux": 7.080910719082824
+  },
+  "note": "При gamma < 1 аналитическая dτ/dt в t = 0 бесконечна. Клиппинга нет. Потеря на этой выборке считается отдельно в preflight."
+}

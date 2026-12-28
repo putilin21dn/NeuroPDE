@@ -1,0 +1,40 @@
+{
+  "experiment": "E4.21",
+  "training": false,
+  "grid": "800x4001",
+  "unchanged_ratio": [
+    0.95,
+    1.05
+  ],
+  "field_axes": [
+    "target cell X1xW3 layer 1 temperature RMSE",
+    "full-grid relative L2"
+  ],
+  "mixed_if_field_axes_disagree": true,
+  "derivative_coverage_min": 0.5,
+  "derivative_proxy_fraction": 0.1,
+  "correlations": "descriptive only, no p-values",
+  "quadrant_threshold": "median of |r| and |e| inside the same scope",
+  "seeds": [
+    {
+      "seed": 2,
+      "old_experiment": "E4.19",
+      "new_experiment": "E4.19"
+    },
+    {
+      "seed": 3,
+      "old_experiment": "E4.19",
+      "new_experiment": "E4.19"
+    },
+    {
+      "seed": 4,
+      "old_experiment": "E4.19",
+      "new_experiment": "E4.19"
+    },
+    {
+      "seed": 7,
+      "old_experiment": "E4.15",
+      "new_experiment": "E4.17"
+    }
+  ]
+}

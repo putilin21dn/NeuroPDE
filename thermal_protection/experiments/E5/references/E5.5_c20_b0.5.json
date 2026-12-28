@@ -1,0 +1,29 @@
+{
+  "case": "E5.5_c20_b0.5",
+  "info": {
+    "contrast": 20.0,
+    "beta": 0.5,
+    "ramp": 0.15
+  },
+  "n_cells": 800,
+  "n_times": 4001,
+  "seconds": 1.0369476999621838,
+  "max_picard_iterations": 3,
+  "convergence": [
+    {
+      "n_cells": 200,
+      "n_times": 1001,
+      "relative_l2_vs_fine": 2.5444338138481684e-05
+    },
+    {
+      "n_cells": 400,
+      "n_times": 2001,
+      "relative_l2_vs_fine": 5.0904152841721395e-06
+    }
+  ],
+  "interface_temperature_max": 0.058646280491988036,
+  "temperature_range": [
+    0.0,
+    0.9990075513463608
+  ]
+}

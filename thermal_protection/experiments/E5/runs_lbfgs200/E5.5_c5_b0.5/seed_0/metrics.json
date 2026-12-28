@@ -1,0 +1,65 @@
+{
+  "case": "E5.5_c5_b0.5",
+  "seed": 0,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 396.89640410011634,
+    "best_stage": "lbfgs",
+    "best_loss": 3.4698871331784176e-07,
+    "final_losses": {
+      "physics_1": 1.2950720702065155e-05,
+      "physics_2": 3.0034420888114255e-06,
+      "boundary": 8.054136060309247e-07,
+      "interface_temperature": 8.160831121983847e-09,
+      "interface_flux": 1.217612606296825e-07
+    },
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 0.2019605607413274,
+      "interface_temperature": 2.2408097530666655,
+      "interface_flux": 0.05337025123172768
+    },
+    "opening_losses": {
+      "physics_1": 538.11376953125,
+      "physics_2": 14065.2099609375,
+      "boundary": 4.9514617919921875,
+      "interface_temperature": 0.4462672472000122,
+      "interface_flux": 18.737030029296875
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0009417786114735143,
+    "rmse": 0.0002705986737533856,
+    "max_abs": 0.0020603331784269097,
+    "relative_l2_layer_1": 0.0011789313690222707,
+    "relative_l2_layer_2": 0.0016831092590070343,
+    "temperature_jump_max": 0.00018050801008939743,
+    "flux_jump_max_over_scale": 0.0005368880229070783,
+    "interface_flux_rmse_over_scale": 0.0005855073558866578,
+    "interface_temperature_rmse": 5.934459007934392e-05,
+    "residual_rmse_1": 0.003994473902979816,
+    "residual_rmse_2": 0.001835020689067707,
+    "residual_rmse_mean": 0.0029147472960237616,
+    "residual_max": 0.047663114964962006,
+    "residual_over_storage": 0.0012620418086413748,
+    "corner_residual_rmse": 0.006352309840459716
+  },
+  "info": {
+    "contrast": 5.0,
+    "beta": 0.5,
+    "ramp": 0.15
+  }
+}

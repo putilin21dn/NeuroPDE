@@ -1,0 +1,65 @@
+{
+  "case": "E5.5_c2_b0.5",
+  "seed": 2,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 40,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 242.65072900010273,
+    "best_stage": "lbfgs",
+    "best_loss": 2.1452199234772706e-06,
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 0.621920316340847,
+      "interface_temperature": 7.488427834257789,
+      "interface_flux": 0.2664882921384409
+    },
+    "opening_losses": {
+      "physics_1": 210.73765563964844,
+      "physics_2": 1563.0040283203125,
+      "boundary": 1.6079230308532715,
+      "interface_temperature": 0.1335393786430359,
+      "interface_flux": 3.7525100708007812
+    },
+    "final_losses": {
+      "physics_1": 0.00010326400661142543,
+      "physics_2": 2.283070898556616e-05,
+      "boundary": 1.2772611626132857e-06,
+      "interface_temperature": 7.576092642125332e-09,
+      "interface_flux": 1.2452829878384364e-07
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.0012039507861563074,
+    "rmse": 0.0003542022934464333,
+    "max_abs": 0.002896325416065897,
+    "relative_l2_layer_1": 0.001547927179951502,
+    "relative_l2_layer_2": 0.0008413932162461568,
+    "temperature_jump_max": 0.00024884939193725586,
+    "flux_jump_max_over_scale": 0.0004929341375827789,
+    "interface_flux_rmse_over_scale": 0.0008530971216117461,
+    "interface_temperature_rmse": 0.00010038004096388648,
+    "residual_rmse_1": 0.01094791514220579,
+    "residual_rmse_2": 0.004987701290034301,
+    "residual_rmse_mean": 0.007967808216120045,
+    "residual_max": 0.1216576099395752,
+    "residual_over_storage": 0.0032648905813510414,
+    "corner_residual_rmse": 0.015500169237652848
+  },
+  "info": {
+    "contrast": 2.0,
+    "beta": 0.5,
+    "ramp": 0.15
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "noise_kelvin": 0.5,
+  "seed": 0,
+  "rows": [
+    {
+      "curvature_weight": 0.0,
+      "misfit_rms_kelvin": 0.4998146167639594,
+      "curvature_penalty": 0.6057481080111651,
+      "tile_rmse": 0.0003826582349464729,
+      "pad_rmse": 0.000813498175353004,
+      "seconds": 34.23536289995536
+    },
+    {
+      "curvature_weight": 0.001,
+      "misfit_rms_kelvin": 0.4998146167636996,
+      "curvature_penalty": 0.605748095464994,
+      "tile_rmse": 0.0003826593396147746,
+      "pad_rmse": 0.0008135010416635196,
+      "seconds": 26.172782900044695
+    },
+    {
+      "curvature_weight": 0.01,
+      "misfit_rms_kelvin": 0.49981461676231315,
+      "curvature_penalty": 0.605747992756767,
+      "tile_rmse": 0.00038266776110811653,
+      "pad_rmse": 0.0008135060374224224,
+      "seconds": 30.68517249985598
+    },
+    {
+      "curvature_weight": 0.1,
+      "misfit_rms_kelvin": 0.4998146167641238,
+      "curvature_penalty": 0.6057469683121073,
+      "tile_rmse": 0.0003827506991856418,
+      "pad_rmse": 0.0008135613643410946,
+      "seconds": 30.172509000170976
+    },
+    {
+      "curvature_weight": 1.0,
+      "misfit_rms_kelvin": 0.49981461836751095,
+      "curvature_penalty": 0.6057367240203886,
+      "tile_rmse": 0.0003835802060935719,
+      "pad_rmse": 0.0008141146269493912,
+      "seconds": 30.40252420003526
+    },
+    {
+      "curvature_weight": 10.0,
+      "misfit_rms_kelvin": 0.49981479292498354,
+      "curvature_penalty": 0.6056342969591157,
+      "tile_rmse": 0.00039188744919628693,
+      "pad_rmse": 0.0008196471454956903,
+      "seconds": 26.67205799999647
+    }
+  ]
+}

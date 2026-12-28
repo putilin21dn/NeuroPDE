@@ -1,0 +1,61 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "name": "opening_local_shared",
+      "passed": true,
+      "detail": "local [71.59309387207031]"
+    },
+    {
+      "name": "opening_temperature_shared",
+      "passed": true,
+      "detail": "temperature_weighted [1.0314421768842438e-05]"
+    },
+    {
+      "name": "lambda_positive",
+      "passed": true,
+      "detail": "λ=1.4407006613337981e-07, старый 2.0567476913410404e-08"
+    },
+    {
+      "name": "old_lambda_matches_e415",
+      "passed": true,
+      "detail": "λ E4.15 совпал с замороженным значением E4.10"
+    },
+    {
+      "name": "other_coefficients_frozen",
+      "passed": true,
+      "detail": "λ_q=0, Adam 1500"
+    },
+    {
+      "name": "local_x_checksum",
+      "passed": true,
+      "detail": "x полосы совпал с E4.15"
+    },
+    {
+      "name": "local_t_checksum",
+      "passed": true,
+      "detail": "t полосы совпал с E4.15"
+    },
+    {
+      "name": "init_has_no_optimizer",
+      "passed": true,
+      "detail": "в E4.10 B нет состояния оптимизатора"
+    },
+    {
+      "name": "init_fingerprint",
+      "passed": true,
+      "detail": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39"
+    },
+    {
+      "name": "live_local_matches_saved",
+      "passed": true,
+      "detail": "относительный зазор local 0.000e+00"
+    },
+    {
+      "name": "opening_weights_equal",
+      "passed": true,
+      "detail": "относительный зазор λL и temperature_weighted 1.642e-16"
+    }
+  ],
+  "failed": []
+}

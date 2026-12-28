@@ -1,0 +1,62 @@
+{
+  "source_history": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_8_multichannel_time\\full\\multichannel\\history.npz",
+  "logged": {
+    "steps": 6040.0,
+    "max_grad_norm": 1355.1298828125,
+    "median_grad_norm": 2.2006815671920776,
+    "fraction_above_clip": 0.9817880794701986,
+    "adam_steps": 6000.0,
+    "adam_fraction_above_clip": 0.9883333333333333,
+    "adam_max_grad_norm": 1355.1298828125,
+    "lbfgs_steps": 40.0,
+    "loss_start": 0.0008552201325073838,
+    "loss_end": 6.273590406635776e-05,
+    "loss_min": 6.273590406635776e-05,
+    "physics_1_end": 0.0013718116097152233,
+    "physics_2_end": 0.0026443086098879576,
+    "grad_norm_physics_1_max": 0.29130215993738473,
+    "grad_norm_physics_1_median": 0.013171561176680054,
+    "grad_norm_physics_2_max": 1.1754777648294625,
+    "grad_norm_physics_2_median": 0.02583334746042828,
+    "grad_norm_boundary_max": 1.0413645898953525,
+    "grad_norm_boundary_median": 0.043716613617801416,
+    "grad_norm_interface_temperature_max": 0.21104038083825724,
+    "grad_norm_interface_temperature_median": 0.02546766585628471,
+    "grad_norm_interface_flux_max": 34.060998628933255,
+    "grad_norm_interface_flux_median": 1.7462761030373026
+  },
+  "checkpoint_parameter_gradients": {
+    "total": 0.005351888613702971,
+    "layer_1": 0.002331026962121729,
+    "layer_2": 0.004817574600911236,
+    "finite": 1.0
+  },
+  "checkpoint_loss": 6.155345181468874e-05,
+  "channels": {
+    "layer_1": {
+      "mean_abs_dT_d_tau_linear": 0.03213117644190788,
+      "mean_abs_dT_d_tau_log": 0.005537159740924835,
+      "max_abs_dT_d_tau_linear": 0.40970537066459656,
+      "max_abs_dT_d_tau_log": 0.06194307282567024,
+      "mean_abs_dT_d_tau_linear_at_0": 0.0,
+      "mean_abs_dT_d_tau_log_at_0": 0.0,
+      "mean_abs_dN_d_tau_linear": 10.119050025939941,
+      "mean_abs_dN_d_tau_log": 1.5821025371551514,
+      "max_abs_dN_d_tau_linear": 144.5793914794922,
+      "max_abs_dN_d_tau_log": 18.941120147705078
+    },
+    "layer_2": {
+      "mean_abs_dT_d_tau_linear": 0.10754029452800751,
+      "mean_abs_dT_d_tau_log": 0.004753365647047758,
+      "max_abs_dT_d_tau_linear": 0.5221267938613892,
+      "max_abs_dT_d_tau_log": 0.038484908640384674,
+      "mean_abs_dT_d_tau_linear_at_0": 0.0,
+      "mean_abs_dT_d_tau_log_at_0": 0.0,
+      "mean_abs_dN_d_tau_linear": 49.42185592651367,
+      "mean_abs_dN_d_tau_log": 1.356164813041687,
+      "max_abs_dN_d_tau_linear": 128.70925903320312,
+      "max_abs_dN_d_tau_log": 4.381929397583008
+    }
+  },
+  "new_optimization": false
+}

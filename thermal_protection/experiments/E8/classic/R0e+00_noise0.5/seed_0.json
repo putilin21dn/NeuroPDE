@@ -1,0 +1,42 @@
+{
+  "scenario": "R0e+00_noise0.5",
+  "seed": 0,
+  "truth": {
+    "resistance": 0.0,
+    "noise_kelvin": 0.5,
+    "joint": false
+  },
+  "fit": {
+    "coefficients": {
+      "tile": [
+        0.20591161478425407,
+        0.2801653801062355,
+        0.39479801304964185
+      ],
+      "pad": [
+        0.16347431701234721,
+        0.6084827670292192
+      ]
+    },
+    "resistance": 0.0,
+    "misfit_rms_kelvin": 0.49545425072155796,
+    "converged": true,
+    "solver_calls": 77,
+    "seconds": 20.92608830006793,
+    "positive": true,
+    "errors": {
+      "tile_rmse": 0.000877154227206946,
+      "tile_max": 0.001758026656845768,
+      "tile_rmse_sensor": 0.0008436916810520619,
+      "tile_max_sensor": 0.001758026656845768,
+      "tile_min_k": 0.05131993725593185,
+      "pad_rmse": 0.0005402160683686992,
+      "pad_max": 0.0009652266025383938,
+      "pad_rmse_sensor": 0.0002939665613681243,
+      "pad_max_sensor": 0.0005705597704209753,
+      "pad_min_k": 0.04074316886310733
+    },
+    "curvature_weight": 0.1,
+    "start_factor": 0.8
+  }
+}

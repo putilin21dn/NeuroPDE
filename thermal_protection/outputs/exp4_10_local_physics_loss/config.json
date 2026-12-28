@@ -1,0 +1,45 @@
+{
+  "n_local": 1024,
+  "local_seed": 0,
+  "alphas": [
+    0.1,
+    0.3
+  ],
+  "diagnostic_adam_steps": 300,
+  "full_adam_steps": 1500,
+  "full_lbfgs_steps": 10,
+  "adam_lr": 6.25e-05,
+  "adam_lr_source": "последний Adam-шаг history.npz E4.8; моменты Adam в checkpoint не хранятся",
+  "clip_norm": 1.0,
+  "weights": {
+    "physics_1": 0.01845607378543195,
+    "physics_2": 0.01,
+    "boundary": 45.61435404909862,
+    "interface_temperature": 100.0,
+    "interface_flux": 7.080910719082824
+  },
+  "include_initial": false,
+  "target_band": {
+    "name": "target",
+    "t_start": 0.0001,
+    "t_stop": 0.001,
+    "distance": 0.005
+  },
+  "control_band": {
+    "name": "control",
+    "t_start": 0.01,
+    "t_stop": 0.02,
+    "distance": 0.005
+  },
+  "lambda_formula": "alpha * (w1 L1 + w2 L2) / (MSE(R1_local) + MSE(R2_local)), заморожено на checkpoint",
+  "same_lambda_for_control": true,
+  "start_fingerprint": "21c0bf6bd21c28dbe617e63083ebeb974c2bb73d58c2d5ad134f181cf601bffb:f15a71d8c8652f4fe4d3fb5461c288d292ed9c1c767c28721c9a051f09bc133c",
+  "executable": "C:\\Users\\dmitry\\Documents\\project\\my_venv\\Scripts\\python.exe",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "tf32": false,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "open_inset": 1e-06
+}

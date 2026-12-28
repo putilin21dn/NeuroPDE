@@ -1,0 +1,42 @@
+{
+  "name": "joint_tc_0_0050_dt",
+  "variant": "joint",
+  "label": "B+Tt 0.005",
+  "t_cut": 0.005,
+  "match_time_derivative": true,
+  "adam_epochs": 1200,
+  "lbfgs_steps": 6,
+  "phase": "screen",
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "early_point_fraction": 0.4,
+  "n_interior": 4096,
+  "n_boundary": 512,
+  "n_initial": 512,
+  "n_interface": 512,
+  "n_time": 512,
+  "warm_start": false,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "torch": "2.15.0+cu132",
+  "weights": {
+    "joint": {
+      "early_physics_1": 0.01,
+      "early_physics_2": 0.01,
+      "early_boundary": 0.2308475884504876,
+      "early_interface_temperature": 0.17015675031140404,
+      "early_interface_flux": 0.01,
+      "early_initial": 0.21046422111653162,
+      "late_physics_1": 0.01,
+      "late_physics_2": 0.01,
+      "late_boundary": 1.4054936442798938,
+      "late_interface_temperature": 78.23102221165938,
+      "late_interface_flux": 0.02042867455118036,
+      "time_temperature": 0.22185206068383032,
+      "time_derivative": 0.01
+    }
+  },
+  "train_seconds": 68.07792639999934
+}

@@ -1,0 +1,7 @@
+{
+  "per_component_gradient_norm": "в history.npz есть только суммарная parameter_grad_norm",
+  "opening_missing": [
+    "A0",
+    "D0"
+  ]
+}

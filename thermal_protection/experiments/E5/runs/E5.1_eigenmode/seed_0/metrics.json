@@ -1,0 +1,66 @@
+{
+  "case": "E5.1_eigenmode",
+  "seed": 0,
+  "torch": "2.15.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 40,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 257.0531410998665,
+    "best_stage": "lbfgs",
+    "best_loss": 4.181035365036223e-06,
+    "weights": {
+      "physics_1": 0.01,
+      "physics_2": 0.01,
+      "boundary": 45.61434242245588,
+      "interface_temperature": 100.0,
+      "interface_flux": 7.080918190428116
+    },
+    "opening_losses": {
+      "physics_1": 327.6047058105469,
+      "physics_2": 175.3185272216797,
+      "boundary": 0.02192292921245098,
+      "interface_temperature": 0.004462678916752338,
+      "interface_flux": 0.14122462272644043
+    },
+    "final_losses": {
+      "physics_1": 0.0002500463160686195,
+      "physics_2": 0.00012876825348939747,
+      "boundary": 2.6025006594210254e-09,
+      "interface_temperature": 1.00134311953326e-09,
+      "interface_flux": 2.4579282609238362e-08
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.00015272879294721966,
+    "rmse": 2.9606748740664166e-05,
+    "max_abs": 0.00011633686510172389,
+    "relative_l2_layer_1": 0.00016481212373248936,
+    "relative_l2_layer_2": 0.00015945031231939672,
+    "temperature_jump_max": 0.00012356042861938477,
+    "flux_jump_max_over_scale": 0.00020166706235613674,
+    "interface_flux_rmse_over_scale": 0.00018927852570856725,
+    "interface_temperature_rmse": 2.089028838830165e-05,
+    "residual_rmse_1": 0.016475348685316846,
+    "residual_rmse_2": 0.011226428025367784,
+    "residual_rmse_mean": 0.013850888355342315,
+    "residual_max": 0.17522096633911133,
+    "residual_over_storage": 0.002093881553634263,
+    "corner_residual_rmse": 0.01564655334278483,
+    "fd_vs_exact_relative_l2": 3.620664306336977e-06
+  },
+  "info": {
+    "k1": 1.0,
+    "k2": 5.0,
+    "mu": 23.705414883307235
+  }
+}

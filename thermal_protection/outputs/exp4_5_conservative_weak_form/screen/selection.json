@@ -1,0 +1,86 @@
+{
+  "reference": "baseline",
+  "quadrature_order": 4,
+  "rows": [
+    {
+      "name": "weak",
+      "label": "B",
+      "family": "weak",
+      "initial_condition_max": 2.554887904571146e-07,
+      "relative_l2": 1.5160084522355397,
+      "flux_rmse_0_01": 0.9770025974389197,
+      "mean_residual_rmse": 71.35001459373396,
+      "late_relative_l2": 2.67970648242049,
+      "flux_mismatch_over_scale": 0.16915234923362732,
+      "temperature_jump_max": 0.06908464431762695,
+      "global_energy_error": 1.237815499305725,
+      "finite": true,
+      "score": 7016.336555134036,
+      "passes_gates": false
+    },
+    {
+      "name": "hybrid_75",
+      "label": "C 75/25",
+      "family": "hybrid",
+      "initial_condition_max": 2.554887904571146e-07,
+      "relative_l2": 0.08463571125957042,
+      "flux_rmse_0_01": 0.6446549467341103,
+      "mean_residual_rmse": 3.149797437942007,
+      "late_relative_l2": 0.13273893367308084,
+      "flux_mismatch_over_scale": 0.0458001084625721,
+      "temperature_jump_max": 0.06675571203231812,
+      "global_energy_error": 0.04045909643173218,
+      "finite": true,
+      "score": 375.7360802649802,
+      "passes_gates": false
+    },
+    {
+      "name": "hybrid_50",
+      "label": "C 50/50",
+      "family": "hybrid",
+      "initial_condition_max": 2.554887904571146e-07,
+      "relative_l2": 0.04480872403959777,
+      "flux_rmse_0_01": 0.39489815326145017,
+      "mean_residual_rmse": 1.7882869472970917,
+      "late_relative_l2": 0.059739692165660344,
+      "flux_mismatch_over_scale": 0.023924145847558975,
+      "temperature_jump_max": 0.05534321069717407,
+      "global_energy_error": 0.017437756061553955,
+      "finite": true,
+      "score": 185.24140822575714,
+      "passes_gates": false
+    },
+    {
+      "name": "hybrid_25",
+      "label": "C 25/75",
+      "family": "hybrid",
+      "initial_condition_max": 2.554887904571146e-07,
+      "relative_l2": 0.031401310348325155,
+      "flux_rmse_0_01": 0.3583586224954896,
+      "mean_residual_rmse": 1.2877120035641079,
+      "late_relative_l2": 0.04395156389539061,
+      "flux_mismatch_over_scale": 0.008234365843236446,
+      "temperature_jump_max": 0.049736618995666504,
+      "global_energy_error": 0.010473549365997314,
+      "finite": true,
+      "score": 122.72904511182912,
+      "passes_gates": false
+    }
+  ],
+  "selected": [
+    {
+      "name": "hybrid_25",
+      "label": "C 25/75",
+      "family": "hybrid",
+      "score": 122.72904511182912,
+      "used_fallback_without_gates": true
+    },
+    {
+      "name": "hybrid_50",
+      "label": "C 50/50",
+      "family": "hybrid",
+      "score": 185.24140822575714,
+      "used_fallback_without_gates": true
+    }
+  ]
+}

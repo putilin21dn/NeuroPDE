@@ -1,0 +1,21 @@
+{
+  "name": "hybrid_50",
+  "label": "C 50/50",
+  "family": "hybrid",
+  "weak_fraction": 0.5,
+  "strong_fraction": 0.5,
+  "adam_epochs": 6000,
+  "lbfgs_steps": 40,
+  "phase": "full",
+  "seed": 0,
+  "adam_lr": 0.001,
+  "hidden_dim": 64,
+  "num_hidden_layers": 4,
+  "gate": "linear",
+  "n_interior": 4096,
+  "n_boundary": 512,
+  "n_initial": 512,
+  "n_interface": 512,
+  "volumes_per_dx": 8,
+  "include_initial": false
+}

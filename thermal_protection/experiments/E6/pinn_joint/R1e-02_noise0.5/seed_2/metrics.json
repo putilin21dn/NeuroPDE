@@ -1,0 +1,69 @@
+{
+  "scenario": "R1e-02_noise0.5",
+  "seed": 2,
+  "truth": {
+    "resistance": 0.01,
+    "noise_kelvin": 0.5,
+    "log_scales": {}
+  },
+  "torch": "2.15.0+cu132",
+  "config": {
+    "hidden_dim": 64,
+    "num_hidden_layers": 4,
+    "n_interior": 4096,
+    "n_boundary": 512,
+    "n_interface": 512,
+    "adam_epochs": 6000,
+    "adam_lr": 0.001,
+    "lbfgs_steps": 200,
+    "plateau_patience": 500
+  },
+  "training": {
+    "seconds": 520.357726499904,
+    "best_stage": "lbfgs",
+    "best_loss": 3.0735473046661355e-06,
+    "final_losses": {
+      "physics_1": 9.926391157932812e-07,
+      "physics_2": 4.287281626602635e-06,
+      "boundary": 1.1336531997585553e-06,
+      "interface_temperature": 2.8348556835311456e-09,
+      "interface_flux": 1.7618171455069387e-07,
+      "sensors": 5.052452252130024e-07,
+      "prior": 2.3612353801727295
+    },
+    "weights": {
+      "physics_1": 0.6426207465657751,
+      "physics_2": 0.01,
+      "boundary": 0.5700734490613634,
+      "interface_temperature": 7.3804934797388775,
+      "interface_flux": 0.10019762872288195,
+      "sensors": 3.3607902172356217,
+      "prior": 4.200987771544526e-09
+    },
+    "opening_losses": {
+      "physics_1": 1.5561277866363525,
+      "physics_2": 281025.8125,
+      "boundary": 1.754159927368164,
+      "interface_temperature": 0.13549229502677917,
+      "interface_flux": 9.980276107788086,
+      "sensors": 0.2975490689277649,
+      "prior": 0.0
+    },
+    "resistance": 0.009407116020074878,
+    "log_scales": {
+      "tile_k": 0.0554998554289341,
+      "tile_c": 0.055356789380311966,
+      "pad_k": 0.05587129667401314,
+      "pad_c": -0.1283576637506485
+    }
+  },
+  "metrics": {
+    "relative_l2": 0.00098376354322893,
+    "rmse": 0.0003317262967263271,
+    "max_abs": 0.003170533962436821,
+    "relative_l2_layer_1": 0.0010317786969346724,
+    "relative_l2_layer_2": 0.0018382982043397707,
+    "resistance_drift_last_20_steps": 0.017493244260549545,
+    "relative_error": -0.05928839799251229
+  }
+}

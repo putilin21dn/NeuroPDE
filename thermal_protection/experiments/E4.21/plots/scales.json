@@ -1,0 +1,51 @@
+{
+  "seed_2": {
+    "temperature_error_signed.png": 0.0006261680164607234,
+    "temperature_error_abs.png": 0.0006261680164607234,
+    "residual_signed.png": 0.2279739665985101,
+    "residual_abs.png": 0.2279739665985101,
+    "component_A.png": 31.140257301330514,
+    "component_B.png": 31.22911771774289,
+    "temperature_error_zoom": 0.0024126886646263284,
+    "residual_zoom": 4.261261968612632,
+    "component_A_zoom": 45.23086631774901,
+    "component_B_zoom": 46.201433181762695,
+    "late_temperature": 0.0005562831665156409
+  },
+  "seed_3": {
+    "temperature_error_signed.png": 0.00031413115473696943,
+    "temperature_error_abs.png": 0.00031413115473696943,
+    "residual_signed.png": 0.14786053657531717,
+    "residual_abs.png": 0.14786053657531717,
+    "component_A.png": 31.330736942291242,
+    "component_B.png": 31.324215011596635,
+    "temperature_error_zoom": 0.0019376980524975764,
+    "residual_zoom": 6.106490821838368,
+    "component_A_zoom": 42.26037139892578,
+    "component_B_zoom": 46.0899578857421
+  },
+  "seed_4": {
+    "temperature_error_signed.png": 0.00053865376568865,
+    "temperature_error_abs.png": 0.00053865376568865,
+    "residual_signed.png": 0.22237014770507812,
+    "residual_abs.png": 0.22237014770507812,
+    "component_A.png": 31.201936969757032,
+    "component_B.png": 31.28598024368286,
+    "temperature_error_zoom": 0.004026663303375228,
+    "residual_zoom": 4.502966308593709,
+    "component_A_zoom": 44.72640148162839,
+    "component_B_zoom": 45.942399444580076
+  },
+  "seed_7": {
+    "temperature_error_signed.png": 0.0003152406812296247,
+    "temperature_error_abs.png": 0.0003152406812296247,
+    "residual_signed.png": 0.15243919372558423,
+    "residual_abs.png": 0.15243919372558423,
+    "component_A.png": 31.282417926788316,
+    "component_B.png": 31.292874603271457,
+    "temperature_error_zoom": 0.0012321451946627328,
+    "residual_zoom": 4.186182594299308,
+    "component_A_zoom": 43.27004741668701,
+    "component_B_zoom": 45.87519149780272
+  }
+}

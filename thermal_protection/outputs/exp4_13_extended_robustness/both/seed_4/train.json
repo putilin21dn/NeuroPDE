@@ -1,0 +1,78 @@
+{
+  "variant": "both",
+  "letter": "D",
+  "seed": 4,
+  "source": "новый прогон E4.13",
+  "start_fingerprint": "0528f0197c22a3667dcd6265405c33f0edb1996e9a833668dcf5338abb5b32b0:2a84772763ed4147bf2068ebd173c9b61942a5824fd2e69ec6412eec3e735f39",
+  "final_fingerprint": "5614abe2a05f187f856dd708ef951476ee22d7516cd3ab4b194e65e786762352:3dc4d1a4f4b57d8efcebb94e84daefae029adf033f364829c70951056590c38f",
+  "adam_moments_loaded": false,
+  "optimizer_probe": {
+    "measured_live": true,
+    "adam_constructed": true,
+    "adam_count": 1,
+    "class_name": "Adam",
+    "learning_rate": 6.25e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "n_parameters": 20,
+    "state_slots_at_init": 0,
+    "moment_keys_at_init": [],
+    "load_state_dict_calls": [],
+    "moments_loaded": false,
+    "init_checkpoint": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt",
+    "init_optimizer_paths": []
+  },
+  "init_source": "C:\\Users\\dmitry\\Documents\\project\\NeuroPDE\\thermal_protection\\outputs\\exp4_10_local_physics_loss\\target\\checkpoint.pt",
+  "best_check": {
+    "matches": true,
+    "best_index": 1509,
+    "best_stage": "lbfgs",
+    "best_total": 0.00037041999166831374,
+    "opening": 0.0011546850437298417,
+    "history_length": 1510
+  },
+  "train_seconds": 88.92818600000464,
+  "best_index": 1509,
+  "best_stage": "lbfgs",
+  "best_total": 0.00037041999166831374,
+  "opening": {
+    "total": 0.0011546850437298417,
+    "base": 0.0011519460240378976,
+    "local": 342.9720764160156,
+    "local_weighted": 7.0540702636308305e-06,
+    "temperature": 1.192892341350671e-06,
+    "temperature_weighted": 2.0628843537684877e-06,
+    "flux": 2.0414624941622606e-06,
+    "flux_weighted": 6.761527175160585e-07,
+    "temperature_early": 2.3848594992159633e-06,
+    "temperature_late": 9.251263088927431e-10,
+    "flux_early": 4.029024239571299e-06,
+    "flux_late": 5.390067769894813e-08,
+    "physics_1": 0.04155901446938515,
+    "physics_2": 0.03674623370170593,
+    "boundary": 2.3643611513080032e-08,
+    "interface_temperature": 8.799219131105929e-08,
+    "interface_flux": 7.565293458355882e-08
+  },
+  "finite": true,
+  "lbfgs_error": null,
+  "checksums": {
+    "base_x": "bd0782270e42f4d16c3e484b025128d14bff94a1a03614ba7a01745eb57372ad",
+    "base_t": "8ddda32876648f5aa03824d35479d02290cfaf576a79797431a273c6e248afbd",
+    "base_x_2": "a2da7609063a7979eec56f931e4becb16bea877d3f2748b387f35c4b43b1fff0",
+    "base_t_2": "511c75f05765005c5eadf0cf2d80bc9e2b7b5b1980a582b8ef2c2543c29192eb",
+    "base_interface_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+    "base_left_t": "f6e46690e4f1828abe5cc66ffa78d4151e16c14b27b690059ed02bd6bf0cec87",
+    "local_x": "7d3673a1f38d1cc226ad8289a91e069b15b9b53d4ba7495c4ea5a19f734ff77c",
+    "interface_t": "68b3fed1aa536331f56da02016259c4b72a87e3c94fd0dc9f31ca31c2eeea140",
+    "interface_x": "6cdf56c93d3cee64ff024b6cc5e9b36754a56b60911858d9e046be5961a1f066"
+  },
+  "coefficients": {
+    "fraction": 0.1,
+    "lambda_temperature": 1.7293131008224554,
+    "lambda_flux": 0.3312099631757017,
+    "lambda_local": 2.0567476913410404e-08
+  }
+}

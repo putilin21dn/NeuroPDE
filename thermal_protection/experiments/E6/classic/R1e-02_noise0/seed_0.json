@@ -1,0 +1,30 @@
+{
+  "scenario": "R1e-02_noise0",
+  "seed": 0,
+  "truth": {
+    "resistance": 0.01,
+    "noise_kelvin": 0.0,
+    "log_scales": {}
+  },
+  "known_properties": {
+    "resistance": 0.010002431390914997,
+    "relative_sigma": 0.005005697164643215,
+    "log_scales": {},
+    "misfit_rms_kelvin": 0.006528924383579557,
+    "converged": true,
+    "solver_calls": 23
+  },
+  "fitted_properties": {
+    "resistance": 0.009992562890072231,
+    "relative_sigma": 0.057361070120948245,
+    "log_scales": {
+      "tile_k": -0.0003084139878239958,
+      "tile_c": -0.0003453719923067574,
+      "pad_k": -0.00047125413658304045,
+      "pad_c": 0.0009090823328325459
+    },
+    "misfit_rms_kelvin": 0.002637600823719234,
+    "converged": true,
+    "solver_calls": 89
+  }
+}
